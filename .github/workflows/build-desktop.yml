@@ -106,7 +106,8 @@ jobs:
               b=$(basename "$f"); h=$(sha256sum "$f" | cut -d' ' -f1); echo "$h  $b" >> windows/SHA256SUMS.txt
               v=$(echo "$b" | sed -E 's/ASBH-Setup-(.*)-(x64|arm64)\.exe/\1/'); a=$(echo "$b" | sed -E 's/.*-(x64|arm64)\.exe/\1/')
               split -b 64M -d -a 1 "$f" "windows/$b.part"
-              printf '@echo off\r\ncd /d "%%~dp0"\r\necho Joining African Sports Broadcast Hub %s (%s) installer...\r\ncopy /b "%s.part0"+"%s.part1" "%s" >nul\r\ncertutil -hashfile "%s" SHA256 | find /i "%s" >nul\r\nif errorlevel 1 (echo Checksum mismatch - download the parts again. & pause & exit /b 1)\r\necho Checksum OK. Starting installer...\r\nstart "" "%s"\r\n' "$v" "$a" "$b" "$b" "$b" "$b" "$h" "$b" > "windows/join-windows-$v-$a.bat"
+              parts=$(cd windows && ls "$b".part* | sort | sed 's/.*/"&"/' | paste -sd+)
+              printf '@echo off\r\ncd /d "%%~dp0"\r\necho Joining African Sports Broadcast Hub %s (%s) installer...\r\ncopy /b %s "%s" >nul\r\ncertutil -hashfile "%s" SHA256 | find /i "%s" >nul\r\nif errorlevel 1 (echo Checksum mismatch - download the parts again. & pause & exit /b 1)\r\necho Checksum OK. Starting installer...\r\nstart "" "%s"\r\n' "$v" "$a" "$parts" "$b" "$b" "$h" "$b" > "windows/join-windows-$v-$a.bat"
             done
           fi
           for kind in mac linux; do
