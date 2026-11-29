@@ -1,6 +1,6 @@
 # Builds the Mac (Apple Silicon) and Linux apps from the app-src branch and publishes them on the
 # "downloads" branch (one commit, newest version only – keeps the repository small).
-# Windows and Android builds are made elsewhere and also live on the downloads branch.
+# Windows (x64 and arm64) installers are built here too; Android is built elsewhere and also lives on the downloads branch.
 name: Build Mac and Linux apps
 on:
   workflow_dispatch:
@@ -65,14 +65,32 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: linux, path: out/* }
 
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: app-src }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm ci
+      - name: NSIS installers (x64 and arm64)
+        shell: bash
+        run: |
+          npx electron-builder --win nsis --x64 --publish never
+          npx electron-builder --win nsis --arm64 --publish never
+          mkdir -p out && cp dist/ASBH-Setup-*.exe out/ && ls -la out
+        env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
+      - uses: actions/upload-artifact@v4
+        with: { name: windows, path: out/*.exe }
+
   publish:
-    needs: [mac, linux]
+    needs: [mac, linux, windows]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
         with: { path: new }
-      - name: Put the new Mac and Linux files on the downloads branch
+      - name: Put the new Mac, Linux and Windows files on the downloads branch
         env: { GH_REPO: '${{ github.repository }}', TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
         run: |
           set -e
@@ -82,6 +100,15 @@ jobs:
           shopt -s nullglob
           [ -d ../new/mac ]   && git rm -q --ignore-unmatch 'mac/*'   && mkdir -p mac
           [ -d ../new/linux ] && git rm -q --ignore-unmatch 'linux/*' && mkdir -p linux
+          if [ -d ../new/windows ]; then            # Windows: 64 MB parts and a .bat that joins and checks them
+            git rm -q --ignore-unmatch 'windows/*'; mkdir -p windows
+            for f in ../new/windows/*.exe; do
+              b=$(basename "$f"); h=$(sha256sum "$f" | cut -d' ' -f1); echo "$h  $b" >> windows/SHA256SUMS.txt
+              v=$(echo "$b" | sed -E 's/ASBH-Setup-(.*)-(x64|arm64)\.exe/\1/'); a=$(echo "$b" | sed -E 's/.*-(x64|arm64)\.exe/\1/')
+              split -b 64M -d -a 1 "$f" "windows/$b.part"
+              printf '@echo off\r\ncd /d "%%~dp0"\r\necho Joining African Sports Broadcast Hub %s (%s) installer...\r\ncopy /b "%s.part0"+"%s.part1" "%s" >nul\r\ncertutil -hashfile "%s" SHA256 | find /i "%s" >nul\r\nif errorlevel 1 (echo Checksum mismatch - download the parts again. & pause & exit /b 1)\r\necho Checksum OK. Starting installer...\r\nstart "" "%s"\r\n' "$v" "$a" "$b" "$b" "$b" "$b" "$h" "$b" > "windows/join-windows-$v-$a.bat"
+            done
+          fi
           for kind in mac linux; do
             for f in ../new/$kind/*; do
               b=$(basename "$f"); s=$(stat -c %s "$f")
