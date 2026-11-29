@@ -6,67 +6,67 @@
   "notes": "SuperSport Swahili (DStv 216) live guide, plus new team and league logos sent over the air"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-11-29T12:41:14.014Z",
+ "updated": "2026-11-29T12:43:36.949Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
    "count": 331,
-   "at": "2026-11-29T12:37:06.018Z"
+   "at": "2026-11-29T12:41:51.684Z"
   },
   "bein": {
    "ok": true,
    "count": 140,
-   "at": "2026-11-29T12:37:07.291Z"
+   "at": "2026-11-29T12:41:52.968Z"
   },
   "nws": {
    "ok": true,
    "count": 10,
-   "at": "2026-11-29T12:37:09.570Z"
+   "at": "2026-11-29T12:41:55.024Z"
   },
   "azam": {
    "ok": true,
    "count": 11,
-   "at": "2026-11-29T12:37:20.858Z"
+   "at": "2026-11-29T12:41:55.445Z"
   },
   "startimes": {
    "ok": true,
-   "count": 40,
-   "at": "2026-11-29T12:40:22.279Z"
+   "count": 176,
+   "at": "2026-11-29T12:43:07.217Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-11-29T12:40:35.931Z"
+   "at": "2026-11-29T12:43:20.861Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-11-29T12:40:35.977Z"
+   "at": "2026-11-29T12:43:20.880Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-11-29T12:40:41.811Z"
+   "at": "2026-11-29T12:43:26.533Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-11-29T12:40:41.891Z"
+   "at": "2026-11-29T12:43:26.643Z"
   },
   "sport24": {
    "ok": true,
    "count": 73,
-   "at": "2026-11-29T12:41:04.170Z"
+   "at": "2026-11-29T12:43:27.640Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 7,
-   "at": "2026-11-29T12:41:04.248Z"
+   "at": "2026-11-29T12:43:27.843Z"
   }
  },
  "assignments": [
@@ -6834,7 +6834,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-11-29T12:41:11.534Z",
+   "checked": "2026-11-29T12:43:34.623Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -6862,7 +6862,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-11-29T12:41:12.795Z",
+   "checked": "2026-11-29T12:43:35.883Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -6883,7 +6883,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-11-29T12:41:14.013Z",
+   "checked": "2026-11-29T12:43:36.949Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
