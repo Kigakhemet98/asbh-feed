@@ -6,68 +6,67 @@
   "notes": "Free-to-air channels: UBC added, plus DStv, CANAL+, StarTimes, Azam and Zuku numbers for every national channel"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-11-29T12:11:41.487Z",
+ "updated": "2026-11-29T12:15:36.615Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
    "count": 331,
-   "at": "2026-11-29T12:07:21.219Z"
+   "at": "2026-11-29T12:13:36.416Z"
   },
   "bein": {
    "ok": true,
    "count": 141,
-   "at": "2026-11-29T12:07:23.972Z"
+   "at": "2026-11-29T12:13:38.222Z"
   },
   "nws": {
    "ok": true,
    "count": 10,
-   "at": "2026-11-29T12:07:26.686Z"
+   "at": "2026-11-29T12:13:40.659Z"
   },
   "azam": {
    "ok": true,
    "count": 11,
-   "at": "2026-11-29T12:07:39.505Z"
+   "at": "2026-11-29T12:13:49.329Z"
   },
   "startimes": {
-   "ok": false,
-   "error": "no StarTimes rows read",
-   "kept": 176,
-   "at": "2026-11-29T12:11:04.267Z"
+   "ok": true,
+   "count": 176,
+   "at": "2026-11-29T12:15:01.178Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-11-29T12:11:17.961Z"
+   "at": "2026-11-29T12:15:14.849Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-11-29T12:11:18.038Z"
+   "at": "2026-11-29T12:15:14.960Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-11-29T12:11:24.886Z"
+   "at": "2026-11-29T12:15:21.289Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-11-29T12:11:25.052Z"
+   "at": "2026-11-29T12:15:21.447Z"
   },
   "sport24": {
    "ok": true,
    "count": 73,
-   "at": "2026-11-29T12:11:26.788Z"
+   "at": "2026-11-29T12:15:22.754Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 7,
-   "at": "2026-11-29T12:11:26.932Z"
+   "at": "2026-11-29T12:15:22.866Z"
   }
  },
  "assignments": [
@@ -545,20 +544,6 @@
    "away": "Orlando Pirates"
   },
   {
-   "start": "2026-11-29T12:50:00.000Z",
-   "end": "2026-11-29T15:00:00.000Z",
-   "sport": "football",
-   "comp": "CAF Champions league",
-   "detail": "Simba v OPFC",
-   "channels": [
-    "bein-xtra-1"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Simba",
-   "away": "OPFC"
-  },
-  {
    "start": "2026-11-29T12:55:00.000Z",
    "end": "2026-11-29T15:00:00.000Z",
    "sport": "football",
@@ -748,7 +733,7 @@
    "start": "2026-11-29T13:55:00.000Z",
    "end": "2026-11-29T16:00:00.000Z",
    "sport": "football",
-   "comp": "Ligue1",
+   "comp": "Ligue 1",
    "detail": "Auxerre v Marseille",
    "channels": [
     "ss-kickoff",
@@ -1052,18 +1037,6 @@
   },
   {
    "start": "2026-11-29T16:30:00.000Z",
-   "end": "2026-11-29T18:50:00.000Z",
-   "sport": "rugby",
-   "comp": "Rassie's Watch Party",
-   "detail": "Rassie's Watch Party",
-   "channels": [
-    "ss-stream-245"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-11-29T16:30:00.000Z",
    "duration": 115,
    "sport": "football",
    "comp": "Bundesliga",
@@ -1254,7 +1227,7 @@
    "start": "2026-11-29T19:40:00.000Z",
    "end": "2026-11-29T21:45:00.000Z",
    "sport": "football",
-   "comp": "Ligue1",
+   "comp": "Ligue 1",
    "detail": "Lyon v Monaco",
    "channels": [
     "ss-kickoff",
@@ -1509,30 +1482,6 @@
    "via": "SuperSport guide",
    "home": "Göztepe",
    "away": "Trabzonspor"
-  },
-  {
-   "start": "2026-11-30T17:00:00.000Z",
-   "end": "2026-11-30T18:00:00.000Z",
-   "sport": "football",
-   "comp": "Wikendi Recap",
-   "detail": "Wikendi Recap",
-   "channels": [
-    "ss-swahili"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-11-30T17:00:00.000Z",
-   "end": "2026-11-30T18:00:00.000Z",
-   "sport": "football",
-   "comp": "PLTV",
-   "detail": "Generation xG",
-   "channels": [
-    "ss-premier-league"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
   },
   {
    "start": "2026-11-30T17:25:00.000Z",
@@ -1949,18 +1898,6 @@
   },
   {
    "start": "2026-12-02T00:00:00.000Z",
-   "end": "2026-12-02T00:30:00.000Z",
-   "sport": "nfl",
-   "comp": "CFP Rankings Show",
-   "detail": "Top 25",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-02T00:00:00.000Z",
    "duration": 180,
    "sport": "hockey",
    "comp": "NHL",
@@ -2239,18 +2176,6 @@
    "detail": "CAF Prémios",
    "channels": [
     "ss-maximo-2"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-02T18:30:00.000Z",
-   "end": "2026-12-02T23:00:00.000Z",
-   "sport": "football",
-   "comp": "PL Goal Rush",
-   "detail": "PL Goal Rush",
-   "channels": [
-    "ss-grandstand"
    ],
    "status": "L",
    "via": "SuperSport guide"
@@ -2718,18 +2643,6 @@
    ],
    "status": "L",
    "via": "beIN SPORTS guide"
-  },
-  {
-   "start": "2026-12-03T16:30:00.000Z",
-   "end": "2026-12-03T17:30:00.000Z",
-   "sport": "football",
-   "comp": "The Football Connect",
-   "detail": "The Football Connect",
-   "channels": [
-    "ss-kickoff"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-03T17:00:00.000Z",
@@ -3374,8 +3287,8 @@
    "start": "2026-12-04T19:40:00.000Z",
    "end": "2026-12-04T21:45:00.000Z",
    "sport": "football",
-   "comp": "Ligue1",
-   "detail": "Toulouse v PSG",
+   "comp": "Ligue 1",
+   "detail": "Toulouse v Paris Saint-Germain",
    "channels": [
     "ss-swahili",
     "ss-kickoff",
@@ -3385,7 +3298,7 @@
    "status": "L",
    "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Toulouse",
-   "away": "PSG"
+   "away": "Paris Saint-Germain"
   },
   {
    "start": "2026-12-04T19:40:00.000Z",
@@ -3789,14 +3702,14 @@
    "end": "2026-12-05T15:50:00.000Z",
    "sport": "football",
    "comp": "Football",
-   "detail": "Red Arrows FC v AS Maniema Union",
+   "detail": "Singida Black Stars v TBC",
    "channels": [
-    "bein-xtra-2"
+    "bein-xtra-1"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
-   "home": "Red Arrows FC",
-   "away": "AS Maniema Union"
+   "home": "Singida Black Stars",
+   "away": "TBC"
   },
   {
    "start": "2026-12-05T12:50:00.000Z",
@@ -4452,7 +4365,7 @@
    "start": "2026-12-05T19:40:00.000Z",
    "end": "2026-12-05T21:45:00.000Z",
    "sport": "football",
-   "comp": "Ligue1",
+   "comp": "Ligue 1",
    "detail": "Monaco v Angers",
    "channels": [
     "ss-kickoff",
@@ -5071,7 +4984,7 @@
    "start": "2026-12-06T19:40:00.000Z",
    "end": "2026-12-06T21:45:00.000Z",
    "sport": "football",
-   "comp": "Ligue1",
+   "comp": "Ligue 1",
    "detail": "Marseille v Nice",
    "channels": [
     "ss-kickoff",
@@ -5204,30 +5117,6 @@
    "via": "SuperSport guide",
    "home": "South Africa",
    "away": "Bangladesh"
-  },
-  {
-   "start": "2026-12-07T17:00:00.000Z",
-   "end": "2026-12-07T18:00:00.000Z",
-   "sport": "football",
-   "comp": "Wikendi Recap",
-   "detail": "Wikendi Recap",
-   "channels": [
-    "ss-swahili"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-07T17:00:00.000Z",
-   "end": "2026-12-07T18:00:00.000Z",
-   "sport": "football",
-   "comp": "PLTV",
-   "detail": "Generation xG",
-   "channels": [
-    "ss-premier-league"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-07T17:25:00.000Z",
@@ -5453,19 +5342,6 @@
    "away": "Al Nassr"
   },
   {
-   "start": "2026-12-08T17:00:00.000Z",
-   "end": "2026-12-08T17:40:00.000Z",
-   "sport": "football",
-   "comp": "Hora do Jogo",
-   "detail": "Hora do Jogo",
-   "channels": [
-    "ss-maximo-1",
-    "ss-maximo-2"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
    "start": "2026-12-08T17:25:00.000Z",
    "end": "2026-12-08T18:00:00.000Z",
    "sport": "football",
@@ -5524,18 +5400,6 @@
    "via": "SuperSport guide",
    "home": "West Ham United",
    "away": "Middlesbrough"
-  },
-  {
-   "start": "2026-12-08T19:55:00.000Z",
-   "end": "2026-12-08T22:00:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Champions League · Match Centre",
-   "detail": "Tuesday",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-08T19:55:00.000Z",
@@ -5747,19 +5611,6 @@
    "channels": [
     "ss-grandstand",
     "ss-tennis"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-09T17:00:00.000Z",
-   "end": "2026-12-09T17:40:00.000Z",
-   "sport": "football",
-   "comp": "Hora do Jogo",
-   "detail": "Hora do Jogo",
-   "channels": [
-    "ss-maximo-1",
-    "ss-maximo-2"
    ],
    "status": "L",
    "via": "SuperSport guide"
@@ -7125,7 +6976,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-11-29T12:11:38.885Z",
+   "checked": "2026-11-29T12:15:34.215Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -7153,7 +7004,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-11-29T12:11:40.088Z",
+   "checked": "2026-11-29T12:15:35.582Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -7174,7 +7025,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-11-29T12:11:41.487Z",
+   "checked": "2026-11-29T12:15:36.614Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
