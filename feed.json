@@ -1,72 +1,72 @@
 {
  "version": 2,
  "app": {
-  "latest": "2.3.1",
+  "latest": "2.3.2",
   "downloads": "https://github.com/Kigakhemet98/asbh-feed#download-the-apps",
-  "notes": "Free-to-air channels: UBC added, plus DStv, CANAL+, StarTimes, Azam and Zuku numbers for every national channel"
+  "notes": "SuperSport Swahili (DStv 216) live guide, plus new team and league logos sent over the air"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-11-29T12:15:36.615Z",
+ "updated": "2026-11-29T12:41:14.014Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
    "count": 331,
-   "at": "2026-11-29T12:13:36.416Z"
+   "at": "2026-11-29T12:37:06.018Z"
   },
   "bein": {
    "ok": true,
-   "count": 141,
-   "at": "2026-11-29T12:13:38.222Z"
+   "count": 140,
+   "at": "2026-11-29T12:37:07.291Z"
   },
   "nws": {
    "ok": true,
    "count": 10,
-   "at": "2026-11-29T12:13:40.659Z"
+   "at": "2026-11-29T12:37:09.570Z"
   },
   "azam": {
    "ok": true,
    "count": 11,
-   "at": "2026-11-29T12:13:49.329Z"
+   "at": "2026-11-29T12:37:20.858Z"
   },
   "startimes": {
    "ok": true,
-   "count": 176,
-   "at": "2026-11-29T12:15:01.178Z"
+   "count": 40,
+   "at": "2026-11-29T12:40:22.279Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-11-29T12:15:14.849Z"
+   "at": "2026-11-29T12:40:35.931Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-11-29T12:15:14.960Z"
+   "at": "2026-11-29T12:40:35.977Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-11-29T12:15:21.289Z"
+   "at": "2026-11-29T12:40:41.811Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-11-29T12:15:21.447Z"
+   "at": "2026-11-29T12:40:41.891Z"
   },
   "sport24": {
    "ok": true,
    "count": 73,
-   "at": "2026-11-29T12:15:22.754Z"
+   "at": "2026-11-29T12:41:04.170Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 7,
-   "at": "2026-11-29T12:15:22.866Z"
+   "at": "2026-11-29T12:41:04.248Z"
   }
  },
  "assignments": [
@@ -232,78 +232,6 @@
     "st-sports-life"
    ],
    "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-11-30T19:55:00.000Z",
-   "date": "2026-11-30",
-   "teams": [
-    "Espanyol",
-    "Getafe"
-   ],
-   "channels": [
-    "st-sports-life"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-01T18:00:00.000Z",
-   "date": "2026-12-01",
-   "teams": [
-    "Reus",
-    "Racing Santander"
-   ],
-   "channels": [
-    "st-sports-life"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-11-29T14:30:00.000Z",
-   "date": "2026-11-29",
-   "teams": [
-    "Freiburg",
-    "Rb Leipzig"
-   ],
-   "channels": [
-    "st-world-football"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-11-29T16:30:00.000Z",
-   "date": "2026-11-29",
-   "teams": [
-    "Hoffenheim",
-    "Augsburg"
-   ],
-   "channels": [
-    "st-world-football"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-11-29T18:30:00.000Z",
-   "date": "2026-11-29",
-   "teams": [
-    "Borussia Dortmund",
-    "Bayer Leverkusen"
-   ],
-   "channels": [
-    "st-world-football"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-02T20:00:00.000Z",
-   "date": "2026-12-02",
-   "teams": [
-    "Sestao",
-    "Villarreal"
-   ],
-   "channels": [
-    "st-world-football"
-   ],
-   "source": "StarTimes guide (auto)"
   }
  ],
  "events": [
@@ -384,18 +312,6 @@
    "via": "SuperSport guide",
    "home": "ADO Den Haag",
    "away": "FC Utrecht"
-  },
-  {
-   "start": "2026-11-29T11:15:00.000Z",
-   "end": "2026-11-29T12:30:00.000Z",
-   "sport": "other",
-   "comp": "MotoGP",
-   "detail": "Moto 2",
-   "channels": [
-    "bein-xtra-4"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide"
   },
   {
    "start": "2026-11-29T11:25:00.000Z",
@@ -805,11 +721,10 @@
    "comp": "Bundesliga",
    "detail": "Freiburg v Rb Leipzig",
    "channels": [
-    "azam-3",
-    "st-world-football"
+    "azam-3"
    ],
    "status": "L",
-   "via": "Azam TV Max guide · StarTimes guide",
+   "via": "Azam TV Max guide",
    "home": "Freiburg",
    "away": "Rb Leipzig"
   },
@@ -1036,20 +951,6 @@
    "away": "South Africa"
   },
   {
-   "start": "2026-11-29T16:30:00.000Z",
-   "duration": 115,
-   "sport": "football",
-   "comp": "Bundesliga",
-   "detail": "Hoffenheim v Augsburg",
-   "home": "Hoffenheim",
-   "away": "Augsburg",
-   "channels": [
-    "st-world-football"
-   ],
-   "status": "L",
-   "via": "StarTimes guide"
-  },
-  {
    "start": "2026-11-29T16:50:00.000Z",
    "end": "2026-11-29T18:25:00.000Z",
    "sport": "football",
@@ -1152,20 +1053,6 @@
    "note": "In flight",
    "home": "Vikings",
    "away": "Falcons"
-  },
-  {
-   "start": "2026-11-29T18:30:00.000Z",
-   "duration": 115,
-   "sport": "football",
-   "comp": "Bundesliga",
-   "detail": "Borussia Dortmund v Bayer Leverkusen",
-   "home": "Borussia Dortmund",
-   "away": "Bayer Leverkusen",
-   "channels": [
-    "st-world-football"
-   ],
-   "status": "L",
-   "via": "StarTimes guide"
   },
   {
    "start": "2026-11-29T18:50:00.000Z",
@@ -1568,8 +1455,7 @@
     "bein-2",
     "bein-english-1",
     "nws-3",
-    "st-sports-premium",
-    "st-sports-life"
+    "st-sports-premium"
    ],
    "status": "L",
    "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
@@ -1802,20 +1688,6 @@
    "via": "SuperSport guide",
    "home": "Mauritania",
    "away": "Malawi"
-  },
-  {
-   "start": "2026-12-01T18:00:00.000Z",
-   "duration": 115,
-   "sport": "football",
-   "comp": "Copa del Rey",
-   "detail": "Reus v Racing Santander",
-   "home": "Reus",
-   "away": "Racing Santander",
-   "channels": [
-    "st-sports-life"
-   ],
-   "status": "L",
-   "via": "StarTimes guide"
   },
   {
    "start": "2026-12-01T18:30:00.000Z",
@@ -2298,20 +2170,6 @@
    "via": "SuperSport guide",
    "home": "Dundee",
    "away": "Celtic"
-  },
-  {
-   "start": "2026-12-02T20:00:00.000Z",
-   "duration": 115,
-   "sport": "football",
-   "comp": "Copa del Rey",
-   "detail": "Sestao v Villarreal",
-   "home": "Sestao",
-   "away": "Villarreal",
-   "channels": [
-    "st-world-football"
-   ],
-   "status": "L",
-   "via": "StarTimes guide"
   },
   {
    "start": "2026-12-02T20:05:00.000Z",
@@ -6976,7 +6834,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-11-29T12:15:34.215Z",
+   "checked": "2026-11-29T12:41:11.534Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -7004,7 +6862,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-11-29T12:15:35.582Z",
+   "checked": "2026-11-29T12:41:12.795Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -7025,7 +6883,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-11-29T12:15:36.614Z",
+   "checked": "2026-11-29T12:41:14.013Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
