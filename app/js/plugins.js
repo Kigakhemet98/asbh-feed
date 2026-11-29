@@ -147,7 +147,7 @@
     source: async () => {
       const urls = [...new Set((settings().feeds || A.DEFAULT_FEEDS || []).concat(A.LIVE_FEED ? [A.LIVE_FEED] : []))];   // the live feed is always read
       const out = { events: [], channels: [], providers: [], platforms: [], overrides: [] };
-      const assigns = []; const rights = []; const logos = []; let liveOk = false;
+      const assigns = []; const rights = []; const logos = []; const teams = []; let liveOk = false;
       for (const url of urls) {
         try {
           const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(r.status + ' ' + url);
@@ -157,20 +157,23 @@
           ['events', 'channels', 'providers', 'platforms', 'overrides'].forEach((k) => out[k].push(...(j[k] || [])));
           if (Array.isArray(j.rights)) rights.push(...j.rights);          // which broadcaster shows a competition (over the air)
           if (Array.isArray(j.compLogos)) logos.push(...j.compLogos);     // competition logos hosted on GitHub
+          if (Array.isArray(j.teams)) teams.push(...j.teams);             // team crests added over the air
           if (Array.isArray(j.assignments)) assigns.push(...j.assignments);   // over-the-air channel announcements
           if (url === A.LIVE_FEED) { liveOk = true; if (j.app) A.appUpdate(j.app); }
         } catch (e) { state.errors.push(String(e.message || e)); }
       }
       /* keep the last good copy of the live feed's extras, so they survive being offline and app restarts */
       const KEY = 'feedExtras';
-      if (liveOk) { try { A.store.set(KEY, { at: Date.now(), assigns, rights, logos, providers: out.providers, channels: out.channels, platforms: out.platforms }); } catch (e) { /* storage full */ } }
-      else { const c = A.store.get(KEY, null); if (c) { assigns.push(...(c.assigns || [])); rights.push(...(c.rights || [])); logos.push(...(c.logos || []));
+      if (liveOk) { try { A.store.set(KEY, { at: Date.now(), assigns, rights, logos, teams, providers: out.providers, channels: out.channels, platforms: out.platforms }); } catch (e) { /* storage full */ } }
+      else { const c = A.store.get(KEY, null); if (c) { assigns.push(...(c.assigns || [])); rights.push(...(c.rights || [])); logos.push(...(c.logos || [])); teams.push(...(c.teams || []));
         out.providers.push(...(c.providers || [])); out.channels.push(...(c.channels || [])); out.platforms.push(...(c.platforms || [])); } }
       A.FIXTURE_CHANNELS_REMOTE = assigns;
       const re = (x) => { try { return new RegExp(x, 'i'); } catch (e) { return null; } };
       A.RIGHTS_REMOTE = rights.map((r) => r && Array.isArray(r.channels) && Object.assign({}, r, { re: re(r.comp || '^$') })).filter((r) => r && r.re);
       A.COMP_LOGOS_REMOTE = logos.map((l) => l && l.logo && [re(l.comp || '^$'), l.logo]).filter((l) => l && l[0]);
       A.addPlatforms && A.addPlatforms(out.platforms);
+      const seenT = A.OTA_TEAMS || (A.OTA_TEAMS = new Set());
+      if (A.addTeam) teams.forEach((t) => { if (t && t.id && (t.logo || t.logos) && !seenT.has(t.id)) { seenT.add(t.id); A.addTeam(t); } });
       return out;
     }
   });

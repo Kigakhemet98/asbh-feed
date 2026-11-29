@@ -47,7 +47,7 @@
     [/^ATP World Tour Finals/, 'ATP Finals'], [/^WBBL/, "Women's Big Bash League"], [/^BBL/, 'Big Bash League'], [/^Pro20 Cup/, 'CSA Pro20 Cup'], [/^Diski Challenge/, 'DStv Diski Challenge'],
     [/^NBA/, 'NBA'], [/^CBB$/, 'NCAA Basketball'], [/^NHL/, 'NHL'], [/^PFL WT/, 'PFL World Tournament'], [/^WTCS/, 'World Triathlon Championship Series'], [/^LaLiga|^La Liga/, 'LaLiga'],
     [/^SA ?L$|^Serie A/, 'Serie A'], [/^BL$|^Bundesliga/, 'Bundesliga'], [/^UCL$/, 'UEFA Champions League'], [/^UEL$/, 'UEFA Europa League'], [/^URC/, 'United Rugby Championship'], [/^F1\b/, 'Formula 1']];
-  const cleanComp = (c) => { for (const [re, v] of COMP) if (re.test(c)) return v; return c.replace(/\s+('\d\d|\d\d\/\d\d)\b/g, '').trim(); };
+  const cleanComp = (c) => { const y = c.replace(/\s+('\d\d|\d\d\/\d\d)\b/g, '').trim(); for (const [re, v] of COMP) if (re.test(y) || re.test(c)) return v; return y; };
   const FIFA = { GHA: 'Ghana', SOM: 'Somalia', CMR: 'Cameroon', NAM: 'Namibia', ZAM: 'Zambia', BDI: 'Burundi', GAB: 'Gabon', LES: 'Lesotho', EGY: 'Egypt', MAW: 'Malawi', UGA: 'Uganda',
     BOT: 'Botswana', ANG: 'Angola', SSD: 'South Sudan', ZIM: 'Zimbabwe', GEQ: 'Equatorial Guinea', KEN: 'Kenya', RSA: 'South Africa', NGR: 'Nigeria', TAN: 'Tanzania', CPV: 'Cape Verde',
     LBR: 'Liberia', MOZ: 'Mozambique', ETH: 'Ethiopia', MAR: 'Morocco', NIG: 'Niger', CIV: "Cote d'Ivoire", GAM: 'The Gambia', GUI: 'Guinea', ERI: 'Eritrea', COD: 'DR Congo', SLE: 'Sierra Leone',
@@ -58,11 +58,11 @@
     SVN: 'Slovenia', SLO: 'Slovenia', SUI: 'Switzerland', NIR: 'Northern Ireland', UKR: 'Ukraine', ITA: 'Italy', SCO: 'Scotland', GEO: 'Georgia', ALB: 'Albania', MKD: 'North Macedonia', HUN: 'Hungary',
     POL: 'Poland', ARM: 'Armenia', BLR: 'Belarus', EST: 'Estonia', BUL: 'Bulgaria', FRA: 'France', FRO: 'Faroe Islands', AUT: 'Austria', IRL: 'Republic of Ireland', LIE: 'Liechtenstein',
     AZE: 'Azerbaijan', NZL: 'New Zealand', IND: 'India', AUS: 'Australia', BAN: 'Bangladesh', ARG: 'Argentina', JPN: 'Japan', FIJ: 'Fiji', IRE: 'Ireland', PAK: 'Pakistan', SRI: 'Sri Lanka', WIN: 'West Indies' };
-  const CLUB_LEAGUE = /^(li|le|la|lf|pl|premier league|serie a|ligue 1|la ?liga|nba|bundesliga)\b/i;   // club codes there: ANG = Angers, not Angola
+  const CLUB_LEAGUE = /^(li|le|la|lf|pl|premier league|serie a|ligue ?[12]|la ?liga|nba|bundesliga|ucl|uel|uecl|uyl|uefa|champions league|europa|efl|championship|urc|united rugby|gpr|premiership|betway|dfb|copa del rey|caf champions|caf confed)\b/i;   // club codes there: ANG = Angers, not Angola
   const expand = (d, c = '') => (CLUB_LEAGUE.test(c) ? d : d.replace(/\b([A-Z]{3})\b(?= v )|(?<= v )\b([A-Z]{3})\b/g, (x) => FIFA[x] || x)).replace(/^D(\d) M(\d)$/, 'Day $1 · Singles $2').replace(/^D(\d) Dbls (\d)$/, 'Day $1 · Doubles $2');
 
   /* ---------- SuperSport 10-day guide (supersport.com/tv-guide) ---------- */
-  const SS_NUM = { 128: 'ss-wwe', 199: 'ss-events', 200: 'ss-blitz', 206: 'ss-football-plus', 211: 'ss-rugby', 212: 'ss-cricket', 213: 'ss-golf', 215: 'ss-motorsport', 217: 'ss-extra-2', 201: 'ss-grandstand', 203: 'ss-premier-league', 204: 'ss-laliga', 224: 'ss-laliga', 205: 'ss-football', 207: 'ss-kickoff', 208: 'ss-africa',
+  const SS_NUM = { 128: 'ss-wwe', 199: 'ss-events', 200: 'ss-blitz', 206: 'ss-football-plus', 211: 'ss-rugby', 212: 'ss-cricket', 213: 'ss-golf', 215: 'ss-motorsport', 216: 'ss-swahili', 217: 'ss-extra-2', 201: 'ss-grandstand', 203: 'ss-premier-league', 204: 'ss-laliga', 224: 'ss-laliga', 205: 'ss-football', 207: 'ss-kickoff', 208: 'ss-africa',
     209: 'ss-action', 210: 'ss-extra-1', 214: 'ss-tennis', 218: 'espn', 219: 'espn2', 222: 'ss-football-plus', 235: 'ss-motorsport', 241: 'ss-maximo-1', 242: 'ss-maximo-2',
     244: 'awsn', 245: 'ss-stream-245', 246: 'ss-stream-246', 247: 'ss-stream-247', 248: 'ss-stream-248', 950: 'ss-stream-950', 951: 'ss-stream-951', 952: 'ss-stream-952' };
   async function supersport() {
