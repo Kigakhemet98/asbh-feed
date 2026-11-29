@@ -1222,5 +1222,269 @@
   "q": "Amazon Prime Video",
   "lang": "en",
   "site": "https://www.primevideo.com"
+ },
+ {
+  "key": "fb-magesi",
+  "q": "Magesi F.C.",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-diriyah",
+  "q": "Al-Diriyah Club",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-afc-leopards",
+  "q": "A.F.C. Leopards",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-tusker",
+  "q": "Tusker F.C.",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-al-ahli-tripoli",
+  "q": "Al-Ahli SC (Tripoli)",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-migori-youth",
+  "q": "Migori Youth F.C.",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-3k-fc",
+  "q": "3K F.C. football club",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-al-ain",
+  "q": "Al Ain FC",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-al-gharafa",
+  "q": "Al-Gharafa SC",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-daejeon",
+  "q": "Daejeon Hana Citizen",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-gamba",
+  "q": "Gamba Osaka",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-jeonbuk",
+  "q": "Jeonbuk Hyundai Motors",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-jdt",
+  "q": "Johor Darul Ta'zim F.C.",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-kashima",
+  "q": "Kashima Antlers",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-newcastle-jets",
+  "q": "Newcastle Jets FC",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-port-fc",
+  "q": "Port F.C. Thailand",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-vissel",
+  "q": "Vissel Kobe",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-reus",
+  "q": "Reus FC Reddis",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-numancia",
+  "q": "CD Numancia",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "fb-sestao",
+  "q": "Sestao River Club",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "ncaa-alabama",
+  "q": "Alabama Crimson Tide men's basketball",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "ncaa-florida",
+  "q": "Florida Gators men's basketball",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "ncaa-unc",
+  "q": "North Carolina Tar Heels men's basketball",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "hb-caen",
+  "q": "Caen Handball",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "vb-poitiers",
+  "q": "Stade Poitevin Volley Beach",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "vb-royan",
+  "q": "Royan volley-ball",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-afc-cl",
+  "q": "AFC Champions League Elite",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-copa-del-rey",
+  "q": "Copa del Rey",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-uyl",
+  "q": "UEFA Youth League",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-svns",
+  "q": "SVNS rugby sevens series",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-davis",
+  "q": "Davis Cup",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-nedbank",
+  "q": "Nedbank Golf Challenge",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-nextgen",
+  "q": "Next Generation ATP Finals",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-psa",
+  "q": "Professional Squash Association",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-efc",
+  "q": "Extreme Fighting Championship mixed martial arts South Africa",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-supercars",
+  "q": "Supercars Championship",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-f2",
+  "q": "FIA Formula 2 Championship",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-world-aquatics",
+  "q": "World Aquatics",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-cyclocross",
+  "q": "UCI Cyclo-cross World Cup",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-caf",
+  "q": "Confederation of African Football",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-fim",
+  "q": "Fédération Internationale de Motocyclisme",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-let",
+  "q": "Ladies European Tour",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-gtws",
+  "q": "Gran Turismo World Series",
+  "lang": "en",
+  "site": null
+ },
+ {
+  "key": "c-fip",
+  "q": "International Padel Federation",
+  "lang": "en",
+  "site": null
  }
 ]
