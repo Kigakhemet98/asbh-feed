@@ -1255,13 +1255,13 @@
  },
  {
   "key": "fb-migori-youth",
-  "q": "Migori Youth F.C.",
+  "q": "Migori Youth",
   "lang": "en",
   "site": null
  },
  {
   "key": "fb-3k-fc",
-  "q": "3K F.C. football club",
+  "q": "3K FC",
   "lang": "en",
   "site": null
  },
@@ -1364,19 +1364,19 @@
  {
   "key": "hb-caen",
   "q": "Caen Handball",
-  "lang": "en",
-  "site": null
+  "lang": "fr",
+  "site": "https://www.caen-handball.fr"
  },
  {
   "key": "vb-poitiers",
-  "q": "Stade Poitevin Volley Beach",
-  "lang": "en",
+  "q": "Stade poitevin volley-ball",
+  "lang": "fr",
   "site": null
  },
  {
   "key": "vb-royan",
-  "q": "Royan volley-ball",
-  "lang": "en",
+  "q": "Royan Vaux Atlantique Volley",
+  "lang": "fr",
   "site": null
  },
  {
@@ -1399,7 +1399,7 @@
  },
  {
   "key": "c-svns",
-  "q": "SVNS rugby sevens series",
+  "q": "World Rugby Sevens Series",
   "lang": "en",
   "site": null
  },
@@ -1407,7 +1407,7 @@
   "key": "c-davis",
   "q": "Davis Cup",
   "lang": "en",
-  "site": null
+  "site": "https://www.daviscup.com"
  },
  {
   "key": "c-nedbank",
@@ -1417,9 +1417,9 @@
  },
  {
   "key": "c-nextgen",
-  "q": "Next Generation ATP Finals",
-  "lang": "en",
-  "site": null
+  "q": "Next Gen ATP Finals",
+  "lang": "it",
+  "site": "https://www.nextgenatpfinals.com"
  },
  {
   "key": "c-psa",
@@ -1429,9 +1429,9 @@
  },
  {
   "key": "c-efc",
-  "q": "Extreme Fighting Championship mixed martial arts South Africa",
+  "q": "EFC Worldwide",
   "lang": "en",
-  "site": null
+  "site": "https://www.efcworldwide.com"
  },
  {
   "key": "c-supercars",
@@ -1449,11 +1449,11 @@
   "key": "c-world-aquatics",
   "q": "World Aquatics",
   "lang": "en",
-  "site": null
+  "site": "https://www.worldaquatics.com"
  },
  {
   "key": "c-cyclocross",
-  "q": "UCI Cyclo-cross World Cup",
+  "q": "Union Cycliste Internationale",
   "lang": "en",
   "site": null
  },
@@ -1483,8 +1483,8 @@
  },
  {
   "key": "c-fip",
-  "q": "International Padel Federation",
-  "lang": "en",
-  "site": null
+  "q": "Fédération internationale de padel",
+  "lang": "fr",
+  "site": "https://www.padelfip.com"
  }
 ]
