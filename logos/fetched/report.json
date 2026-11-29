@@ -1,14 +1,288 @@
 [
  {
-  "key": "plat-primevideo",
-  "q": "Amazon Prime Video",
-  "title": "Amazon Prime Video",
-  "file": "plat-primevideo.png",
-  "image": "Amazon_Prime_Video_example_screenshot.png",
-  "site": [
-   "plat-primevideo-site1.png",
-   "plat-primevideo-site2.png",
-   "plat-primevideo-site3.png"
-  ]
+  "key": "fb-magesi",
+  "q": "Magesi F.C.",
+  "title": "Magesi F.C.",
+  "file": "fb-magesi.png",
+  "image": "Magesi_F.C._logo.png"
+ },
+ {
+  "key": "fb-diriyah",
+  "q": "Al-Diriyah Club",
+  "title": "Diriyah Club",
+  "file": "fb-diriyah.png",
+  "image": "Diriyah_Club_Logo.svg"
+ },
+ {
+  "key": "fb-afc-leopards",
+  "q": "A.F.C. Leopards",
+  "title": "A.F.C. Leopards",
+  "file": "fb-afc-leopards.png",
+  "image": "AFC_Leopards.png"
+ },
+ {
+  "key": "fb-tusker",
+  "q": "Tusker F.C.",
+  "title": "Tusker F.C.",
+  "file": "fb-tusker.png",
+  "image": "Tusker_FC_logo.png"
+ },
+ {
+  "key": "fb-al-ahli-tripoli",
+  "q": "Al-Ahli SC (Tripoli)",
+  "title": "Al Ahli SC (Tripoli)",
+  "file": "fb-al-ahli-tripoli.png",
+  "image": "Al_Ahli_SC_(Tripoli)_Logo.svg"
+ },
+ {
+  "key": "fb-migori-youth",
+  "q": "Migori Youth F.C.",
+  "wikiError": "no image on Ben Stanley Omondi"
+ },
+ {
+  "key": "fb-3k-fc",
+  "q": "3K F.C. football club",
+  "wikiError": "no image on Greenisland F.C."
+ },
+ {
+  "key": "fb-al-ain",
+  "q": "Al Ain FC",
+  "title": "Al Ain FC",
+  "file": "fb-al-ain.png",
+  "image": "Al_Ain_FC_logo.svg"
+ },
+ {
+  "key": "fb-al-gharafa",
+  "q": "Al-Gharafa SC",
+  "title": "Al-Gharafa SC",
+  "file": "fb-al-gharafa.png",
+  "image": "Al-Gharafa_SC_logo.svg"
+ },
+ {
+  "key": "fb-daejeon",
+  "q": "Daejeon Hana Citizen",
+  "title": "Daejeon Hana Citizen",
+  "file": "fb-daejeon.png",
+  "image": "Daejeon_Hana_Citizen.svg"
+ },
+ {
+  "key": "fb-gamba",
+  "q": "Gamba Osaka",
+  "title": "Gamba Osaka",
+  "file": "fb-gamba.png",
+  "image": "Gamba_Osaka_logo.svg"
+ },
+ {
+  "key": "fb-jeonbuk",
+  "q": "Jeonbuk Hyundai Motors",
+  "title": "Jeonbuk Hyundai Motors",
+  "file": "fb-jeonbuk.png",
+  "image": "Jeonbuk_Hyundai_Motors.svg"
+ },
+ {
+  "key": "fb-jdt",
+  "q": "Johor Darul Ta'zim F.C.",
+  "title": "Johor Darul Ta'zim F.C.",
+  "file": "fb-jdt.png",
+  "image": "Johor_Darul_Ta'zim_F.C..svg"
+ },
+ {
+  "key": "fb-kashima",
+  "q": "Kashima Antlers",
+  "title": "Kashima Antlers",
+  "file": "fb-kashima.png",
+  "image": "Kashima_Antlers.svg"
+ },
+ {
+  "key": "fb-newcastle-jets",
+  "q": "Newcastle Jets FC",
+  "title": "Newcastle Jets FC",
+  "file": "fb-newcastle-jets.png",
+  "image": "Newcastle_United_Jets_Logo.svg"
+ },
+ {
+  "key": "fb-port-fc",
+  "q": "Port F.C. Thailand",
+  "title": "Port F.C.",
+  "file": "fb-port-fc.png",
+  "image": "Port_FC_logo.svg"
+ },
+ {
+  "key": "fb-vissel",
+  "q": "Vissel Kobe",
+  "title": "Vissel Kobe",
+  "file": "fb-vissel.png",
+  "image": "Vissel_Kobe_logo.svg"
+ },
+ {
+  "key": "fb-reus",
+  "q": "Reus FC Reddis",
+  "title": "Reus FC Reddis",
+  "file": "fb-reus.png",
+  "image": "Reus_FC_Reddis.svg"
+ },
+ {
+  "key": "fb-numancia",
+  "q": "CD Numancia",
+  "title": "CD Numancia",
+  "file": "fb-numancia.png",
+  "image": "CD_Numancia_logo.svg"
+ },
+ {
+  "key": "fb-sestao",
+  "q": "Sestao River Club",
+  "title": "Sestao River Club",
+  "file": "fb-sestao.png",
+  "image": "Sestao_River_Club_logo.svg"
+ },
+ {
+  "key": "ncaa-alabama",
+  "q": "Alabama Crimson Tide men's basketball",
+  "title": "Alabama Crimson Tide men's basketball",
+  "file": "ncaa-alabama.png",
+  "image": "Alabama_Crimson_Tide_logo.svg"
+ },
+ {
+  "key": "ncaa-florida",
+  "q": "Florida Gators men's basketball",
+  "title": "Florida Gators men's basketball",
+  "file": "ncaa-florida.png",
+  "image": "Florida_Gators_men's_basketball_logo.svg"
+ },
+ {
+  "key": "ncaa-unc",
+  "q": "North Carolina Tar Heels men's basketball",
+  "title": "North Carolina Tar Heels men's basketball",
+  "file": "ncaa-unc.png",
+  "image": "North_Carolina_Tar_Heels_logo.svg"
+ },
+ {
+  "key": "hb-caen",
+  "q": "Caen Handball",
+  "wikiError": "no image on 2026–27 LNH Division 1"
+ },
+ {
+  "key": "vb-poitiers",
+  "q": "Stade Poitevin Volley Beach",
+  "wikiError": "no image on Centre sportif de la Ganterie"
+ },
+ {
+  "key": "vb-royan",
+  "q": "Royan volley-ball",
+  "wikiError": "no page"
+ },
+ {
+  "key": "c-afc-cl",
+  "q": "AFC Champions League Elite",
+  "title": "AFC Champions League Elite",
+  "file": "c-afc-cl.png",
+  "image": "AFC_Champions_League_Elite_logo.svg"
+ },
+ {
+  "key": "c-copa-del-rey",
+  "q": "Copa del Rey",
+  "title": "Copa del Rey",
+  "file": "c-copa-del-rey.png",
+  "image": "Copa_del_Rey_logo_(2021).svg"
+ },
+ {
+  "key": "c-uyl",
+  "q": "UEFA Youth League",
+  "title": "UEFA Youth League",
+  "file": "c-uyl.png",
+  "image": "UEFA_Youth_League.svg"
+ },
+ {
+  "key": "c-svns",
+  "q": "SVNS rugby sevens series",
+  "wikiError": "no image on 2026–27 SVNS"
+ },
+ {
+  "key": "c-davis",
+  "q": "Davis Cup",
+  "title": "Davis Cup",
+  "file": "c-davis.jpg",
+  "image": "Coupe_Davis_Finale_2018.jpg"
+ },
+ {
+  "key": "c-nedbank",
+  "q": "Nedbank Golf Challenge",
+  "title": "Nedbank Golf Challenge",
+  "file": "c-nedbank.png",
+  "image": "Nedbank_Golf_Challenge_logo.png"
+ },
+ {
+  "key": "c-nextgen",
+  "q": "Next Generation ATP Finals",
+  "wikiError": "no image on Next Gen ATP Finals"
+ },
+ {
+  "key": "c-psa",
+  "q": "Professional Squash Association",
+  "title": "Professional Squash Association",
+  "file": "c-psa.png",
+  "image": "Professional_Squash_Association_Logo.png"
+ },
+ {
+  "key": "c-efc",
+  "q": "Extreme Fighting Championship mixed martial arts South Africa",
+  "wikiError": "no image on Fatalities in mixed martial arts contests"
+ },
+ {
+  "key": "c-supercars",
+  "q": "Supercars Championship",
+  "title": "Supercars Championship",
+  "file": "c-supercars.png",
+  "image": "Supercars_Championship_Logo_2021.png"
+ },
+ {
+  "key": "c-f2",
+  "q": "FIA Formula 2 Championship",
+  "title": "FIA Formula 2 Championship",
+  "file": "c-f2.png",
+  "image": "FIA_Formula_2_Championship_logo_(2026).svg"
+ },
+ {
+  "key": "c-world-aquatics",
+  "q": "World Aquatics",
+  "wikiError": "no image on World Aquatics"
+ },
+ {
+  "key": "c-cyclocross",
+  "q": "UCI Cyclo-cross World Cup",
+  "wikiError": "no image on UCI Cyclo-cross World Cup"
+ },
+ {
+  "key": "c-caf",
+  "q": "Confederation of African Football",
+  "title": "Confederation of African Football",
+  "file": "c-caf.png",
+  "image": "Confederation_of_African_Football_logo.svg"
+ },
+ {
+  "key": "c-fim",
+  "q": "Fédération Internationale de Motocyclisme",
+  "title": "Fédération Internationale de Motocyclisme",
+  "file": "c-fim.png",
+  "image": "Fédération_Internationale_de_Motocyclisme_logo_(2024).svg"
+ },
+ {
+  "key": "c-let",
+  "q": "Ladies European Tour",
+  "title": "Ladies European Tour",
+  "file": "c-let.png",
+  "image": "Ladies_European_Tour_logo.png"
+ },
+ {
+  "key": "c-gtws",
+  "q": "Gran Turismo World Series",
+  "title": "Gran Turismo (series)",
+  "file": "c-gtws.png",
+  "image": "Gran_Turismo_stylised_series_logo_(black).svg"
+ },
+ {
+  "key": "c-fip",
+  "q": "International Padel Federation",
+  "wikiError": "no image on International Padel Federation"
  }
 ]
