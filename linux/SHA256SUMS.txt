@@ -1,0 +1,10 @@
+7d8c4551cd7bb8ca89253acd80d7343ca2407707553f32e3110578140e5fd58e  african-sports-broadcast-hub-2.3.2-aarch64.pkg.tar.zst
+8f0fdb84b4ddf626ed98c3262a38fdb830c2133e43cc477de64d2ffa02aea884  african-sports-broadcast-hub-2.3.2-aarch64.rpm
+cdb5b86670dab3158b9df3d52e434a96dab05e1a24ab932d86f5faa1a43b1969  african-sports-broadcast-hub-2.3.2-amd64.deb
+9e9c6f41000627c970836c56c7bf8c57e74c2f4eec5ac3cb908c508232bac4f3  african-sports-broadcast-hub-2.3.2-amd64.snap
+1d7b94049874f8dc969fea53a1b24b97a17467ee148a97eb954b3b29e1962b59  african-sports-broadcast-hub-2.3.2-arm64.deb
+bc8b5d7a84ba637847e6b823acaa8e113106f7bc0400c8c94acec2f4a6e88001  african-sports-broadcast-hub-2.3.2-arm64.tar.xz
+2fb48f6ec9d57aac122ae9343e0709f7a3184e99048f9b3b526d8cc59ae3bc3f  african-sports-broadcast-hub-2.3.2-x64.pkg.tar.zst
+f770a25cfbd8933f79ea26b6eeda11083760318205a43226585a16271ef6ee79  african-sports-broadcast-hub-2.3.2-x64.tar.xz
+c0741671aaff6b794309c87e7cc47e5c1764ebaa5d8a514d17c7f7adfc6124fb  african-sports-broadcast-hub-2.3.2-x86_64.flatpak
+d4ec2129d7bbd41390beffca7b907a50f7de04403a36c7bc00fe0bfe02351cd0  african-sports-broadcast-hub-2.3.2-x86_64.rpm

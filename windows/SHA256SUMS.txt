@@ -1,0 +1,2 @@
+be63576ef8d7f984db76285b7dcd922d4571c413cbf8fd3fd1d3f9ed88e15213  ASBH-Setup-2.3.2-arm64.exe
+ff6e57a1a032ff1efdac2f3fce149361d9c0ff9fbdba16b9089279b027905a55  ASBH-Setup-2.3.2-x64.exe
