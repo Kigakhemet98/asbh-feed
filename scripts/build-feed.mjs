@@ -69,7 +69,7 @@ const COMP = [[/^PL$/, 'Premier League'], [/^UNL/, 'UEFA Nations League'], [/^AF
   [/^SA ?L$|^Serie A/, 'Serie A'], [/^BL$|^Bundesliga/, 'Bundesliga'], [/^UCL$/, 'UEFA Champions League'], [/^UEL$/, 'UEFA Europa League'], [/^URC/, 'United Rugby Championship'], [/^F1\b/, 'Formula 1'],
   [/^Q AFCON/i, 'AFCON 2027 Qualifiers'], [/^UEFA NATIONS LEAGUE/i, 'UEFA Nations League'], [/^LA LIGA HYPERMOTION/i, 'LaLiga Hypermotion'], [/^LA ?LIGA\b/i, 'LaLiga'],
   [/^PREMIER LEAGUE/i, 'Premier League'], [/^SERIE A/i, 'Serie A'], [/^LIGUE 1/i, 'Ligue 1'], [/^UEFA CHAMPIONS LEAGUE/i, 'UEFA Champions League'], [/^UEFA EUROPA LEAGUE/i, 'UEFA Europa League']];
-const cleanComp = (c) => { for (const [re, v] of COMP) if (re.test(c)) return v; return c.replace(/\s+('\d\d|\d\d\/\d\d)\b/g, '').trim(); };
+const cleanComp = (c) => { const y = c.replace(/\s+('\d\d|\d\d\/\d\d)\b/g, '').trim(); for (const [re, v] of COMP) if (re.test(y) || re.test(c)) return v; return y; };
 const FIFA = { GHA: 'Ghana', SOM: 'Somalia', CMR: 'Cameroon', NAM: 'Namibia', ZAM: 'Zambia', BDI: 'Burundi', GAB: 'Gabon', LES: 'Lesotho', EGY: 'Egypt', MAW: 'Malawi', UGA: 'Uganda',
   BOT: 'Botswana', ANG: 'Angola', SSD: 'South Sudan', ZIM: 'Zimbabwe', GEQ: 'Equatorial Guinea', KEN: 'Kenya', RSA: 'South Africa', NGR: 'Nigeria', TAN: 'Tanzania', CPV: 'Cape Verde',
   LBR: 'Liberia', MOZ: 'Mozambique', ETH: 'Ethiopia', MAR: 'Morocco', NIG: 'Niger', CIV: "Cote d'Ivoire", GAM: 'The Gambia', GUI: 'Guinea', ERI: 'Eritrea', COD: 'DR Congo', SLE: 'Sierra Leone',
@@ -80,7 +80,7 @@ const FIFA = { GHA: 'Ghana', SOM: 'Somalia', CMR: 'Cameroon', NAM: 'Namibia', ZA
   SVN: 'Slovenia', SUI: 'Switzerland', NIR: 'Northern Ireland', UKR: 'Ukraine', ITA: 'Italy', SCO: 'Scotland', GEO: 'Georgia', ALB: 'Albania', MKD: 'North Macedonia', HUN: 'Hungary',
   POL: 'Poland', ARM: 'Armenia', BLR: 'Belarus', EST: 'Estonia', BUL: 'Bulgaria', FRA: 'France', FRO: 'Faroe Islands', AUT: 'Austria', IRL: 'Republic of Ireland', LIE: 'Liechtenstein',
   AZE: 'Azerbaijan', NZL: 'New Zealand', IND: 'India', AUS: 'Australia', BAN: 'Bangladesh', ARG: 'Argentina', JPN: 'Japan', FIJ: 'Fiji', IRE: 'Ireland', PAK: 'Pakistan', SRI: 'Sri Lanka', WIN: 'West Indies' };
-const CLUB_LEAGUE = /^(li|le|la|lf|pl|premier league|serie a|ligue ?1|la ?liga|nba|bundesliga)\b/i;   // club codes there: ANG = Angers, not Angola
+const CLUB_LEAGUE = /^(li|le|la|lf|pl|premier league|serie a|ligue ?[12]|la ?liga|nba|bundesliga|ucl|uel|uecl|uyl|uefa|champions league|europa|efl|championship|urc|united rugby|gpr|premiership|betway|dfb|copa del rey|caf champions|caf confed)\b/i;   // club codes there: ANG = Angers, not Angola
 const expand = (d, c = '') => (CLUB_LEAGUE.test(c) ? d : d.replace(/\b([A-Z]{3})\b(?= v )|(?<= v )\b([A-Z]{3})\b/g, (x) => FIFA[x] || x)).replace(/^D(\d) M(\d)$/, 'Day $1 · Singles $2').replace(/^D(\d) Dbls (\d)$/, 'Day $1 · Doubles $2');   // same as the apps
 
 /* French (myt.mu / CANAL+) country names → the English names the apps use */
@@ -101,7 +101,7 @@ const titleCase = (s) => s.toLowerCase().replace(/(^|[\s(/-])([a-zà-ÿ])/g, (m,
 
 /* ---------- SuperSport ---------- */
 const SS_NUM = { 128: 'ss-wwe', 199: 'ss-events', 200: 'ss-blitz', 201: 'ss-grandstand', 203: 'ss-premier-league', 204: 'ss-laliga', 224: 'ss-laliga', 205: 'ss-football', 206: 'ss-football-plus', 207: 'ss-kickoff', 208: 'ss-africa',
-  209: 'ss-action', 210: 'ss-extra-1', 211: 'ss-rugby', 212: 'ss-cricket', 213: 'ss-golf', 214: 'ss-tennis', 215: 'ss-motorsport', 217: 'ss-extra-2', 218: 'espn', 219: 'espn2', 222: 'ss-football-plus', 235: 'ss-motorsport',
+  209: 'ss-action', 210: 'ss-extra-1', 211: 'ss-rugby', 212: 'ss-cricket', 213: 'ss-golf', 214: 'ss-tennis', 215: 'ss-motorsport', 216: 'ss-swahili', 217: 'ss-extra-2', 218: 'espn', 219: 'espn2', 222: 'ss-football-plus', 235: 'ss-motorsport',
   241: 'ss-maximo-1', 242: 'ss-maximo-2', 243: 'ss-swahili', 244: 'awsn', 245: 'ss-stream-245', 246: 'ss-stream-246', 247: 'ss-stream-247', 248: 'ss-stream-248', 950: 'ss-stream-950', 951: 'ss-stream-951', 952: 'ss-stream-952' };
 async function supersport() {
   const rows = await get(`https://supersport.com/apix/guide/v6/tvguide?countryCode=ke&startDateTime=${day(0)}&endDateTime=${day(DAYS)}&removeCompletedEvents=true`);
@@ -665,10 +665,52 @@ const OTA = {
   ].concat(rw.rights),
   compLogos: [
     { comp: '^mls\\b|major league soccer|^leagues cup', logo: { light: RAW + 'mls-on-light.png', dark: RAW + 'mls-on-dark.png' } },
-    { comp: 'afc asian cup|^asian cup', logo: { light: RAW + 'afc-asian-cup.png', dark: RAW + 'afc-asian-cup-on-dark.png' } }
+    { comp: 'afc asian cup|^asian cup', logo: { light: RAW + 'afc-asian-cup.png', dark: RAW + 'afc-asian-cup-on-dark.png' } },
+    { comp: "^afc champions league", logo: RAW + 'comps/c-afc-cl.png' },
+    { comp: "^caf awards|^caf pr\u00e9mios", logo: { light: RAW + 'comps/c-caf.png', dark: RAW + 'comps/c-caf-on-dark.png' } },
+    { comp: "^copa del rey", logo: { light: RAW + 'comps/c-copa-del-rey.png', dark: RAW + 'comps/c-copa-del-rey-on-dark.png' } },
+    { comp: "^formula 2|^f2$|^fia formula 2", logo: { light: RAW + 'comps/c-f2.png', dark: RAW + 'comps/c-f2-on-dark.png' } },
+    { comp: "^fim\\b", logo: RAW + 'comps/c-fim.png' },
+    { comp: "^gtws|gran turismo", logo: { light: RAW + 'comps/c-gtws.png', dark: RAW + 'comps/c-gtws-on-dark.png' } },
+    { comp: "^\\(w\\) euro tour|ladies european tour", logo: { light: RAW + 'comps/c-let.png', dark: RAW + 'comps/c-let-on-dark.png' } },
+    { comp: "^nedbank golf", logo: RAW + 'comps/c-nedbank.png' },
+    { comp: "^psa\\b|squash", logo: { light: RAW + 'comps/c-psa.png', dark: RAW + 'comps/c-psa-on-dark.png' } },
+    { comp: "^supercars", logo: { light: RAW + 'comps/c-supercars.png', dark: RAW + 'comps/c-supercars-on-dark.png' } },
+    { comp: "^uefa youth league", logo: RAW + 'comps/c-uyl.png' },
+    { comp: "^hsbc svns|^svns|rugby sevens", logo: { light: RAW + 'comps/c-svns.png', dark: RAW + 'comps/c-svns-on-dark.png' } },
+    { comp: "^next gen atp", logo: RAW + 'comps/c-nextgen.png' },
+    { comp: "^efc\\b", logo: { light: RAW + 'comps/c-efc.png', dark: RAW + 'comps/c-efc-on-dark.png' } },
+    { comp: "world aquatics|^was champs", logo: RAW + 'comps/c-world-aquatics.png' },
+    { comp: "^padel$|fip finals|^fip\\b", logo: { light: RAW + 'comps/c-fip.png', dark: RAW + 'comps/c-fip-on-dark.png' } }
   ]
 };
 /* newest app version – apps from 2.2.9 show a "New version available" banner (once a day) when this is newer than them */
+/* team crests sent over the air (apps 2.3.2 and later add them to their team list) */
+const OTA_TEAMS = [
+  { id: 'ota-fb-magesi', name: "Magesi", sport: 'football', aliases: ["magesi", "magesi-fc"], comps: ["Betway Premiership", "DStv Diski Challenge"], logo: RAW + 'teams/fb-magesi.png' },
+  { id: 'ota-fb-diriyah', name: "Al Diriyah", sport: 'football', aliases: ["al-diriyah", "diriyah", "diriyah-club", "al-diriyah-club"], comps: ["Saudi Pro League"], logo: RAW + 'teams/fb-diriyah.png' },
+  { id: 'ota-fb-afc-leopards', name: "AFC Leopards", sport: 'football', aliases: ["afc-leopards", "afc-leopard", "afc-leopards-sc"], comps: ["Kenyan Premier League"], logo: RAW + 'teams/fb-afc-leopards.png' },
+  { id: 'ota-fb-tusker', name: "Tusker", sport: 'football', aliases: ["tusker", "tusker-fc"], comps: ["Kenyan Premier League"], logo: RAW + 'teams/fb-tusker.png' },
+  { id: 'ota-fb-al-ahli-tripoli', name: "Al Ahli Tripoli", sport: 'football', aliases: ["al-ahli-tripoli", "al-ahli-sc-tripoli", "al-ahili-tripoli"], comps: ["CAF Champions League"], logo: RAW + 'teams/fb-al-ahli-tripoli.png' },
+  { id: 'ota-fb-al-ain', name: "Al Ain", sport: 'football', aliases: ["al-ain", "al-ain-fc"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-al-ain.png' },
+  { id: 'ota-fb-al-gharafa', name: "Al Gharafa", sport: 'football', aliases: ["al-gharafa", "al-gharafa-sc"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-al-gharafa.png' },
+  { id: 'ota-fb-daejeon', name: "Daejeon Hana Citizen", sport: 'football', aliases: ["daejeon-hana-citizen", "daejeon-hana", "daejeon"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-daejeon.png' },
+  { id: 'ota-fb-gamba', name: "Gamba Osaka", sport: 'football', aliases: ["gamba-osaka"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-gamba.png' },
+  { id: 'ota-fb-jeonbuk', name: "Jeonbuk Hyundai Motors", sport: 'football', aliases: ["jeonbuk-hyundai-motors", "jeonbuk", "jeonbuk-hyundai"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-jeonbuk.png' },
+  { id: 'ota-fb-jdt', name: "Johor Darul Ta'zim", sport: 'football', aliases: ["johor-darul-ta-zim", "jdt", "johor-darul-tazim", "johor-darul-ta-zim-fc"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-jdt.png' },
+  { id: 'ota-fb-kashima', name: "Kashima Antlers", sport: 'football', aliases: ["kashima-antlers"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-kashima.png' },
+  { id: 'ota-fb-newcastle-jets', name: "Newcastle Jets", sport: 'football', aliases: ["newcastle-jets", "newcastle-jets-fc"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-newcastle-jets.png' },
+  { id: 'ota-fb-port-fc', name: "Port FC", sport: 'football', aliases: ["port-fc"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-port-fc.png' },
+  { id: 'ota-fb-vissel', name: "Vissel Kobe", sport: 'football', aliases: ["vissel-kobe"], comps: ["AFC Champions League Elite"], logo: RAW + 'teams/fb-vissel.png' },
+  { id: 'ota-fb-reus', name: "Reus FC Reddis", sport: 'football', aliases: ["reus-fc-reddis", "reus", "cf-reus"], comps: ["Copa del Rey"], logo: RAW + 'teams/fb-reus.png' },
+  { id: 'ota-fb-numancia', name: "Numancia", sport: 'football', aliases: ["numancia", "cd-numancia"], comps: ["Copa del Rey"], logo: RAW + 'teams/fb-numancia.png' },
+  { id: 'ota-fb-sestao', name: "Sestao River", sport: 'football', aliases: ["sestao-river", "sestao", "sestao-river-club"], comps: ["Copa del Rey"], logo: RAW + 'teams/fb-sestao.png' },
+  { id: 'ota-ncaa-alabama', name: "Alabama Crimson Tide", sport: 'basketball', aliases: ["alabama-crimson-tide", "alabama"], comps: ["NCAA Basketball"], logo: RAW + 'teams/ncaa-alabama.png' },
+  { id: 'ota-ncaa-florida', name: "Florida Gators", sport: 'basketball', aliases: ["florida-gators", "florida"], comps: ["NCAA Basketball"], logo: RAW + 'teams/ncaa-florida.png' },
+  { id: 'ota-ncaa-unc', name: "North Carolina Tar Heels", sport: 'basketball', aliases: ["north-carolina-tar-heels", "north-carolina", "unc"], comps: ["NCAA Basketball"], logo: RAW + 'teams/ncaa-unc.png' },
+  { id: 'ota-hb-caen', name: "Caen Handball", sport: 'handball', aliases: ["caen-handball", "caen"], comps: ["French Handball · Starligue"], logo: RAW + 'teams/hb-caen.png' },
+  { id: 'ota-vb-poitiers', name: "Stade Poitevin Volley-Ball", sport: 'volleyball', aliases: ["stade-poitevin-volley-ball", "poitiers"], comps: ["Ligue A"], logos: { light: RAW + 'teams/vb-poitiers.png', dark: RAW + 'teams/vb-poitiers-on-dark.png' } }
+];
 const APP = { latest: '2.3.1', downloads: 'https://github.com/Kigakhemet98/asbh-feed#download-the-apps', notes: 'Free-to-air channels: UBC added, plus DStv, CANAL+, StarTimes, Azam and Zuku numbers for every national channel' };
 const feed = {
   version: 2,
@@ -688,6 +730,7 @@ const feed = {
     { id: 'zuku-tv', name: 'Zuku', kind: 'tv', providers: ['zuku', 'espn', 'sportytv'], logos: { light: RAW + 'zuku-on-light.png', dark: RAW + 'zuku-on-dark.png' }, regions: ['east'], countries: 'Kenya · Uganda · Tanzania', url: 'https://zuku.co.ke' }].concat(manual.platforms || []),
   rights: OTA.rights.concat(manual.rights || []),
   compLogos: OTA.compLogos.concat(manual.compLogos || []),
+  teams: OTA_TEAMS.concat(manual.teams || []),
   rightsWatch: rw.watch
 };
 fs.mkdirSync(path.join(ROOT, 'state'), { recursive: true });
