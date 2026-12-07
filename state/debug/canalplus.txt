@@ -1,9 +1,9 @@
-2026-12-07T00:18:16.781Z
+2026-12-07T08:26:47.967Z
 https://www.canalplus.com/rw/programme-tv/
 json responses: https://www.canalplus.com/rw/programme-tv/
 
 {
      "message": "Unexpected Request",
-     "ref": "0.10dbc017.1796602683.7beae388",
-     "ip": "40.81.46.211"
+     "ref": "0.8a1c1602.1796631994.d28950ec",
+     "ip": "172.184.211.147"
 }
