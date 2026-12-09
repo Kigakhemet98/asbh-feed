@@ -1,82 +1,82 @@
 {
  "version": 2,
  "app": {
-  "latest": "2.4.0",
+  "latest": "2.4.1",
   "downloads": "https://github.com/Kigakhemet98/asbh-feed#download-the-apps",
-  "notes": "New Material 3 design with light and dark mode, tablet and foldable layouts, no duplicate matches, logos that fix themselves, Uganda Premier League channels. Android: uninstall the old app first (new signing key)."
+  "notes": "Sports picker and sport pages, Follow favourites, no mixed-up teams, every Champions League match listed, SuperSport guides combined, logos no longer overlap."
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-09T16:38:32.662Z",
+ "updated": "2026-12-09T17:01:22.484Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
    "count": 359,
-   "at": "2026-12-09T16:34:40.998Z"
+   "at": "2026-12-09T16:55:38.660Z"
   },
   "bein": {
    "ok": true,
    "count": 131,
-   "at": "2026-12-09T16:34:43.906Z"
+   "at": "2026-12-09T16:55:40.608Z"
   },
   "nws": {
    "ok": true,
    "count": 34,
-   "at": "2026-12-09T16:34:46.221Z"
+   "at": "2026-12-09T16:55:43.833Z"
   },
   "azam": {
    "ok": true,
    "count": 4,
-   "at": "2026-12-09T16:34:55.218Z"
+   "at": "2026-12-09T16:55:56.068Z"
   },
   "startimes": {
    "ok": true,
-   "count": 31,
-   "at": "2026-12-09T16:37:40.913Z"
+   "count": 11,
+   "at": "2026-12-09T16:59:49.630Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-09T16:37:54.724Z"
+   "at": "2026-12-09T17:00:03.397Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-09T16:37:54.777Z"
+   "at": "2026-12-09T17:00:03.449Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-09T16:38:03.146Z"
+   "at": "2026-12-09T17:00:10.230Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T16:38:03.299Z"
+   "at": "2026-12-09T17:00:10.409Z"
   },
   "sport24": {
    "ok": true,
    "count": 66,
-   "at": "2026-12-09T16:38:05.247Z"
+   "at": "2026-12-09T17:00:55.158Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-09T16:38:05.419Z"
+   "at": "2026-12-09T17:00:55.303Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 3,
-   "at": "2026-12-09T16:38:05.782Z"
+   "at": "2026-12-09T17:00:55.786Z"
   },
   "ssMedia": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T16:38:27.107Z"
+   "at": "2026-12-09T17:01:16.118Z"
   }
  },
  "assignments": [
@@ -137,21 +137,6 @@
   }
  ],
  "events": [
-  {
-   "start": "2026-12-09T12:55:00.000Z",
-   "end": "2026-12-09T14:55:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Youth League",
-   "detail": "Arsenal v Real Madrid",
-   "channels": [
-    "ss-kickoff",
-    "nws-1"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · New World Sport guide (my.t)",
-   "home": "Arsenal",
-   "away": "Real Madrid"
-  },
   {
    "start": "2026-12-09T13:00:00.000Z",
    "end": "2026-12-09T15:00:00.000Z",
@@ -8378,7 +8363,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-09T16:38:31.884Z",
+   "checked": "2026-12-09T17:01:21.650Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -8406,7 +8391,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-09T16:38:32.311Z",
+   "checked": "2026-12-09T17:01:22.130Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -8427,7 +8412,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-09T16:38:32.662Z",
+   "checked": "2026-12-09T17:01:22.484Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
