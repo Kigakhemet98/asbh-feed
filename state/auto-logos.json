@@ -183,7 +183,7 @@
   {
    "key": "football:egnatia-rrogozhine",
    "id": "auto-football-egnatia-rrogozhine",
-   "name": "Egnatia Rrogozhin\u00eb",
+   "name": "Egnatia Rrogozhinë",
    "sport": "football",
    "aliases": [
     "egnatia-rrogozhine"
@@ -732,21 +732,28 @@
   "football:y-africans": 1796824978530,
   "football:al-qadisah": 1796824978723,
   "football:kcca": 1796824983385,
-  "football:lugazi": 1796825561368,
-  "football:kataka": 1796825561551,
-  "football:blacks-power": 1796825561788,
-  "football:kigezi-homeboyz": 1796825561951,
-  "football:ntugasaze": 1796825562111,
-  "football:wellington-olympic": 1796825563094,
-  "comp:nkosi-cup-hockey": 1796825563298,
-  "comp:motsepe-champs": 1796825564888,
-  "comp:sorteio-da-copa-feminina-da-fifa": 1796825565892,
-  "comp:pdc-world-darts-championship": 1796825566208,
-  "comp:japan-rugby-league-one": 1796825566522,
-  "comp:fic": 1796825566710,
-  "comp:cyclo-cross-wc-w-elite-glasgow": 1796825568243,
-  "comp:pnc-championship": 1796825570362,
-  "comp:cyclo-cross-wc-w-elite-antwerp": 1796825570643,
-  "comp:spl-super-cup": 1796825570900
- }
+  "football:lugazi": 1796825912246,
+  "football:kataka": 1796825912442,
+  "football:blacks-power": 1796825912675,
+  "football:kigezi-homeboyz": 1796825912838,
+  "football:ntugasaze": 1796825913015,
+  "football:wellington-olympic": 1796825913964,
+  "comp:nkosi-cup-hockey": 1796825914240,
+  "comp:motsepe-champs": 1796825915780,
+  "comp:sorteio-da-copa-feminina-da-fifa": 1796825916748,
+  "comp:pdc-world-darts-championship": 1796825917057,
+  "comp:japan-rugby-league-one": 1796825917402,
+  "comp:fic": 1796825917582,
+  "comp:cyclo-cross-wc-w-elite-glasgow": 1796825919063,
+  "comp:pnc-championship": 1796825921095,
+  "comp:cyclo-cross-wc-w-elite-antwerp": 1796825921379,
+  "comp:spl-super-cup": 1796825921645
+ },
+ "block": [
+  "cricket:melbourne",
+  "cricket:sydney",
+  "football:arrows",
+  "nfl:north-texas",
+  "volleyball:saint-nazaire"
+ ]
 }

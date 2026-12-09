@@ -6,72 +6,72 @@
   "notes": "SuperSport Swahili (DStv 216) live guide, plus new team and league logos sent over the air"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-09T14:17:32.077Z",
+ "updated": "2026-12-09T14:20:46.187Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
    "count": 359,
-   "at": "2026-12-09T14:12:53.593Z"
+   "at": "2026-12-09T14:18:45.151Z"
   },
   "bein": {
    "ok": true,
    "count": 132,
-   "at": "2026-12-09T14:12:56.054Z"
+   "at": "2026-12-09T14:18:47.428Z"
   },
   "nws": {
    "ok": true,
    "count": 34,
-   "at": "2026-12-09T14:12:58.810Z"
+   "at": "2026-12-09T14:18:49.781Z"
   },
   "azam": {
    "ok": true,
    "count": 4,
-   "at": "2026-12-09T14:13:07.301Z"
+   "at": "2026-12-09T14:19:02.114Z"
   },
   "startimes": {
    "ok": true,
-   "count": 16,
-   "at": "2026-12-09T14:17:02.994Z"
+   "count": 173,
+   "at": "2026-12-09T14:20:18.586Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-09T14:17:16.766Z"
+   "at": "2026-12-09T14:20:32.412Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-09T14:17:16.874Z"
+   "at": "2026-12-09T14:20:32.466Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-09T14:17:24.797Z"
+   "at": "2026-12-09T14:20:39.263Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T14:17:25.007Z"
+   "at": "2026-12-09T14:20:39.399Z"
   },
   "sport24": {
    "ok": true,
    "count": 66,
-   "at": "2026-12-09T14:17:26.509Z"
+   "at": "2026-12-09T14:20:41.228Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-09T14:17:26.721Z"
+   "at": "2026-12-09T14:20:41.313Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 3,
-   "at": "2026-12-09T14:17:27.023Z"
+   "at": "2026-12-09T14:20:41.669Z"
   }
  },
  "assignments": [
@@ -139,6 +139,198 @@
    ],
    "channels": [
     "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-11T19:55:00.000Z",
+   "date": "2026-12-11",
+   "teams": [
+    "Elche",
+    "Sevilla"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T12:55:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Levante",
+    "Alaves"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T17:25:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Malaga",
+    "Barcelona"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T19:55:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Betis",
+    "Racing"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T12:55:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Atletico Madrid",
+    "Valencia"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T17:25:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Real Sociedad",
+    "Getafe"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T19:55:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Real Madrid",
+    "Osasuna"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-11T17:15:00.000Z",
+   "date": "2026-12-11",
+   "teams": [
+    "Al Ittihad",
+    "Al Ahli"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-11T19:55:00.000Z",
+   "date": "2026-12-11",
+   "teams": [
+    "Elche",
+    "Sevilla"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T12:55:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Levante",
+    "Alaves"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T15:10:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Villarreal",
+    "Rayo"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T12:55:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Atletico Madrid",
+    "Valencia"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T15:10:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Deportivo",
+    "Athletic Club"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T19:55:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Real Madrid",
+    "Osasuna"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-11T14:35:00.000Z",
+   "date": "2026-12-11",
+   "teams": [
+    "Al Kholood",
+    "Al Hilal"
+   ],
+   "channels": [
+    "st-world-football"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T17:00:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Esperanca",
+    "Samuel"
+   ],
+   "channels": [
+    "st-sports-arena"
    ],
    "source": "StarTimes guide (auto)"
   }
@@ -1852,10 +2044,11 @@
    "channels": [
     "espn",
     "nws-2",
-    "s24-extra"
+    "s24-extra",
+    "st-world-football"
    ],
    "status": "L",
-   "via": "SuperSport guide · New World Sport guide (my.t) · Sport 24 guide",
+   "via": "SuperSport guide · New World Sport guide (my.t) · Sport 24 guide · StarTimes guide",
    "home": "Al Kholood",
    "away": "Al Hilal"
   },
@@ -2018,10 +2211,11 @@
    "channels": [
     "espn",
     "nws-1",
-    "s24-extra"
+    "s24-extra",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · New World Sport guide (my.t) · Sport 24 guide",
+   "via": "SuperSport guide · New World Sport guide (my.t) · Sport 24 guide · StarTimes guide",
    "home": "Al Ittihad",
    "away": "Al Ahli"
   },
@@ -2185,10 +2379,12 @@
     "ss-football",
     "bein-english-1",
     "bein-1",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Elche",
    "away": "Sevilla"
   },
@@ -2566,10 +2762,12 @@
    "channels": [
     "ss-football",
     "bein-3",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Levante",
    "away": "Alaves"
   },
@@ -2715,10 +2913,11 @@
    "channels": [
     "ss-football",
     "bein-8",
-    "nws-3"
+    "nws-3",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Villarreal",
    "away": "Rayo"
   },
@@ -2908,10 +3107,11 @@
     "ss-football",
     "bein-4",
     "bein-english-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Malaga",
    "away": "Barcelona"
   },
@@ -3121,10 +3321,11 @@
     "ss-football",
     "bein-4",
     "bein-english-1",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Betis",
    "away": "Racing"
   },
@@ -3497,10 +3698,12 @@
    "channels": [
     "ss-football",
     "bein-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Atletico Madrid",
    "away": "Valencia"
   },
@@ -3660,10 +3863,11 @@
    "channels": [
     "ss-football",
     "bein-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Deportivo",
    "away": "Athletic Club"
   },
@@ -3863,10 +4067,11 @@
    "channels": [
     "ss-football",
     "bein-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Real Sociedad",
    "away": "Getafe"
   },
@@ -3999,10 +4204,12 @@
    "channels": [
     "ss-football",
     "bein-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Real Madrid",
    "away": "Osasuna"
   },
@@ -7445,22 +7652,6 @@
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-hapoel-be-er-sheva.png"
   },
   {
-   "key": "volleyball:saint-nazaire",
-   "id": "auto-volleyball-saint-nazaire",
-   "name": "Saint-Nazaire",
-   "sport": "volleyball",
-   "aliases": [
-    "saint-nazaire"
-   ],
-   "comps": [
-    "Volleyball"
-   ],
-   "file": "auto/volleyball-saint-nazaire.png",
-   "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_Volleyball",
-   "image": "Logo_Paris_SG_1992.svg",
-   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/volleyball-saint-nazaire.png"
-  },
-  {
    "key": "football:plzen",
    "id": "auto-football-plzen",
    "name": "Plzen",
@@ -7541,22 +7732,6 @@
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/rugby-verblitz.png"
   },
   {
-   "key": "cricket:melbourne",
-   "id": "auto-cricket-melbourne",
-   "name": "Melbourne",
-   "sport": "cricket",
-   "aliases": [
-    "melbourne"
-   ],
-   "comps": [
-    "Big Bash League"
-   ],
-   "file": "auto/cricket-melbourne.png",
-   "source": "https://en.wikipedia.org/wiki/Melbourne_Cricket_Club",
-   "image": "Melbourne_Cricket_Club_logo.svg",
-   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-melbourne.png"
-  },
-  {
    "key": "football:london-lionesses",
    "id": "auto-football-london-lionesses",
    "name": "London Lionesses",
@@ -7571,22 +7746,6 @@
    "source": "https://en.wikipedia.org/wiki/London_City_Lionesses",
    "image": "London_City_Lionesses.svg",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-london-lionesses.png"
-  },
-  {
-   "key": "football:arrows",
-   "id": "auto-football-arrows",
-   "name": "Arrows",
-   "sport": "football",
-   "aliases": [
-    "arrows"
-   ],
-   "comps": [
-    "CCC"
-   ],
-   "file": "auto/football-arrows.png",
-   "source": "https://en.wikipedia.org/wiki/Lamontville_Golden_Arrows_F.C.",
-   "image": "Lamontville_Golden_Arrows_logo.svg",
-   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-arrows.png"
   },
   {
    "key": "rugby:spears",
@@ -7699,38 +7858,6 @@
    "source": "https://en.wikipedia.org/wiki/Kennesaw_State_Owls_football",
    "image": "Kennesaw_State_Owls_logo.svg",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-kennesaw.png"
-  },
-  {
-   "key": "nfl:north-texas",
-   "id": "auto-nfl-north-texas",
-   "name": "North Texas",
-   "sport": "nfl",
-   "aliases": [
-    "north-texas"
-   ],
-   "comps": [
-    "College Football"
-   ],
-   "file": "auto/nfl-north-texas.png",
-   "source": "https://en.wikipedia.org/wiki/2026_Texas_Longhorns_football_team",
-   "image": "Texas_Longhorns_logo.svg",
-   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-north-texas.png"
-  },
-  {
-   "key": "cricket:sydney",
-   "id": "auto-cricket-sydney",
-   "name": "Sydney",
-   "sport": "cricket",
-   "aliases": [
-    "sydney"
-   ],
-   "comps": [
-    "Big Bash League"
-   ],
-   "file": "auto/cricket-sydney.png",
-   "source": "https://en.wikipedia.org/wiki/Sydney_Thunder",
-   "image": "Sydney_Thunder_logo.svg",
-   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-sydney.png"
   },
   {
    "key": "football:palace",
@@ -8101,7 +8228,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-09T14:17:30.898Z",
+   "checked": "2026-12-09T14:20:45.431Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -8129,7 +8256,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-09T14:17:31.486Z",
+   "checked": "2026-12-09T14:20:45.830Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -8150,7 +8277,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-09T14:17:32.077Z",
+   "checked": "2026-12-09T14:20:46.187Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
