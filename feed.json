@@ -6,77 +6,77 @@
   "notes": "New Material 3 design with light and dark mode, tablet and foldable layouts, no duplicate matches, logos that fix themselves, Uganda Premier League channels. Android: uninstall the old app first (new signing key)."
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-09T16:17:51.719Z",
+ "updated": "2026-12-09T16:26:30.010Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
    "count": 359,
-   "at": "2026-12-09T16:12:34.479Z"
+   "at": "2026-12-09T16:22:30.840Z"
   },
   "bein": {
    "ok": true,
    "count": 131,
-   "at": "2026-12-09T16:12:36.376Z"
+   "at": "2026-12-09T16:22:32.200Z"
   },
   "nws": {
    "ok": true,
    "count": 34,
-   "at": "2026-12-09T16:12:38.994Z"
+   "at": "2026-12-09T16:22:34.624Z"
   },
   "azam": {
    "ok": true,
    "count": 4,
-   "at": "2026-12-09T16:12:49.715Z"
+   "at": "2026-12-09T16:22:45.532Z"
   },
   "startimes": {
    "ok": true,
-   "count": 72,
-   "at": "2026-12-09T16:15:56.522Z"
+   "count": 169,
+   "at": "2026-12-09T16:24:19.881Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-09T16:16:10.219Z"
+   "at": "2026-12-09T16:24:33.528Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-09T16:16:10.271Z"
+   "at": "2026-12-09T16:24:33.580Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-09T16:16:17.199Z"
+   "at": "2026-12-09T16:24:40.109Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T16:16:17.370Z"
+   "at": "2026-12-09T16:24:40.279Z"
   },
   "sport24": {
    "ok": true,
    "count": 66,
-   "at": "2026-12-09T16:16:18.342Z"
+   "at": "2026-12-09T16:25:21.546Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-09T16:16:18.391Z"
+   "at": "2026-12-09T16:25:21.623Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 3,
-   "at": "2026-12-09T16:16:18.591Z"
+   "at": "2026-12-09T16:25:21.823Z"
   },
   "ssMedia": {
    "ok": true,
-   "count": 293,
-   "at": "2026-12-09T16:16:36.153Z"
+   "count": 0,
+   "at": "2026-12-09T16:25:43.565Z"
   }
  },
  "assignments": [
@@ -136,14 +136,158 @@
    "source": "CANAL+ Afrique · AFCON 2027 qualifiers, group stage matchday 3"
   },
   {
-   "start": "2026-12-09T18:55:00.000Z",
-   "date": "2026-12-09",
+   "start": "2026-12-11T19:55:00.000Z",
+   "date": "2026-12-11",
    "teams": [
-    "Rayo Vallecano",
-    "Athletic Club"
+    "Elche CF",
+    "Sevilla FC"
    ],
    "channels": [
     "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T12:55:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Levante UD",
+    "Deportivo Alavès"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T17:25:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Malaga CF",
+    "FC Barcelona"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T12:55:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Atletico Madrid",
+    "Valencia CF"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T17:25:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Real Sociedad",
+    "Getafe CF"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T19:55:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Real Madrid",
+    "CA Osasuna"
+   ],
+   "channels": [
+    "st-sports-premium"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-11T17:15:00.000Z",
+   "date": "2026-12-11",
+   "teams": [
+    "Al Ittihad",
+    "Al Ahli"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-11T19:55:00.000Z",
+   "date": "2026-12-11",
+   "teams": [
+    "Elche CF",
+    "Sevilla FC"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T12:55:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Levante UD",
+    "Deportivo Alavès"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-12T15:10:00.000Z",
+   "date": "2026-12-12",
+   "teams": [
+    "Villarreal CF",
+    "Rayo Vallecano"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T12:55:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Atletico Madrid",
+    "Valencia CF"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T15:10:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Deportivo La Coruna",
+    "Athletic Club"
+   ],
+   "channels": [
+    "st-sports-life"
+   ],
+   "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-13T19:55:00.000Z",
+   "date": "2026-12-13",
+   "teams": [
+    "Real Madrid",
+    "CA Osasuna"
+   ],
+   "channels": [
+    "st-sports-life"
    ],
    "source": "StarTimes guide (auto)"
   },
@@ -181,11 +325,10 @@
    "detail": "Arsenal v Real Madrid",
    "channels": [
     "ss-kickoff",
-    "ss-maximo-1",
     "nws-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · New World Sport guide (my.t)",
+   "via": "SuperSport guide · New World Sport guide (my.t)",
    "home": "Arsenal",
    "away": "Real Madrid"
   },
@@ -202,21 +345,6 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-09T13:00:00.000Z",
-   "end": "2026-12-09T15:00:00.000Z",
-   "sport": "tennis",
-   "comp": "Next Gen ATP Finals",
-   "detail": "Day 1: Match 1: Moise Kouame v Pierluigi Basile",
-   "channels": [
-    "ss-tennis"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Day 1: Match 1: Moise Kouame",
-   "away": "Pierluigi Basile"
-  },
-  {
    "start": "2026-12-09T13:45:00.000Z",
    "end": "2026-12-09T15:45:00.000Z",
    "sport": "football",
@@ -231,51 +359,19 @@
    "away": "Al Jazira Club"
   },
   {
-   "start": "2026-12-09T13:55:00.000Z",
-   "end": "2026-12-09T16:00:00.000Z",
-   "sport": "rugby",
-   "comp": "Junior Women's Incoming Friendly",
-   "detail": "U20 Match 2: South Africa v Netherlands",
-   "channels": [
-    "ss-rugby"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "U20 Match 2: South Africa",
-   "away": "Netherlands"
-  },
-  {
    "start": "2026-12-09T14:55:00.000Z",
    "end": "2026-12-09T17:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Youth League",
-   "detail": "PSV Eindhoven v Atletico Madrid",
+   "detail": "PSV v Atletico Madrid",
    "channels": [
     "ss-kickoff",
-    "ss-maximo-1",
     "bein-english-2"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
-   "home": "PSV Eindhoven",
+   "via": "SuperSport guide · beIN SPORTS guide",
+   "home": "PSV",
    "away": "Atletico Madrid"
-  },
-  {
-   "start": "2026-12-09T15:00:00.000Z",
-   "end": "2026-12-09T17:00:00.000Z",
-   "sport": "tennis",
-   "comp": "Next Gen ATP Finals",
-   "detail": "Day 1: Match 2: Rei SAkamoto v Jan Kumstat",
-   "channels": [
-    "ss-tennis",
-    "ss-grandstand"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Day 1: Match 2: Rei SAkamoto",
-   "away": "Jan Kumstat"
   },
   {
    "start": "2026-12-09T16:00:00.000Z",
@@ -333,21 +429,18 @@
    "away": "Mashujaa FC"
   },
   {
-   "start": "2026-12-09T16:55:00.000Z",
-   "end": "2026-12-09T19:00:00.000Z",
+   "start": "2026-12-09T16:15:00.000Z",
+   "end": "2026-12-09T19:45:00.000Z",
    "sport": "football",
-   "comp": "FIFA Intercontinental Cup",
-   "detail": "SE Palmeiras v Toluca FC",
+   "comp": "Football",
+   "detail": "Palmeiras v Deportivo Toluca",
    "channels": [
-    "ss-kickoff",
-    "ss-maximo-1",
     "bein-2"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule · beIN SPORTS guide",
-   "home": "SE Palmeiras",
-   "away": "Toluca FC"
+   "via": "beIN SPORTS guide",
+   "home": "Palmeiras",
+   "away": "Deportivo Toluca"
   },
   {
    "start": "2026-12-09T17:00:00.000Z",
@@ -369,14 +462,14 @@
    "end": "2026-12-09T19:30:00.000Z",
    "sport": "football",
    "comp": "Betway Premiership",
-   "detail": "AmaZulu v Milford FC",
+   "detail": "AmaZulu v Milford",
    "channels": [
     "ss-action"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "AmaZulu",
-   "away": "Milford FC"
+   "away": "Milford"
   },
   {
    "start": "2026-12-09T17:40:00.000Z",
@@ -395,7 +488,7 @@
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t) · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · Sport 24 guide",
    "home": "Real Betis",
    "away": "Como"
   },
@@ -413,7 +506,7 @@
     "nws-3"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Slovan Bratislava",
    "away": "Shakhtar Donetsk"
   },
@@ -430,50 +523,20 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-09T18:30:00.000Z",
-   "end": "2026-12-09T20:30:00.000Z",
-   "sport": "tennis",
-   "comp": "Next Gen ATP Finals",
-   "detail": "Day 1: Match 3: Federico Cina v Darwin Blanch",
-   "channels": [
-    "ss-tennis"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Day 1: Match 3: Federico Cina",
-   "away": "Darwin Blanch"
-  },
-  {
    "start": "2026-12-09T18:55:00.000Z",
    "end": "2026-12-09T21:00:00.000Z",
    "sport": "football",
    "comp": "LaLiga",
-   "detail": "Rayo Vallecano v Athletic Club",
+   "detail": "Rayo Vallecano v Athletic Bilbao",
    "channels": [
     "ss-africa",
     "bein-9",
-    "nws-7",
-    "st-sports-premium"
+    "nws-7"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Rayo Vallecano",
-   "away": "Athletic Club"
-  },
-  {
-   "start": "2026-12-09T19:45:00.000Z",
-   "end": "2026-12-09T22:15:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Champions League",
-   "detail": "PSV v Atlético de Madrid",
-   "channels": [
-    "bein-5"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "PSV",
-   "away": "Atlético de Madrid"
+   "away": "Athletic Bilbao"
   },
   {
    "start": "2026-12-09T19:52:00.000Z",
@@ -496,7 +559,7 @@
    "end": "2026-12-09T22:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Champions League",
-   "detail": "Borussia Dortmund v Internazionale",
+   "detail": "Borussia Dortmund v Inter",
    "channels": [
     "ss-swahili",
     "ss-grandstand",
@@ -508,7 +571,7 @@
    "status": "L",
    "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · Sport 24 guide",
    "home": "Borussia Dortmund",
-   "away": "Internazionale"
+   "away": "Inter"
   },
   {
    "start": "2026-12-09T19:55:00.000Z",
@@ -524,7 +587,7 @@
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Arsenal",
    "away": "Real Madrid"
   },
@@ -541,7 +604,7 @@
     "nws-2"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Liverpool",
    "away": "Porto"
   },
@@ -550,15 +613,14 @@
    "end": "2026-12-09T22:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Champions League",
-   "detail": "VfB Stuttgart v Lille",
+   "detail": "Stuttgart v Lille",
    "channels": [
     "ss-laliga",
-    "ss-football",
     "bein-6"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
-   "home": "VfB Stuttgart",
+   "via": "SuperSport guide · beIN SPORTS guide",
+   "home": "Stuttgart",
    "away": "Lille"
   },
   {
@@ -582,15 +644,15 @@
    "end": "2026-12-09T22:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Champions League",
-   "detail": "PSV Eindhoven v Atletico Madrid",
+   "detail": "PSV v Atletico Madrid",
    "channels": [
     "ss-kickoff",
-    "ss-maximo-1",
+    "bein-5",
     "nws-3"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · New World Sport guide (my.t)",
-   "home": "PSV Eindhoven",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "home": "PSV",
    "away": "Atletico Madrid"
   },
   {
@@ -598,7 +660,7 @@
    "end": "2026-12-09T22:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Champions League",
-   "detail": "Lens v Bodø / Glimt",
+   "detail": "Lens v Bodø/Glimt",
    "channels": [
     "ss-extra-1",
     "bein-8",
@@ -607,55 +669,7 @@
    "status": "L",
    "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Lens",
-   "away": "Bodø / Glimt"
-  },
-  {
-   "start": "2026-12-09T19:55:00.000Z",
-   "end": "2026-12-09T22:00:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Champions League",
-   "detail": "Borussia Dortmund v Inter Milan",
-   "channels": [
-    "ss-action",
-    "ss-grandstand",
-    "ss-maximo-1",
-    "ss-swahili"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Borussia Dortmund",
-   "away": "Inter Milan"
-  },
-  {
-   "start": "2026-12-09T19:55:00.000Z",
-   "end": "2026-12-09T22:00:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Champions League",
-   "detail": "Lens v FK Bod�/Glimt",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Lens",
-   "away": "FK Bod�/Glimt"
-  },
-  {
-   "start": "2026-12-09T19:55:00.000Z",
-   "end": "2026-12-09T22:00:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Champions League",
-   "detail": "LASK v Fenerbah�e",
-   "channels": [
-    "ss-laliga"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "LASK",
-   "away": "Fenerbah�e"
+   "away": "Bodø/Glimt"
   },
   {
    "start": "2026-12-09T20:30:00.000Z",
@@ -668,21 +682,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-09T20:30:00.000Z",
-   "end": "2026-12-09T22:30:00.000Z",
-   "sport": "tennis",
-   "comp": "Next Gen ATP Finals",
-   "detail": "Day 1: Match 4: Martin Landaluce v Joel Schwaerzler",
-   "channels": [
-    "ss-tennis"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Day 1: Match 4: Martin Landaluce",
-   "away": "Joel Schwaerzler"
   },
   {
    "start": "2026-12-09T22:30:00.000Z",
@@ -716,14 +715,14 @@
    "end": "2026-12-10T10:30:00.000Z",
    "sport": "cricket",
    "comp": "International Cricket · 1st Test Day 2",
-   "detail": "Australia v New Zealand 1st Test Day 2",
+   "detail": "Australia v New Zealand",
    "channels": [
     "ss-extra-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Australia",
-   "away": "New Zealand 1st Test Day 2"
+   "away": "New Zealand"
   },
   {
    "start": "2026-12-10T02:30:00.000Z",
@@ -747,11 +746,10 @@
    "comp": "International Cricket · 1st T20",
    "detail": "New Zealand v Bangladesh",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "New Zealand",
    "away": "Bangladesh"
   },
@@ -760,13 +758,13 @@
    "end": "2026-12-10T07:50:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Namibia v Malaysia",
+   "detail": "Namibia v Malaysia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Namibia",
+   "via": "SuperSport guide",
+   "home": "Namibia",
    "away": "Malaysia"
   },
   {
@@ -774,13 +772,13 @@
    "end": "2026-12-10T09:10:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: New Zealand v Ireland",
+   "detail": "New Zealand v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: New Zealand",
+   "via": "SuperSport guide",
+   "home": "New Zealand",
    "away": "Ireland"
   },
   {
@@ -788,15 +786,14 @@
    "end": "2026-12-10T15:30:00.000Z",
    "sport": "cricket",
    "comp": "International Cricket · Test Day 2",
-   "detail": "South Africa v India Test Day 2",
+   "detail": "South Africa v India",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "South Africa",
-   "away": "India Test Day 2"
+   "away": "India"
   },
   {
    "start": "2026-12-10T08:30:00.000Z",
@@ -805,37 +802,23 @@
    "comp": "Sunshine Tour AfrAsia Bank D1",
    "detail": "Sunshine Tour '27 AfrAsia Bank D1",
    "channels": [
-    "ss-golf"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
-  },
-  {
-   "start": "2026-12-10T09:00:00.000Z",
-   "end": "2026-12-10T10:00:00.000Z",
-   "sport": "football",
-   "comp": "PSL Press Conference",
-   "detail": "Carling Knockout Press Conference",
-   "channels": [
-    "ss-africa",
-    "ss-blitz"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-10T09:10:00.000Z",
    "end": "2026-12-10T10:50:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: South Africa v Zimbabwe",
+   "detail": "South Africa v Zimbabwe",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "Zimbabwe"
   },
   {
@@ -843,13 +826,13 @@
    "end": "2026-12-10T12:10:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: Namibia v New Zealand",
+   "detail": "Namibia v New Zealand",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: Namibia",
+   "via": "SuperSport guide",
+   "home": "Namibia",
    "away": "New Zealand"
   },
   {
@@ -872,10 +855,10 @@
    "comp": "Nkosi Cup (hockey)",
    "detail": "Malaysia v USA",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Malaysia",
    "away": "USA"
   },
@@ -889,20 +872,20 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-10T13:30:00.000Z",
    "end": "2026-12-10T15:10:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: South Africa v Ireland",
+   "detail": "South Africa v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "Ireland"
   },
   {
@@ -942,20 +925,20 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-10T15:10:00.000Z",
    "end": "2026-12-10T16:30:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Australia v Malaysia",
+   "detail": "Australia v Malaysia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Australia",
+   "via": "SuperSport guide",
+   "home": "Australia",
    "away": "Malaysia"
   },
   {
@@ -979,11 +962,10 @@
    "comp": "International Cricket · 1st T20",
    "detail": "South Africa v Bangladesh",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "South Africa",
    "away": "Bangladesh"
   },
@@ -1018,27 +1000,14 @@
    "end": "2026-12-10T17:50:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Namibia v Zimbabwe",
+   "detail": "Namibia v Zimbabwe",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Namibia",
+   "via": "SuperSport guide",
+   "home": "Namibia",
    "away": "Zimbabwe"
-  },
-  {
-   "start": "2026-12-10T16:30:00.000Z",
-   "end": "2026-12-10T17:30:00.000Z",
-   "sport": "football",
-   "comp": "The Line Up",
-   "detail": "Ep 86",
-   "channels": [
-    "ss-africa"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-10T17:00:00.000Z",
@@ -1241,19 +1210,17 @@
    "end": "2026-12-10T19:45:00.000Z",
    "sport": "football",
    "comp": "UEFA Europa League",
-   "detail": "Olympique Marseille v Celta Vigo",
+   "detail": "Olympique Marseille v Celta de Vigo",
    "channels": [
     "ss-swahili",
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-2",
     "nws-2"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Olympique Marseille",
-   "away": "Celta Vigo"
+   "away": "Celta de Vigo"
   },
   {
    "start": "2026-12-10T17:40:00.000Z",
@@ -1266,7 +1233,7 @@
     "bein-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Trabzonspor",
    "away": "FK Jablonec"
   },
@@ -1278,11 +1245,10 @@
    "detail": "Jagiellonia Bialystok v Crystal Palace",
    "channels": [
     "ss-premier-league",
-    "ss-maximo-2",
     "nws-4"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · New World Sport guide (my.t)",
+   "via": "SuperSport guide · New World Sport guide (my.t)",
    "home": "Jagiellonia Bialystok",
    "away": "Crystal Palace"
   },
@@ -1294,11 +1260,10 @@
    "detail": "Omonia Nicosia v Celtic",
    "channels": [
     "ss-laliga",
-    "ss-football",
     "bein-9"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Omonia Nicosia",
    "away": "Celtic"
   },
@@ -1310,13 +1275,11 @@
    "detail": "Hapoel Beer Sheva v Juventus",
    "channels": [
     "ss-kickoff",
-    "ss-football-plus",
-    "ss-maximo-1",
     "bein-english-2",
     "nws-3"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Hapoel Beer Sheva",
    "away": "Juventus"
   },
@@ -1368,13 +1331,13 @@
    "end": "2026-12-10T19:10:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: South Africa v Ireland",
+   "detail": "South Africa v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "Ireland"
   },
   {
@@ -1390,19 +1353,6 @@
    "via": "beIN SPORTS guide",
    "home": "Nice",
    "away": "Saint-Nazaire"
-  },
-  {
-   "start": "2026-12-10T19:00:00.000Z",
-   "end": "2026-12-10T20:00:00.000Z",
-   "sport": "football",
-   "comp": "Soccer Africa",
-   "detail": "Ep 1050",
-   "channels": [
-    "ss-africa"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-10T19:50:00.000Z",
@@ -1446,6 +1396,20 @@
    "via": "beIN SPORTS guide",
    "home": "Thun",
    "away": "Gent"
+  },
+  {
+   "start": "2026-12-10T19:50:00.000Z",
+   "end": "2026-12-10T22:00:00.000Z",
+   "sport": "football",
+   "comp": "UEFA Europa League",
+   "detail": "Olympique Lyonnais v Union Saint-Gilloise",
+   "channels": [
+    "bein-5"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Olympique Lyonnais",
+   "away": "Union Saint-Gilloise"
   },
   {
    "start": "2026-12-10T19:50:00.000Z",
@@ -1551,17 +1515,15 @@
    "end": "2026-12-10T22:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Europa League",
-   "detail": "SL Benfica v OFI Crete FC",
+   "detail": "Benfica v OFI Crete FC",
    "channels": [
-    "ss-events",
-    "ss-football",
-    "ss-maximo-1",
+    "ss-tbc",
     "bein-xtra-1",
     "nws-4"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
-   "home": "SL Benfica",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
+   "home": "Benfica",
    "away": "OFI Crete FC"
   },
   {
@@ -1574,15 +1536,13 @@
     "ss-swahili",
     "ss-kickoff",
     "ss-maximo-2",
-    "ss-premier-league",
-    "ss-football-plus",
     "bein-1",
     "bein-english-1",
     "nws-2",
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t) · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · Sport 24 guide",
    "home": "AC Milan",
    "away": "Sunderland"
   },
@@ -1591,14 +1551,14 @@
    "end": "2026-12-10T22:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Europa League",
-   "detail": "AFC Bournemouth v Viktoria Plzen",
+   "detail": "Bournemouth v Viktoria Plzen",
    "channels": [
     "ss-football-plus",
     "bein-4"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
-   "home": "AFC Bournemouth",
+   "via": "SuperSport guide · beIN SPORTS guide",
+   "home": "Bournemouth",
    "away": "Viktoria Plzen"
   },
   {
@@ -1624,13 +1584,12 @@
    "detail": "Bayer 04 Leverkusen v Beşiktaş",
    "channels": [
     "ss-laliga",
-    "ss-football",
     "bein-2",
     "nws-1",
     "s24-extra"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t) · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · Sport 24 guide",
    "home": "Bayer 04 Leverkusen",
    "away": "Beşiktaş"
   },
@@ -1641,31 +1600,12 @@
    "comp": "UEFA Europa League",
    "detail": "Real Sociedad v SCU Torrense",
    "channels": [
-    "ss-football",
-    "ss-laliga",
-    "ss-maximo-1"
+    "ss-football"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Real Sociedad",
    "away": "SCU Torrense"
-  },
-  {
-   "start": "2026-12-10T19:55:00.000Z",
-   "end": "2026-12-10T22:00:00.000Z",
-   "sport": "football",
-   "comp": "UEFA EL:",
-   "detail": "Olympique Lyonnais v Union Saint-Gilloise",
-   "channels": [
-    "ss-premier-league",
-    "ss-kickoff",
-    "bein-5"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule · beIN SPORTS guide",
-   "home": "Olympique Lyonnais",
-   "away": "Union Saint-Gilloise"
   },
   {
    "start": "2026-12-10T20:00:00.000Z",
@@ -1678,7 +1618,7 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-10T20:00:00.000Z",
@@ -1756,29 +1696,28 @@
    "end": "2026-12-11T07:35:00.000Z",
    "sport": "cricket",
    "comp": "International Cricket · 1st Test Day 3",
-   "detail": "Australia v New Zealand 1st Test Day 3",
+   "detail": "Australia v New Zealand",
    "channels": [
     "ss-grandstand",
-    "ss-extra-1",
-    "ss-cricket"
+    "ss-extra-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Australia",
-   "away": "New Zealand 1st Test Day 3"
+   "away": "New Zealand"
   },
   {
    "start": "2026-12-11T06:50:00.000Z",
    "end": "2026-12-11T08:05:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: Australia v Ireland",
+   "detail": "Australia v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: Australia",
+   "via": "SuperSport guide",
+   "home": "Australia",
    "away": "Ireland"
   },
   {
@@ -1800,28 +1739,27 @@
    "end": "2026-12-11T15:55:00.000Z",
    "sport": "cricket",
    "comp": "International Cricket · Test Day 3",
-   "detail": "South Africa v India Test Day 3",
+   "detail": "South Africa v India",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "South Africa",
-   "away": "India Test Day 3"
+   "away": "India"
   },
   {
    "start": "2026-12-11T08:05:00.000Z",
    "end": "2026-12-11T09:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: South Africa v New Zealand",
+   "detail": "South Africa v New Zealand",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "New Zealand"
   },
   {
@@ -1831,10 +1769,10 @@
    "comp": "Sunshine Tour AfrAsia Bank D2",
    "detail": "Sunshine Tour '27 AfrAsia Bank D2",
    "channels": [
-    "ss-golf"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-11T08:45:00.000Z",
@@ -1857,27 +1795,12 @@
    "comp": "Nkosi Cup (hockey)",
    "detail": "Namibia v USA",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Namibia",
    "away": "USA"
-  },
-  {
-   "start": "2026-12-11T11:00:00.000Z",
-   "end": "2026-12-11T13:00:00.000Z",
-   "sport": "wwe",
-   "comp": "WWE SmackDown",
-   "detail": "Ep 1425",
-   "channels": [
-    "ss-africa",
-    "ss-maximo-1",
-    "ss-wwe"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-11T11:00:00.000Z",
@@ -1898,13 +1821,13 @@
    "end": "2026-12-11T12:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Australia v Zimbabwe",
+   "detail": "Australia v Zimbabwe",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Australia",
+   "via": "SuperSport guide",
+   "home": "Australia",
    "away": "Zimbabwe"
   },
   {
@@ -1937,13 +1860,13 @@
    "end": "2026-12-11T13:35:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Namibia v Ireland",
+   "detail": "Namibia v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Namibia",
+   "via": "SuperSport guide",
+   "home": "Namibia",
    "away": "Ireland"
   },
   {
@@ -1970,21 +1893,21 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-11T13:25:00.000Z",
    "end": "2026-12-11T15:30:00.000Z",
    "sport": "football",
    "comp": "Motsepe Champs",
-   "detail": "Hungry Lions FC v Leicesterford City FC",
+   "detail": "HL v LFC",
    "channels": [
     "ss-africa"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Hungry Lions FC",
-   "away": "Leicesterford City FC"
+   "via": "SuperSport guide",
+   "home": "HL",
+   "away": "LFC"
   },
   {
    "start": "2026-12-11T13:30:00.000Z",
@@ -2004,13 +1927,13 @@
    "end": "2026-12-11T15:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: South Africa v New Zealand",
+   "detail": "South Africa v New Zealand",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "New Zealand"
   },
   {
@@ -2024,23 +1947,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-11T14:00:00.000Z",
-   "end": "2026-12-11T20:00:00.000Z",
-   "sport": "other",
-   "comp": "PFL MENA",
-   "detail": "Welterweight Bout: Abdelkrim Zouad v Badreddine Diani",
-   "channels": [
-    "ss-action",
-    "ss-maximo-1",
-    "ss-grandstand"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Welterweight Bout: Abdelkrim Zouad",
-   "away": "Badreddine Diani"
   },
   {
    "start": "2026-12-11T14:35:00.000Z",
@@ -2069,20 +1975,20 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-11T15:20:00.000Z",
    "end": "2026-12-11T16:35:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: Australia v New Zealand",
+   "detail": "Australia v New Zealand",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: Australia",
+   "via": "SuperSport guide",
+   "home": "Australia",
    "away": "New Zealand"
   },
   {
@@ -2105,14 +2011,14 @@
    "end": "2026-12-11T20:00:00.000Z",
    "sport": "boxing",
    "comp": "Boxing",
-   "detail": "Knockout Chaos 4 - SA Featherweight Title: SAbelo Ndwandwe v Lindelani Sibisi",
+   "detail": "Ndwandwe v Sibisi",
    "channels": [
     "ss-africa"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Knockout Chaos 4 - SA Featherweight Title: SAbelo Ndwandwe",
-   "away": "Lindelani Sibisi"
+   "via": "SuperSport guide",
+   "home": "Ndwandwe",
+   "away": "Sibisi"
   },
   {
    "start": "2026-12-11T16:00:00.000Z",
@@ -2167,31 +2073,17 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-11T16:30:00.000Z",
-   "end": "2026-12-11T17:30:00.000Z",
-   "sport": "football",
-   "comp": "FIFA Women's World Cup Draw",
-   "detail": "Draw",
-   "channels": [
-    "ss-football",
-    "ss-maximo-2"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-11T16:35:00.000Z",
    "end": "2026-12-11T17:50:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: Namibia v Malaysia",
+   "detail": "Namibia v Malaysia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: Namibia",
+   "via": "SuperSport guide",
+   "home": "Namibia",
    "away": "Malaysia"
   },
   {
@@ -2207,19 +2099,6 @@
    "via": "SuperSport guide",
    "home": "Çorum",
    "away": "Amed"
-  },
-  {
-   "start": "2026-12-11T17:00:00.000Z",
-   "end": "2026-12-11T18:00:00.000Z",
-   "sport": "football",
-   "comp": "The LinkUp European Football",
-   "detail": "Major Premier League Clash Preview",
-   "channels": [
-    "ss-premier-league"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-11T17:00:00.000Z",
@@ -2245,10 +2124,11 @@
    "channels": [
     "espn",
     "nws-1",
-    "s24-extra"
+    "s24-extra",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · New World Sport guide (my.t) · Sport 24 guide",
+   "via": "SuperSport guide · New World Sport guide (my.t) · Sport 24 guide · StarTimes guide",
    "home": "Al Ittihad",
    "away": "Al Ahli"
   },
@@ -2272,10 +2152,10 @@
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v USA",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "South Africa",
    "away": "USA"
   },
@@ -2286,11 +2166,10 @@
    "comp": "PGA Grant Thornton Inv D1",
    "detail": "PGA 26/27 Grant Thornton Inv D1",
    "channels": [
-    "ss-grandstand",
-    "ss-golf"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-11T18:30:00.000Z",
@@ -2302,7 +2181,7 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-11T19:00:00.000Z",
@@ -2315,19 +2194,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-11T19:00:00.000Z",
-   "end": "2026-12-11T23:30:00.000Z",
-   "sport": "other",
-   "comp": "World Darts Championship",
-   "detail": "Day 1: Session 1",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-11T19:00:00.000Z",
@@ -2379,12 +2245,10 @@
    "comp": "Serie A",
    "detail": "Udinese v Frosinone",
    "channels": [
-    "ss-laliga",
-    "ss-football",
-    "ss-maximo-1"
+    "ss-laliga"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Udinese",
    "away": "Frosinone"
   },
@@ -2396,12 +2260,10 @@
    "detail": "Auxerre v Toulouse",
    "channels": [
     "ss-kickoff",
-    "ss-football-plus",
-    "ss-maximo-2",
     "bein-2"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Auxerre",
    "away": "Toulouse"
   },
@@ -2428,14 +2290,14 @@
    "channels": [
     "ss-swahili",
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-english-1",
     "bein-1",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Elche CF",
    "away": "Sevilla FC"
   },
@@ -2444,14 +2306,14 @@
    "end": "2026-12-11T22:00:00.000Z",
    "sport": "rugby",
    "comp": "Champions Cup",
-   "detail": "Stade Français v Norway",
+   "detail": "Stade Français v Northampton Saints",
    "channels": [
     "ss-grandstand"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "Stade Français",
-   "away": "Norway"
+   "away": "Northampton Saints"
   },
   {
    "start": "2026-12-11T19:55:00.000Z",
@@ -2467,41 +2329,25 @@
     "bein-4"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Bolton Wanderers",
    "away": "Wrexham"
   },
   {
-   "start": "2026-12-11T19:55:00.000Z",
-   "end": "2026-12-11T22:00:00.000Z",
+   "start": "2026-12-11T20:00:00.000Z",
+   "duration": 120,
    "sport": "rugby",
    "comp": "Champions Cup",
-   "detail": "Glasgow Warriors v Section Paloise",
+   "detail": "Glasgow v Paloise",
    "channels": [
-    "ss-extra-2",
-    "s24"
+    "s24",
+    "ss-tbc"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule · Sport 24 guide",
-   "home": "Glasgow Warriors",
-   "away": "Section Paloise"
-  },
-  {
-   "start": "2026-12-11T19:55:00.000Z",
-   "end": "2026-12-11T22:00:00.000Z",
-   "sport": "rugby",
-   "comp": "Champions Cup",
-   "detail": "Stade Fran�ais v Northampton SAints",
-   "channels": [
-    "ss-grandstand",
-    "ss-rugby"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Stade Fran�ais",
-   "away": "Northampton SAints"
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea",
+   "home": "Glasgow",
+   "away": "Paloise"
   },
   {
    "start": "2026-12-11T20:30:00.000Z",
@@ -2513,7 +2359,7 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-11T23:50:00.000Z",
@@ -2522,11 +2368,10 @@
    "comp": "International Cricket · 2nd T20",
    "detail": "New Zealand v Bangladesh",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "New Zealand",
    "away": "Bangladesh"
   },
@@ -2565,14 +2410,14 @@
    "end": "2026-12-12T10:15:00.000Z",
    "sport": "cricket",
    "comp": "International Cricket · 1st Test Day 4",
-   "detail": "Australia v New Zealand 1st Test Day 4",
+   "detail": "Australia v New Zealand",
    "channels": [
     "ss-extra-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Australia",
-   "away": "New Zealand 1st Test Day 4"
+   "away": "New Zealand"
   },
   {
    "start": "2026-12-12T02:54:00.000Z",
@@ -2608,13 +2453,13 @@
    "end": "2026-12-12T08:05:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Australia v Ireland",
+   "detail": "Australia v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Australia",
+   "via": "SuperSport guide",
+   "home": "Australia",
    "away": "Ireland"
   },
   {
@@ -2622,28 +2467,27 @@
    "end": "2026-12-12T15:35:00.000Z",
    "sport": "cricket",
    "comp": "International Cricket · Test Day 4",
-   "detail": "South Africa v India Test Day 4",
+   "detail": "South Africa v India",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "South Africa",
-   "away": "India Test Day 4"
+   "away": "India"
   },
   {
    "start": "2026-12-12T08:05:00.000Z",
    "end": "2026-12-12T09:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Namibia v New Zealand",
+   "detail": "Namibia v New Zealand",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Namibia",
+   "via": "SuperSport guide",
+   "home": "Namibia",
    "away": "New Zealand"
   },
   {
@@ -2653,25 +2497,24 @@
    "comp": "Sunshine Tour AfrAsia Bank D3",
    "detail": "Sunshine Tour '27 AfrAsia Bank D3",
    "channels": [
-    "ss-golf"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-12T09:05:00.000Z",
-   "end": "2026-12-12T13:00:00.000Z",
+   "start": "2026-12-12T09:10:00.000Z",
+   "duration": 200,
    "sport": "cricket",
-   "comp": "Aus Cricket - Big Bash Twenty20",
-   "detail": "Melbourne Renegades v Perth Scorchers",
+   "comp": "Big Bash League",
+   "detail": "Melbourne v Perth Scorchers",
    "channels": [
-    "ss-extra-2",
     "s24"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule · Sport 24 guide",
-   "home": "Melbourne Renegades",
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea",
+   "home": "Melbourne",
    "away": "Perth Scorchers"
   },
   {
@@ -2679,27 +2522,14 @@
    "end": "2026-12-12T11:05:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Zimbabwe v Malaysia",
+   "detail": "Zimbabwe v Malaysia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Zimbabwe",
+   "via": "SuperSport guide",
+   "home": "Zimbabwe",
    "away": "Malaysia"
-  },
-  {
-   "start": "2026-12-12T10:00:00.000Z",
-   "end": "2026-12-12T12:00:00.000Z",
-   "sport": "wwe",
-   "comp": "WWE Premium Live Events Kick-off Shows",
-   "detail": "WrestlePalooza 2026",
-   "channels": [
-    "ss-wwe"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-12T10:00:00.000Z",
@@ -2720,10 +2550,10 @@
    "comp": "Nkosi Cup (hockey)",
    "detail": "Australia v USA",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Australia",
    "away": "USA"
   },
@@ -2734,11 +2564,10 @@
    "comp": "Carling Knockout",
    "detail": "Pre-Show",
    "channels": [
-    "ss-africa",
-    "ss-kickoff"
+    "ss-africa"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-12T11:30:00.000Z",
@@ -2753,30 +2582,17 @@
    "via": "beIN SPORTS guide"
   },
   {
-   "start": "2026-12-12T12:00:00.000Z",
-   "end": "2026-12-12T16:00:00.000Z",
-   "sport": "wwe",
-   "comp": "WWE Premium Live Events",
-   "detail": "WrestlePalooza 2026",
-   "channels": [
-    "ss-wwe"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-12T12:20:00.000Z",
    "end": "2026-12-12T13:35:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: New Zealand v Ireland",
+   "detail": "New Zealand v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: New Zealand",
+   "via": "SuperSport guide",
+   "home": "New Zealand",
    "away": "Ireland"
   },
   {
@@ -2789,12 +2605,11 @@
     "ss-kickoff",
     "ss-maximo-1",
     "espn",
-    "ss-football-plus",
     "bein-english-2",
     "bein-4"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Stoke City",
    "away": "West Bromwich Albion"
   },
@@ -2811,35 +2626,6 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-12T12:30:00.000Z",
-   "end": "2026-12-12T12:55:00.000Z",
-   "sport": "rugby",
-   "comp": "Champions Cup Build Up",
-   "detail": "10bet Lions v Stade Toulousain",
-   "channels": [
-    "ss-action",
-    "ss-rugby"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "10bet Lions",
-   "away": "Stade Toulousain"
-  },
-  {
-   "start": "2026-12-12T12:30:00.000Z",
-   "end": "2026-12-12T16:30:00.000Z",
-   "sport": "other",
-   "comp": "World Darts Championship",
-   "detail": "Day 2: Session 1",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-12T12:40:00.000Z",
    "end": "2026-12-12T14:45:00.000Z",
    "sport": "football",
@@ -2847,11 +2633,10 @@
    "detail": "Chelsea v London City Lionesses",
    "channels": [
     "ss-football-plus",
-    "ss-africa",
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · Sport 24 guide",
+   "via": "SuperSport guide · Sport 24 guide",
    "home": "Chelsea",
    "away": "London City Lionesses"
   },
@@ -2877,13 +2662,13 @@
    "detail": "Levante UD v Deportivo Alavès",
    "channels": [
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-3",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Levante UD",
    "away": "Deportivo Alavès"
   },
@@ -2892,28 +2677,27 @@
    "end": "2026-12-12T16:30:00.000Z",
    "sport": "football",
    "comp": "Carling Knockout",
-   "detail": "Orlando Pirates v Kaizer Chiefs",
+   "detail": "Pirates v Chiefs",
    "channels": [
-    "ss-africa",
-    "ss-kickoff"
+    "ss-africa"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Orlando Pirates",
-   "away": "Kaizer Chiefs"
+   "via": "SuperSport guide",
+   "home": "Pirates",
+   "away": "Chiefs"
   },
   {
    "start": "2026-12-12T13:35:00.000Z",
    "end": "2026-12-12T15:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: South Africa v Malaysia",
+   "detail": "South Africa v Malaysia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "Malaysia"
   },
   {
@@ -2923,11 +2707,10 @@
    "comp": "Serie A",
    "detail": "Cagliari v Venezia",
    "channels": [
-    "ss-laliga",
-    "ss-football"
+    "ss-laliga"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Cagliari",
    "away": "Venezia"
   },
@@ -2953,14 +2736,12 @@
     "ss-swahili",
     "ss-premier-league",
     "ss-kickoff",
-    "ss-africa",
-    "ss-maximo-1",
     "bein-english-1",
     "bein-1",
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Liverpool",
    "away": "Leeds United"
   },
@@ -2977,7 +2758,7 @@
     "s24-extra"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Fulham",
    "away": "Brentford"
   },
@@ -3008,7 +2789,7 @@
     "bein-5"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Ipswich Town",
    "away": "Newcastle United"
   },
@@ -3032,58 +2813,27 @@
    "detail": "Villarreal CF v Rayo Vallecano",
    "channels": [
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-8",
-    "nws-3"
+    "nws-3",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Villarreal CF",
    "away": "Rayo Vallecano"
-  },
-  {
-   "start": "2026-12-12T15:10:00.000Z",
-   "end": "2026-12-12T17:15:00.000Z",
-   "sport": "rugby",
-   "comp": "Champions Cup",
-   "detail": "Leicester Tigers v ASM Clermont Auvergne",
-   "channels": [
-    "ss-extra-2"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Leicester Tigers",
-   "away": "ASM Clermont Auvergne"
-  },
-  {
-   "start": "2026-12-12T15:10:00.000Z",
-   "end": "2026-12-12T17:15:00.000Z",
-   "sport": "rugby",
-   "comp": "Champions Cup",
-   "detail": "Montpellier v Vodacom Bulls",
-   "channels": [
-    "ss-rugby"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Montpellier",
-   "away": "Vodacom Bulls"
   },
   {
    "start": "2026-12-12T15:20:00.000Z",
    "end": "2026-12-12T16:35:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: New Zealand v Malaysia",
+   "detail": "New Zealand v Malaysia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: New Zealand",
+   "via": "SuperSport guide",
+   "home": "New Zealand",
    "away": "Malaysia"
   },
   {
@@ -3093,11 +2843,10 @@
    "comp": "International Cricket · 2nd T20",
    "detail": "South Africa v Bangladesh",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "South Africa",
    "away": "Bangladesh"
   },
@@ -3116,19 +2865,6 @@
    "away": "Galatasaray"
   },
   {
-   "start": "2026-12-12T16:00:00.000Z",
-   "end": "2026-12-12T17:00:00.000Z",
-   "sport": "wwe",
-   "comp": "WWE Premium Live Event Post Show",
-   "detail": "WrestlePalooza Post-Show",
-   "channels": [
-    "ss-wwe"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-12T16:10:00.000Z",
    "end": "2026-12-12T18:15:00.000Z",
    "sport": "football",
@@ -3136,12 +2872,10 @@
    "detail": "Paris Saint-Germain v Paris FC",
    "channels": [
     "ss-laliga",
-    "ss-football",
-    "ss-maximo-1",
     "bein-3"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Paris Saint-Germain",
    "away": "Paris FC"
   },
@@ -3162,13 +2896,13 @@
    "end": "2026-12-12T17:50:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Ireland v Zimbabwe",
+   "detail": "Ireland v Zimbabwe",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Ireland",
+   "via": "SuperSport guide",
+   "home": "Ireland",
    "away": "Zimbabwe"
   },
   {
@@ -3181,7 +2915,7 @@
     "ss-football-plus"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Lecce",
    "away": "Sassuolo"
   },
@@ -3193,11 +2927,10 @@
    "detail": "TBC v Sundowns",
    "channels": [
     "ss-kickoff",
-    "ss-maximo-1",
     "bein-2"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "TBC",
    "away": "Sundowns"
   },
@@ -3221,30 +2954,14 @@
    "end": "2026-12-12T21:00:00.000Z",
    "sport": "boxing",
    "comp": "Boxing",
-   "detail": "SA Mandatory Jr Bantamweight Title Defence: Nkosinathi Sibiya v Moyisi Booi",
+   "detail": "Sibiya v Booi",
    "channels": [
-    "ss-stream-245",
-    "ss-africa"
+    "ss-stream-245"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "SA Mandatory Jr Bantamweight Title Defence: Nkosinathi Sibiya",
-   "away": "Moyisi Booi"
-  },
-  {
-   "start": "2026-12-12T17:00:00.000Z",
-   "end": "2026-12-12T22:00:00.000Z",
-   "sport": "other",
-   "comp": "PFL Africa",
-   "detail": "Welterweight Tournament Final: Shido Esperanca v David SAmuel",
-   "channels": [
-    "ss-action"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Welterweight Tournament Final: Shido Esperanca",
-   "away": "David SAmuel"
+   "via": "SuperSport guide",
+   "home": "Sibiya",
+   "away": "Booi"
   },
   {
    "start": "2026-12-12T17:15:00.000Z",
@@ -3260,21 +2977,6 @@
    "via": "SuperSport guide · New World Sport guide (my.t)",
    "home": "Al Nassr",
    "away": "Al Shabab"
-  },
-  {
-   "start": "2026-12-12T17:15:00.000Z",
-   "end": "2026-12-12T17:25:00.000Z",
-   "sport": "rugby",
-   "comp": "European Rugby Challenge Cup Build Up",
-   "detail": "Hollywoodbets Sharks v Scarlets",
-   "channels": [
-    "ss-rugby"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Hollywoodbets Sharks",
-   "away": "Scarlets"
   },
   {
    "start": "2026-12-12T17:20:00.000Z",
@@ -3293,7 +2995,7 @@
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Manchester City",
    "away": "Chelsea"
   },
@@ -3305,14 +3007,13 @@
    "detail": "Malaga CF v FC Barcelona",
    "channels": [
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-4",
     "bein-english-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Malaga CF",
    "away": "FC Barcelona"
   },
@@ -3321,43 +3022,28 @@
    "end": "2026-12-12T19:30:00.000Z",
    "sport": "rugby",
    "comp": "Champions Cup",
-   "detail": "Leinster Rugby v SAle Sharks",
+   "detail": "Leinster v Sale Sharks",
    "channels": [
     "ss-motorsport",
     "s24-extra"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · Sport 24 guide",
-   "home": "Leinster Rugby",
-   "away": "SAle Sharks"
-  },
-  {
-   "start": "2026-12-12T17:25:00.000Z",
-   "end": "2026-12-12T19:30:00.000Z",
-   "sport": "rugby",
-   "comp": "Champions Cup",
-   "detail": "SAracens v Stade Rochelais",
-   "channels": [
-    "ss-extra-2"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "SAracens",
-   "away": "Stade Rochelais"
+   "via": "SuperSport guide · Sport 24 guide",
+   "home": "Leinster",
+   "away": "Sale Sharks"
   },
   {
    "start": "2026-12-12T17:50:00.000Z",
    "end": "2026-12-12T19:15:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: South Africa v Australia",
+   "detail": "South Africa v Australia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "Australia"
   },
   {
@@ -3384,7 +3070,7 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-12T18:00:00.000Z",
@@ -3411,7 +3097,7 @@
     "bein-8"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "CR Belouizdad",
    "away": "Red Arrows FC"
   },
@@ -3422,10 +3108,10 @@
    "comp": "PGA Grant Thornton Inv D2",
    "detail": "PGA 26/27 Grant Thornton Inv D2",
    "channels": [
-    "ss-golf"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-12T19:00:00.000Z",
@@ -3438,19 +3124,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-12T19:00:00.000Z",
-   "end": "2026-12-12T23:00:00.000Z",
-   "sport": "other",
-   "comp": "World Darts Championship",
-   "detail": "Day 2 : Session 2",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-12T19:35:00.000Z",
@@ -3515,12 +3188,10 @@
    "comp": "Serie A",
    "detail": "Como v Bologna",
    "channels": [
-    "ss-laliga",
-    "ss-football",
-    "ss-maximo-1"
+    "ss-laliga"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Como",
    "away": "Bologna"
   },
@@ -3533,12 +3204,11 @@
    "channels": [
     "ss-kickoff",
     "ss-maximo-1",
-    "ss-football-plus",
     "bein-english-2",
     "bein-3"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Nice",
    "away": "Lens"
   },
@@ -3551,31 +3221,13 @@
    "channels": [
     "ss-swahili",
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-4",
     "bein-english-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Real Betis",
    "away": "Racing de Santander"
-  },
-  {
-   "start": "2026-12-12T19:55:00.000Z",
-   "end": "2026-12-12T22:00:00.000Z",
-   "sport": "rugby",
-   "comp": "Champions Cup",
-   "detail": "Cardiff Rugby v Bath Rugby",
-   "channels": [
-    "ss-extra-2",
-    "s24"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule · Sport 24 guide",
-   "home": "Cardiff Rugby",
-   "away": "Bath Rugby"
   },
   {
    "start": "2026-12-12T19:55:00.000Z",
@@ -3596,16 +3248,15 @@
    "end": "2026-12-12T22:00:00.000Z",
    "sport": "rugby",
    "comp": "Champions Cup",
-   "detail": "Bristol Bears v Munster Rugby",
+   "detail": "Bristol Bears v Munster",
    "channels": [
     "ss-grandstand",
-    "ss-rugby",
     "s24-extra"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · Sport 24 guide",
+   "via": "SuperSport guide · Sport 24 guide",
    "home": "Bristol Bears",
-   "away": "Munster Rugby"
+   "away": "Munster"
   },
   {
    "start": "2026-12-12T20:00:00.000Z",
@@ -3617,22 +3268,38 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
+  },
+  {
+   "start": "2026-12-12T20:00:00.000Z",
+   "duration": 120,
+   "sport": "rugby",
+   "comp": "Champions Cup",
+   "detail": "Cardiff v Bath",
+   "channels": [
+    "s24",
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea",
+   "home": "Cardiff",
+   "away": "Bath"
   },
   {
    "start": "2026-12-13T00:00:00.000Z",
    "end": "2026-12-13T02:00:00.000Z",
    "sport": "ufc",
    "comp": "UFC 335 Prelims",
-   "detail": "UFC 335: Lightweight Bout: Charles Hooper v Chris Padilla",
+   "detail": "Hooper v Padilla",
    "channels": [
     "ss-action",
     "ss-maximo-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "UFC 335: Lightweight Bout: Charles Hooper",
-   "away": "Chris Padilla"
+   "via": "SuperSport guide",
+   "home": "Hooper",
+   "away": "Padilla"
   },
   {
    "start": "2026-12-13T00:00:00.000Z",
@@ -3645,20 +3312,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-13T00:00:00.000Z",
-   "end": "2026-12-13T03:00:00.000Z",
-   "sport": "wwe",
-   "comp": "WWE NXT Premium Live Events",
-   "detail": "TLC 2026",
-   "channels": [
-    "ss-africa",
-    "ss-wwe"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-13T00:00:00.000Z",
@@ -3697,30 +3350,29 @@
    "end": "2026-12-13T05:00:00.000Z",
    "sport": "ufc",
    "comp": "UFC 335",
-   "detail": "UFC 335: Lightweight Bout: Charles Oliveira v Diego Lopes",
+   "detail": "Oliveira v Lopes",
    "channels": [
     "ss-action",
     "ss-maximo-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "UFC 335: Lightweight Bout: Charles Oliveira",
-   "away": "Diego Lopes"
+   "via": "SuperSport guide",
+   "home": "Oliveira",
+   "away": "Lopes"
   },
   {
    "start": "2026-12-13T02:10:00.000Z",
    "end": "2026-12-13T10:20:00.000Z",
    "sport": "cricket",
    "comp": "International Cricket · 1st Test Day 5",
-   "detail": "Australia v New Zealand 1st Test Day 5",
+   "detail": "Australia v New Zealand",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Australia",
-   "away": "New Zealand 1st Test Day 5"
+   "away": "New Zealand"
   },
   {
    "start": "2026-12-13T03:00:00.000Z",
@@ -3765,17 +3417,16 @@
   },
   {
    "start": "2026-12-13T06:00:00.000Z",
-   "end": "2026-12-13T09:00:00.000Z",
+   "duration": 120,
    "sport": "other",
    "comp": "Hong Kong Cup",
-   "detail": "Main Races",
+   "detail": "Race Day",
    "channels": [
-    "ss-extra-1",
     "s24-extra"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule · Sport 24 guide"
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea"
   },
   {
    "start": "2026-12-13T08:00:00.000Z",
@@ -3784,10 +3435,10 @@
    "comp": "Sunshine Tour AfrAsia Bank D4",
    "detail": "Sunshine Tour '27 AfrAsia Bank D4",
    "channels": [
-    "ss-golf"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-13T08:20:00.000Z",
@@ -3796,11 +3447,10 @@
    "comp": "International Cricket · 1st ODI",
    "detail": "India v Sri Lanka",
    "channels": [
-    "ss-africa",
-    "ss-action"
+    "ss-africa"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "India",
    "away": "Sri Lanka"
   },
@@ -3827,7 +3477,7 @@
     "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-13T11:05:00.000Z",
@@ -3853,41 +3503,25 @@
     "ss-swahili",
     "ss-laliga",
     "ss-kickoff",
-    "ss-maximo-1",
-    "ss-football"
+    "ss-maximo-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Lazio",
    "away": "Roma"
-  },
-  {
-   "start": "2026-12-13T11:45:00.000Z",
-   "end": "2026-12-13T12:00:00.000Z",
-   "sport": "boxing",
-   "comp": "Xaba Boxing Promotions Build Up",
-   "detail": "SA Lightweight Mandatory Title Defence: Hlumelo Gingxana v Siyabulela Hem",
-   "channels": [
-    "ss-africa"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "SA Lightweight Mandatory Title Defence: Hlumelo Gingxana",
-   "away": "Siyabulela Hem"
   },
   {
    "start": "2026-12-13T11:50:00.000Z",
    "end": "2026-12-13T13:05:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: USA v New Zealand",
+   "detail": "USA v New Zealand",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: USA",
+   "via": "SuperSport guide",
+   "home": "USA",
    "away": "New Zealand"
   },
   {
@@ -3901,7 +3535,7 @@
     "s24-extra"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · Sport 24 guide",
+   "via": "SuperSport guide · Sport 24 guide",
    "home": "Crystal Palace",
    "away": "Manchester City"
   },
@@ -3945,19 +3579,6 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-13T12:30:00.000Z",
-   "end": "2026-12-13T16:30:00.000Z",
-   "sport": "other",
-   "comp": "World Darts Championship",
-   "detail": "Day 3: Session 1",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-13T12:50:00.000Z",
    "end": "2026-12-13T14:20:00.000Z",
    "sport": "cycling",
@@ -3974,61 +3595,45 @@
    "end": "2026-12-13T15:00:00.000Z",
    "sport": "rugby",
    "comp": "EPCR Challenge Cup",
-   "detail": "Toyota Cheetahs v Dragons RFC",
+   "detail": "CHE v Dragons",
    "channels": [
-    "ss-grandstand",
-    "ss-rugby"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Toyota Cheetahs",
-   "away": "Dragons RFC"
+   "via": "SuperSport guide",
+   "home": "CHE",
+   "away": "Dragons"
   },
   {
    "start": "2026-12-13T12:55:00.000Z",
    "end": "2026-12-13T15:00:00.000Z",
    "sport": "football",
    "comp": "LaLiga",
-   "detail": "Atletico Madrid v Valencia",
+   "detail": "Atletico Madrid v Valencia CF",
    "channels": [
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Atletico Madrid",
-   "away": "Valencia"
-  },
-  {
-   "start": "2026-12-13T12:55:00.000Z",
-   "end": "2026-12-13T15:00:00.000Z",
-   "sport": "rugby",
-   "comp": "Champions Cup",
-   "detail": "Exeter Chiefs v Connacht Rugby",
-   "channels": [
-    "ss-extra-2"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Exeter Chiefs",
-   "away": "Connacht Rugby"
+   "away": "Valencia CF"
   },
   {
    "start": "2026-12-13T13:05:00.000Z",
    "end": "2026-12-13T14:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: Malaysia v Ireland",
+   "detail": "Malaysia v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: Malaysia",
+   "via": "SuperSport guide",
+   "home": "Malaysia",
    "away": "Ireland"
   },
   {
@@ -4050,7 +3655,7 @@
    "end": "2026-12-13T16:00:00.000Z",
    "sport": "football",
    "comp": "Premier League",
-   "detail": "Arsenal v AFC Bournemouth",
+   "detail": "Arsenal v Bournemouth",
    "channels": [
     "ss-swahili",
     "ss-premier-league",
@@ -4060,9 +3665,9 @@
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Arsenal",
-   "away": "AFC Bournemouth"
+   "away": "Bournemouth"
   },
   {
    "start": "2026-12-13T13:50:00.000Z",
@@ -4075,7 +3680,7 @@
     "bein-5"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Sunderland",
    "away": "Nottingham Forest"
   },
@@ -4091,7 +3696,7 @@
     "bein-4"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Brighton & Hove Albion",
    "away": "Everton"
   },
@@ -4100,15 +3705,13 @@
    "end": "2026-12-13T16:00:00.000Z",
    "sport": "football",
    "comp": "Serie A",
-   "detail": "Inter Milan v Torino",
+   "detail": "Inter v Torino",
    "channels": [
-    "ss-laliga",
-    "ss-football",
-    "ss-maximo-1"
+    "ss-laliga"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Inter Milan",
+   "via": "SuperSport guide",
+   "home": "Inter",
    "away": "Torino"
   },
   {
@@ -4122,7 +3725,7 @@
     "bein-3"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Lorient",
    "away": "Lille"
   },
@@ -4131,13 +3734,13 @@
    "end": "2026-12-13T16:05:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: Australia v Namibia",
+   "detail": "Australia v Namibia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: Australia",
+   "via": "SuperSport guide",
+   "home": "Australia",
    "away": "Namibia"
   },
   {
@@ -4174,31 +3777,14 @@
    "detail": "Deportivo La Coruna v Athletic Club",
    "channels": [
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Deportivo La Coruna",
    "away": "Athletic Club"
-  },
-  {
-   "start": "2026-12-13T15:10:00.000Z",
-   "end": "2026-12-13T17:10:00.000Z",
-   "sport": "rugby",
-   "comp": "Champions Cup",
-   "detail": "Union Bordeaux B�gles v DHL Stormers",
-   "channels": [
-    "ss-rugby",
-    "s24-extra"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule · Sport 24 guide",
-   "home": "Union Bordeaux B�gles",
-   "away": "DHL Stormers"
   },
   {
    "start": "2026-12-13T15:15:00.000Z",
@@ -4230,17 +3816,32 @@
    "away": "Girona"
   },
   {
+   "start": "2026-12-13T15:15:00.000Z",
+   "duration": 120,
+   "sport": "rugby",
+   "comp": "Champions Cup",
+   "detail": "Bordeaux v Stormers",
+   "channels": [
+    "s24-extra",
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea",
+   "home": "Bordeaux",
+   "away": "Stormers"
+  },
+  {
    "start": "2026-12-13T15:50:00.000Z",
    "end": "2026-12-13T20:00:00.000Z",
    "sport": "cricket",
    "comp": "International Cricket · 3rd T20",
    "detail": "South Africa v Bangladesh",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "South Africa",
    "away": "Bangladesh"
   },
@@ -4268,7 +3869,7 @@
     "ss-tennis"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-13T16:00:00.000Z",
@@ -4289,13 +3890,13 @@
    "end": "2026-12-13T17:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: South Africa v Malaysia",
+   "detail": "South Africa v Malaysia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "Malaysia"
   },
   {
@@ -4323,13 +3924,12 @@
     "ss-premier-league",
     "ss-kickoff",
     "ss-maximo-2",
-    "ss-maximo-1",
     "bein-1",
     "bein-english-1",
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Coventry City",
    "away": "Aston Villa"
   },
@@ -4341,11 +3941,10 @@
    "detail": "Parma v Fiorentina",
    "channels": [
     "ss-laliga",
-    "ss-maximo-1",
-    "ss-football"
+    "ss-maximo-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Parma",
    "away": "Fiorentina"
   },
@@ -4383,30 +3982,14 @@
    "detail": "Real Sociedad v Getafe CF",
    "channels": [
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Real Sociedad",
    "away": "Getafe CF"
-  },
-  {
-   "start": "2026-12-13T17:25:00.000Z",
-   "end": "2026-12-13T19:30:00.000Z",
-   "sport": "rugby",
-   "comp": "Champions Cup",
-   "detail": "Racing 92 v Gloucester Rugby",
-   "channels": [
-    "ss-rugby"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Racing 92",
-   "away": "Gloucester Rugby"
   },
   {
    "start": "2026-12-13T18:00:00.000Z",
@@ -4415,10 +3998,10 @@
    "comp": "PGA Grant Thornton Inv D3",
    "detail": "PGA 26/27 Grant Thornton Inv D3",
    "channels": [
-    "ss-golf"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-13T18:00:00.000Z",
@@ -4442,13 +4025,13 @@
    "end": "2026-12-13T20:00:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: New Zealand v Zimbabwe",
+   "detail": "New Zealand v Zimbabwe",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: New Zealand",
+   "via": "SuperSport guide",
+   "home": "New Zealand",
    "away": "Zimbabwe"
   },
   {
@@ -4468,7 +4051,7 @@
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Crystal Palace",
    "away": "Manchester United"
   },
@@ -4485,31 +4068,16 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-13T19:00:00.000Z",
-   "end": "2026-12-13T23:00:00.000Z",
-   "sport": "other",
-   "comp": "World Darts Championship",
-   "detail": "Day 3: Session 2",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-13T19:40:00.000Z",
    "end": "2026-12-13T21:45:00.000Z",
    "sport": "football",
    "comp": "Serie A",
    "detail": "Napoli v AC Milan",
    "channels": [
-    "ss-laliga",
-    "ss-football",
-    "ss-maximo-1"
+    "ss-laliga"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Napoli",
    "away": "AC Milan"
   },
@@ -4522,11 +4090,10 @@
    "channels": [
     "ss-kickoff",
     "ss-maximo-1",
-    "ss-football-plus",
     "bein-3"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Olympique Lyonnais",
    "away": "Olympique Marseille"
   },
@@ -4552,13 +4119,13 @@
    "detail": "Real Madrid v CA Osasuna",
    "channels": [
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-2",
-    "nws-3"
+    "nws-3",
+    "st-sports-premium",
+    "st-sports-life"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
    "home": "Real Madrid",
    "away": "CA Osasuna"
   },
@@ -4572,7 +4139,7 @@
     "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-13T20:30:00.000Z",
@@ -4599,19 +4166,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-13T21:00:00.000Z",
-   "end": "2026-12-13T23:00:00.000Z",
-   "sport": "other",
-   "comp": "World Darts Championship",
-   "detail": "Day 3: Session 2",
-   "channels": [
-    "ss-grandstand"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-13T21:21:00.000Z",
@@ -4679,13 +4233,13 @@
    "end": "2026-12-14T08:05:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: Malaysia v New Zealand",
+   "detail": "Malaysia v New Zealand",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: Malaysia",
+   "via": "SuperSport guide",
+   "home": "Malaysia",
    "away": "New Zealand"
   },
   {
@@ -4693,13 +4247,13 @@
    "end": "2026-12-14T09:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: Namibia v Ireland",
+   "detail": "Namibia v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: Namibia",
+   "via": "SuperSport guide",
+   "home": "Namibia",
    "away": "Ireland"
   },
   {
@@ -4707,42 +4261,27 @@
    "end": "2026-12-14T11:05:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: South Africa v Australia",
+   "detail": "South Africa v Australia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "Australia"
-  },
-  {
-   "start": "2026-12-14T11:00:00.000Z",
-   "end": "2026-12-14T13:30:00.000Z",
-   "sport": "wwe",
-   "comp": "WWE Raw",
-   "detail": "Ep 1751",
-   "channels": [
-    "ss-africa",
-    "ss-maximo-1",
-    "ss-wwe"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-14T11:05:00.000Z",
    "end": "2026-12-14T12:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Australia v New Zealand",
+   "detail": "Australia v New Zealand",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Australia",
+   "via": "SuperSport guide",
+   "home": "Australia",
    "away": "New Zealand"
   },
   {
@@ -4750,13 +4289,13 @@
    "end": "2026-12-14T13:35:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: Ireland v Malaysia",
+   "detail": "Ireland v Malaysia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: Ireland",
+   "via": "SuperSport guide",
+   "home": "Ireland",
    "away": "Malaysia"
   },
   {
@@ -4764,13 +4303,13 @@
    "end": "2026-12-14T15:20:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Women: South Africa v Namibia",
+   "detail": "South Africa v Namibia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Women: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "Namibia"
   },
   {
@@ -4793,40 +4332,27 @@
    "end": "2026-12-14T16:35:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: Australia v Malaysia",
+   "detail": "Australia v Malaysia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: Australia",
+   "via": "SuperSport guide",
+   "home": "Australia",
    "away": "Malaysia"
-  },
-  {
-   "start": "2026-12-14T16:00:00.000Z",
-   "end": "2026-12-14T17:00:00.000Z",
-   "sport": "football",
-   "comp": "The LinkUp European Football",
-   "detail": "Major Premier League Clash Review",
-   "channels": [
-    "ss-premier-league"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-14T16:35:00.000Z",
    "end": "2026-12-14T17:50:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: USA v Ireland",
+   "detail": "USA v Ireland",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: USA",
+   "via": "SuperSport guide",
+   "home": "USA",
    "away": "Ireland"
   },
   {
@@ -4851,11 +4377,10 @@
    "detail": "Atalanta v Genoa",
    "channels": [
     "ss-laliga",
-    "ss-maximo-1",
-    "ss-football"
+    "ss-maximo-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Atalanta",
    "away": "Genoa"
   },
@@ -4864,13 +4389,13 @@
    "end": "2026-12-14T19:00:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Men: South Africa v Namibia",
+   "detail": "South Africa v Namibia",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Men: South Africa",
+   "via": "SuperSport guide",
+   "home": "South Africa",
    "away": "Namibia"
   },
   {
@@ -4884,34 +4409,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-14T18:00:00.000Z",
-   "end": "2026-12-14T19:00:00.000Z",
-   "sport": "football",
-   "comp": "Monday Night Football Nigeria",
-   "detail": "Ep 819",
-   "channels": [
-    "ss-premier-league",
-    "ss-kickoff"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
-   "start": "2026-12-14T18:30:00.000Z",
-   "end": "2026-12-14T19:30:00.000Z",
-   "sport": "football",
-   "comp": "PSL TV - Extra Time",
-   "detail": "Ep 717",
-   "channels": [
-    "ss-africa",
-    "ss-kickoff"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-14T19:00:00.000Z",
@@ -4940,19 +4437,6 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-14T19:00:00.000Z",
-   "end": "2026-12-14T23:00:00.000Z",
-   "sport": "other",
-   "comp": "World Darts Championship",
-   "detail": "Day 4: Session 1",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-14T19:40:00.000Z",
    "end": "2026-12-14T21:45:00.000Z",
    "sport": "football",
@@ -4961,11 +4445,10 @@
    "channels": [
     "ss-laliga",
     "ss-kickoff",
-    "ss-maximo-1",
-    "ss-football"
+    "ss-maximo-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Juventus",
    "away": "Monza"
   },
@@ -4986,7 +4469,7 @@
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Hull City",
    "away": "Tottenham Hotspur"
   },
@@ -4995,18 +4478,16 @@
    "end": "2026-12-14T22:00:00.000Z",
    "sport": "football",
    "comp": "LaLiga",
-   "detail": "Espanyol v Celta Vigo",
+   "detail": "Espanyol v Celta de Vigo",
    "channels": [
     "ss-football",
-    "ss-laliga",
-    "ss-maximo-1",
     "bein-2",
     "bein-english-2"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Espanyol",
-   "away": "Celta Vigo"
+   "away": "Celta de Vigo"
   },
   {
    "start": "2026-12-14T22:30:00.000Z",
@@ -5038,7 +4519,7 @@
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Orlando Magic",
    "away": "Philadelphia 76ers"
   },
@@ -5053,21 +4534,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-15T01:00:00.000Z",
-   "end": "2026-12-15T03:30:00.000Z",
-   "sport": "wwe",
-   "comp": "WWE Raw",
-   "detail": "John Cena Classic",
-   "channels": [
-    "ss-africa",
-    "ss-maximo-1",
-    "ss-wwe"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-15T01:15:00.000Z",
@@ -5091,11 +4557,10 @@
    "comp": "International Cricket · 3rd T20",
    "detail": "New Zealand v Bangladesh",
    "channels": [
-    "ss-grandstand",
-    "ss-cricket"
+    "ss-grandstand"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "New Zealand",
    "away": "Bangladesh"
   },
@@ -5112,19 +4577,6 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-15T06:50:00.000Z",
-   "end": "2026-12-15T08:20:00.000Z",
-   "sport": "hockey",
-   "comp": "Nkosi Cup Indoor Hockey",
-   "detail": "5th & 6th Place Play-off",
-   "channels": [
-    "ss-events"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-15T08:10:00.000Z",
    "end": "2026-12-15T12:20:00.000Z",
    "sport": "cricket",
@@ -5132,11 +4584,10 @@
    "detail": "Brisbane Heat v Sydney Sixers",
    "channels": [
     "ss-grandstand",
-    "ss-cricket",
     "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · Sport 24 guide",
+   "via": "SuperSport guide · Sport 24 guide",
    "home": "Brisbane Heat",
    "away": "Sydney Sixers"
   },
@@ -5153,46 +4604,8 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-15T08:20:00.000Z",
-   "end": "2026-12-15T09:50:00.000Z",
-   "sport": "hockey",
-   "comp": "Nkosi Cup Indoor Hockey",
-   "detail": "5th & 6th Place Play-off",
-   "channels": [
-    "ss-events"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-15T09:50:00.000Z",
    "end": "2026-12-15T11:20:00.000Z",
-   "sport": "hockey",
-   "comp": "Nkosi Cup (hockey)",
-   "detail": "Nkosi Cup IHOC '26 3rd & 4th Place P/O",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-15T09:50:00.000Z",
-   "end": "2026-12-15T11:20:00.000Z",
-   "sport": "hockey",
-   "comp": "Nkosi Cup Indoor Hockey",
-   "detail": "3rd & 4th Place Play-off",
-   "channels": [
-    "ss-events"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
-   "start": "2026-12-15T11:20:00.000Z",
-   "end": "2026-12-15T13:00:00.000Z",
    "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Nkosi Cup IHOC '26 3rd & 4th Place P/O",
@@ -5206,14 +4619,13 @@
    "start": "2026-12-15T11:20:00.000Z",
    "end": "2026-12-15T13:00:00.000Z",
    "sport": "hockey",
-   "comp": "Nkosi Cup Indoor Hockey",
-   "detail": "3rd & 4th Place Play-off",
+   "comp": "Nkosi Cup (hockey)",
+   "detail": "Nkosi Cup IHOC '26 3rd & 4th Place P/O",
    "channels": [
-    "ss-events"
+    "ss-tbc"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-15T12:30:00.000Z",
@@ -5229,20 +4641,6 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-15T12:30:00.000Z",
-   "end": "2026-12-15T16:30:00.000Z",
-   "sport": "other",
-   "comp": "World Darts Championship",
-   "detail": "Day 5: Session 1",
-   "channels": [
-    "ss-extra-1",
-    "ss-grandstand"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-15T15:50:00.000Z",
    "end": "2026-12-15T17:20:00.000Z",
    "sport": "hockey",
@@ -5253,19 +4651,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-15T15:50:00.000Z",
-   "end": "2026-12-15T17:20:00.000Z",
-   "sport": "hockey",
-   "comp": "Nkosi Cup Indoor Hockey",
-   "detail": "Women: Final",
-   "channels": [
-    "ss-events"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-15T17:15:00.000Z",
@@ -5295,19 +4680,6 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-15T17:20:00.000Z",
-   "end": "2026-12-15T19:00:00.000Z",
-   "sport": "hockey",
-   "comp": "Nkosi Cup Indoor Hockey",
-   "detail": "Men: Final",
-   "channels": [
-    "ss-events"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
-  },
-  {
    "start": "2026-12-15T17:25:00.000Z",
    "end": "2026-12-15T19:30:00.000Z",
    "sport": "football",
@@ -5318,7 +4690,7 @@
     "ss-africa"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
+   "via": "SuperSport guide",
    "home": "Kaizer Chiefs",
    "away": "TS Galaxy"
   },
@@ -5341,15 +4713,14 @@
    "end": "2026-12-15T19:30:00.000Z",
    "sport": "football",
    "comp": "Betway Premiership",
-   "detail": "Kruger United FC v Siwelele FC",
+   "detail": "Kruger v Siwelele",
    "channels": [
-    "ss-laliga",
-    "ss-football"
+    "ss-laliga"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Kruger United FC",
-   "away": "Siwelele FC"
+   "via": "SuperSport guide",
+   "home": "Kruger",
+   "away": "Siwelele"
   },
   {
    "start": "2026-12-15T17:25:00.000Z",
@@ -5391,19 +4762,6 @@
    ],
    "status": "L",
    "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-15T19:00:00.000Z",
-   "end": "2026-12-15T23:00:00.000Z",
-   "sport": "other",
-   "comp": "World Darts Championship",
-   "detail": "Day 5: Session 2",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule"
   },
   {
    "start": "2026-12-15T19:30:00.000Z",
@@ -5451,7 +4809,7 @@
     "bein-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Manchester City",
    "away": "Bradford"
   },
@@ -7736,6 +7094,34 @@
   {
    "comp": "^Qatar Cup$",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-qatar-cup.png"
+  },
+  {
+   "comp": "^FIFA Intercontinental Cup$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-fifa-intercontinental-cup.png"
+  },
+  {
+   "comp": "^The Line Up$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-the-line-up.png"
+  },
+  {
+   "comp": "^Soccer Africa$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-soccer-africa.png"
+  },
+  {
+   "comp": "^FIFA Women's World Cup Draw$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-fifa-women-s-world-cup-draw.png"
+  },
+  {
+   "comp": "^The LinkUp European Football$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-the-linkup-european-football.png"
+  },
+  {
+   "comp": "^European Rugby Challenge Cup Build Up$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-european-rugby-challenge-cup-build-up.png"
+  },
+  {
+   "comp": "^Nkosi Cup Indoor Hockey$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-nkosi-cup-indoor-hockey.png"
   }
  ],
  "teams": [
@@ -8788,6 +8174,342 @@
    "source": "https://en.wikipedia.org/wiki/CA_Osasuna",
    "image": "CA_Osasuna_2024_crest.svg",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-ca-osasuna.png"
+  },
+  {
+   "key": "football:se-palmeiras",
+   "id": "auto-football-se-palmeiras",
+   "name": "SE Palmeiras",
+   "sport": "football",
+   "aliases": [
+    "se-palmeiras"
+   ],
+   "comps": [
+    "FIFA Intercontinental Cup"
+   ],
+   "file": "auto/football-se-palmeiras.png",
+   "source": "https://en.wikipedia.org/wiki/SE_Palmeiras",
+   "image": "Sociedade_Esportiva_Palmeiras_logo_(1_red_star).svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-se-palmeiras.png"
+  },
+  {
+   "key": "football:toluca-fc",
+   "id": "auto-football-toluca-fc",
+   "name": "Toluca FC",
+   "sport": "football",
+   "aliases": [
+    "toluca-fc"
+   ],
+   "comps": [
+    "FIFA Intercontinental Cup"
+   ],
+   "file": "auto/football-toluca-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Toluca_FC",
+   "image": "Club_Toluca_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-toluca-fc.png"
+  },
+  {
+   "key": "cricket:new-zealand-1st-test-day-2",
+   "id": "auto-cricket-new-zealand-1st-test-day-2",
+   "name": "New Zealand 1st Test Day 2",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-1st-test-day-2"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-1st-test-day-2.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-new-zealand-1st-test-day-2.png"
+  },
+  {
+   "key": "hockey:women-namibia",
+   "id": "auto-hockey-women-namibia",
+   "name": "Women: Namibia",
+   "sport": "hockey",
+   "aliases": [
+    "women-namibia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-namibia.png",
+   "source": "https://en.wikipedia.org/wiki/Namibia_women's_national_indoor_hockey_team",
+   "image": "Flag_of_Namibia.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-women-namibia.png"
+  },
+  {
+   "key": "hockey:women-new-zealand",
+   "id": "auto-hockey-women-new-zealand",
+   "name": "Women: New Zealand",
+   "sport": "hockey",
+   "aliases": [
+    "women-new-zealand"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-new-zealand.png",
+   "source": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+   "image": "Hockey_India_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-women-new-zealand.png"
+  },
+  {
+   "key": "cricket:india-test-day-2",
+   "id": "auto-cricket-india-test-day-2",
+   "name": "India Test Day 2",
+   "sport": "cricket",
+   "aliases": [
+    "india-test-day-2"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-india-test-day-2.png",
+   "source": "https://en.wikipedia.org/wiki/India_national_cricket_team",
+   "image": "Board_of_Control_for_Cricket_in_India_Logo_(2024).svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-india-test-day-2.png"
+  },
+  {
+   "key": "hockey:women-south-africa",
+   "id": "auto-hockey-women-south-africa",
+   "name": "Women: South Africa",
+   "sport": "hockey",
+   "aliases": [
+    "women-south-africa"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-south-africa.png",
+   "source": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+   "image": "Hockey_India_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-women-south-africa.png"
+  },
+  {
+   "key": "hockey:men-namibia",
+   "id": "auto-hockey-men-namibia",
+   "name": "Men: Namibia",
+   "sport": "hockey",
+   "aliases": [
+    "men-namibia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-namibia.png",
+   "source": "https://en.wikipedia.org/wiki/Namibia_men's_national_indoor_hockey_team",
+   "image": "Flag_of_Namibia.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-men-namibia.png"
+  },
+  {
+   "key": "hockey:men-south-africa",
+   "id": "auto-hockey-men-south-africa",
+   "name": "Men: South Africa",
+   "sport": "hockey",
+   "aliases": [
+    "men-south-africa"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-south-africa.png",
+   "source": "https://en.wikipedia.org/wiki/South_Africa_men's_national_field_hockey_team",
+   "image": "Flag_of_South_Africa.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-men-south-africa.png"
+  },
+  {
+   "key": "hockey:women-australia",
+   "id": "auto-hockey-women-australia",
+   "name": "Women: Australia",
+   "sport": "hockey",
+   "aliases": [
+    "women-australia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-australia.png",
+   "source": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+   "image": "Hockey_India_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-women-australia.png"
+  },
+  {
+   "key": "football:sl-benfica",
+   "id": "auto-football-sl-benfica",
+   "name": "SL Benfica",
+   "sport": "football",
+   "aliases": [
+    "sl-benfica"
+   ],
+   "comps": [
+    "UEFA Europa League"
+   ],
+   "file": "auto/football-sl-benfica.png",
+   "source": "https://en.wikipedia.org/wiki/S.L._Benfica",
+   "image": "SL_Benfica_logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-sl-benfica.png"
+  },
+  {
+   "key": "cricket:new-zealand-1st-test-day-3",
+   "id": "auto-cricket-new-zealand-1st-test-day-3",
+   "name": "New Zealand 1st Test Day 3",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-1st-test-day-3"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-1st-test-day-3.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-new-zealand-1st-test-day-3.png"
+  },
+  {
+   "key": "hockey:men-australia",
+   "id": "auto-hockey-men-australia",
+   "name": "Men: Australia",
+   "sport": "hockey",
+   "aliases": [
+    "men-australia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-australia.png",
+   "source": "https://en.wikipedia.org/wiki/Australia_men's_national_field_hockey_team",
+   "image": "Coat_of_arms_of_the_Commonwealth_of_Australia.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-men-australia.png"
+  },
+  {
+   "key": "cricket:india-test-day-3",
+   "id": "auto-cricket-india-test-day-3",
+   "name": "India Test Day 3",
+   "sport": "cricket",
+   "aliases": [
+    "india-test-day-3"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-india-test-day-3.png",
+   "source": "https://en.wikipedia.org/wiki/India_national_cricket_team",
+   "image": "Board_of_Control_for_Cricket_in_India_Logo_(2024).svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-india-test-day-3.png"
+  },
+  {
+   "key": "cricket:new-zealand-1st-test-day-4",
+   "id": "auto-cricket-new-zealand-1st-test-day-4",
+   "name": "New Zealand 1st Test Day 4",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-1st-test-day-4"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-1st-test-day-4.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-new-zealand-1st-test-day-4.png"
+  },
+  {
+   "key": "cricket:india-test-day-4",
+   "id": "auto-cricket-india-test-day-4",
+   "name": "India Test Day 4",
+   "sport": "cricket",
+   "aliases": [
+    "india-test-day-4"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-india-test-day-4.png",
+   "source": "https://en.wikipedia.org/wiki/India_national_cricket_team",
+   "image": "Board_of_Control_for_Cricket_in_India_Logo_(2024).svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-india-test-day-4.png"
+  },
+  {
+   "key": "hockey:women-zimbabwe",
+   "id": "auto-hockey-women-zimbabwe",
+   "name": "Women: Zimbabwe",
+   "sport": "hockey",
+   "aliases": [
+    "women-zimbabwe"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-zimbabwe.png",
+   "source": "https://en.wikipedia.org/wiki/Zimbabwe_women's_national_field_hockey_team",
+   "image": "Flag_of_Zimbabwe.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-women-zimbabwe.png"
+  },
+  {
+   "key": "hockey:men-new-zealand",
+   "id": "auto-hockey-men-new-zealand",
+   "name": "Men: New Zealand",
+   "sport": "hockey",
+   "aliases": [
+    "men-new-zealand"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-new-zealand.png",
+   "source": "https://en.wikipedia.org/wiki/New_Zealand_men's_national_ice_hockey_team",
+   "image": "New_Zealand_ice_hockey_team_Logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-men-new-zealand.png"
+  },
+  {
+   "key": "hockey:women-ireland",
+   "id": "auto-hockey-women-ireland",
+   "name": "Women: Ireland",
+   "sport": "hockey",
+   "aliases": [
+    "women-ireland"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-ireland.png",
+   "source": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+   "image": "Hockey_India_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-women-ireland.png"
+  },
+  {
+   "key": "hockey:men-usa",
+   "id": "auto-hockey-men-usa",
+   "name": "Men: USA",
+   "sport": "hockey",
+   "aliases": [
+    "men-usa"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-usa.png",
+   "source": "https://en.wikipedia.org/wiki/USA_Hockey",
+   "image": "USA_hockey_logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-men-usa.png"
+  },
+  {
+   "key": "hockey:men-malaysia",
+   "id": "auto-hockey-men-malaysia",
+   "name": "Men: Malaysia",
+   "sport": "hockey",
+   "aliases": [
+    "men-malaysia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-malaysia.png",
+   "source": "https://en.wikipedia.org/wiki/Malaysia_men's_national_field_hockey_team",
+   "image": "Flag_of_Malaysia.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/hockey-men-malaysia.png"
   }
  ],
  "rules": {
@@ -9037,6 +8759,18 @@
    "video": false
   },
   {
+   "id": "double-blow-first-rassie-now-stick-also-banned-for-press-conference-comments",
+   "title": "DOUBLE BLOW: First Rassie, now Stick also banned for press conference comments",
+   "summary": "The Springbok management’s unhappiness with the World Rugby disciplinary process became even more costly on Wednesday when Bok assistant coach Mzwandile Stick was handed a two-match ban for comments he made regarding Iri",
+   "image": "https://images.supersport.com/media/4vqgvn1s/mzwandilestickg22000.jpg",
+   "url": "https://supersport.com/rugby/news/72151a9e-6b00-4670-b723-940d8718c956/double-blow-first-rassie-now-stick-also-banned-for-press-conference-comments",
+   "source": "SuperSport",
+   "sport": "rugby",
+   "league": "",
+   "date": "2026-12-09T09:05:00.000Z",
+   "video": false
+  },
+  {
    "id": "real-are-perfect-opponents-as-arsenal-seek-to-rediscover-winning-touch-arteta",
    "title": "Real are perfect opponents as Arsenal seek to rediscover winning touch: Arteta",
    "summary": "Mikel Arteta said on Tuesday Real Madrid are the perfect opponents for his Arsenal team as they seek to rediscover their winning touch after five straight draws in all competitions.",
@@ -9121,6 +8855,30 @@
    "video": false
   },
   {
+   "id": "roma-v-sporting-cp-match-highlights-uefa-champions-league-matchday-6",
+   "title": "Roma vs Sporting CP Match Highlights | UEFA Champions League – Matchday 6",
+   "summary": "Roma vs Sporting CP Match Highlights | UEFA Champions League – Matchday 6",
+   "image": "https://prod-media.beinsports.com/image/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84%20%D8%A7%D9%84%D8%B3%D9%84%D8%A8%D9%8A%20%D9%8A%D8%AD%D8%B3%D9%85%20%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9%20%D8%B1%D9%88%D9%85%D8%A7%20%D9%88%D8%B3%D8%A8%D9%88%D8%B1%D8%AA%D9%8A%D9%86%D8%BA%20%D9%84%D8%B4%D8%A8%D9%88%D9%86%D8%A9.1080.png",
+   "url": "https://www.beinsports.com/en-mena/football/uefa-champions-league/articles-video/roma-vs-sporting-cp-match-highlights-2026-12-09",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "UEFA Champions League",
+   "date": "2026-12-08T22:09:47.546Z",
+   "video": true
+  },
+  {
+   "id": "aek-athens-v-galatasaray-match-highlights-uefa-champions-league-matchday-6",
+   "title": "AEK Athens vs Galatasaray Match Highlights | UEFA Champions League – Matchday 6",
+   "summary": "AEK Athens vs Galatasaray Match Highlights | UEFA Champions League – Matchday 6",
+   "image": "https://prod-media.beinsports.com/image/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84%20%D8%A7%D9%84%D9%85%D8%AB%D9%8A%D8%B1%20%D9%8A%D8%AD%D8%B3%D9%85%20%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9%20%D8%A2%D9%8A%D9%83%20%D8%A3%D8%AB%D9%8A%D9%86%D8%A7%20%D9%88%D8%BA%D9%84%D8%B7%D8%A9%20%D8%B3%D8%B1%D8%A7%D9%8A.1080.png",
+   "url": "https://www.beinsports.com/en-mena/football/uefa-champions-league/articles-video/aek-athens-vs-galatasaray-match-highlights-2026-12-09",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "UEFA Champions League",
+   "date": "2026-12-08T22:08:44.861Z",
+   "video": true
+  },
+  {
    "id": "psg-remain-unbeaten-in-champions-league-as-pacho-frustrates-villa",
    "title": "PSG remain unbeaten in Champions League as Pacho frustrates Villa",
    "summary": "Willian Pacho preserved Paris Saint-Germain's unbeaten record in this season's Champions League as the defender's last-gasp leveller rescued a 1-1 draw against Aston Villa on Tuesday.",
@@ -9133,6 +8891,30 @@
    "video": false
   },
   {
+   "id": "psg-remain-unbeaten-in-champions-league-as-pacho-frustrates-villa",
+   "title": "PSG remain unbeaten in Champions League as Pacho frustrates Villa",
+   "summary": "Willian Pacho preserved Paris Saint-Germain's unbeaten record in this season's Champions League as the defender's last-gasp leveller rescued a 1-1 draw against Aston Villa.",
+   "image": "https://prod-media.beinsports.com/image/Aston_VIlla_Paris_Saint_Germain.1080.jpg",
+   "url": "https://www.beinsports.com/en-mena/football/uefa-champions-league/articles-video/aston-villa-vs-paris-saint-germain-match-highlights-2026-12-09",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "UEFA Champions League",
+   "date": "2026-12-08T22:01:44.736Z",
+   "video": true
+  },
+  {
+   "id": "napoli-v-club-brugge-match-highlights-uefa-champions-league-matchday-6",
+   "title": "Napoli vs Club Brugge Match Highlights | UEFA Champions League – Matchday 6",
+   "summary": "Napoli vs Club Brugge Match Highlights | UEFA Champions League – Matchday 6",
+   "image": "https://prod-media.beinsports.com/image/dailymotion-xc3p162.1080.jpg",
+   "url": "https://www.beinsports.com/en-mena/football/uefa-champions-league/articles-video/napoli-vs-club-brugge-match-highlights-2026-12-09",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "UEFA Champions League",
+   "date": "2026-12-08T22:00:02.566Z",
+   "video": true
+  },
+  {
    "id": "united-survive-leipzig-onslaught-to-earn-precious-ucl-point",
    "title": "United survive Leipzig onslaught to earn precious UCL point",
    "summary": "Fragile Manchester United rode their luck to earn a 1-1 draw against free-scoring Leipzig on Tuesday, keeping alive hopes of reaching the Champions League knockout phase in a turbulent season.",
@@ -9143,6 +8925,18 @@
    "league": "UEFA Champions League",
    "date": "2026-12-08T22:00:00.000Z",
    "video": false
+  },
+  {
+   "id": "man-united-survive-leipzig-onslaught-to-earn-precious-champions-league-point",
+   "title": "Man United survive Leipzig onslaught to earn precious Champions League point",
+   "summary": "Fragile Manchester United rode their luck to earn a 1-1 draw against free-scoring Leipzig, keeping alive hopes of reaching the Champions League knockout phase in a turbulent season.",
+   "image": "https://prod-media.beinsports.com/image/1796769777065_772bcfaa-6c1d-4a5b-b3fe-32add727bc0e.1080.png",
+   "url": "https://www.beinsports.com/en-mena/football/uefa-champions-league/articles-video/manchester-united-vs-rb-leipzig-match-highlights-2026-12-09",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "UEFA Champions League",
+   "date": "2026-12-08T21:58:34.588Z",
+   "video": true
   },
   {
    "id": "clutch-win-sends-siwelele-five-place-up-the-psl-table",
@@ -9178,6 +8972,18 @@
    "sport": "rugby",
    "league": "",
    "date": "2026-12-08T15:51:00.000Z",
+   "video": false
+  },
+  {
+   "id": "rice-signs-new-long-term-arsenal-deal",
+   "title": "Rice signs new long-term Arsenal deal",
+   "summary": "Declan Rice has signed a new long-term deal at Arsenal, keeping the England international with the Premier League champions until 2031 with an option for 2032.",
+   "image": "https://prod-media.beinsports.com/image/1796736052204_cf79144b-7a53-4081-bb5e-03f6332fbac8.1080.jpg",
+   "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/rice-signs-new-long-term-arsenal-deal-2026-12-08",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "Premier League",
+   "date": "2026-12-08T15:50:38.191Z",
    "video": false
   },
   {
@@ -9493,6 +9299,18 @@
    "video": false
   },
   {
+   "id": "gabriel-salvages-derby-point-but-arsenal-stumble-again-in-title-race",
+   "title": "Gabriel salvages derby point but Arsenal stumble again in title race",
+   "summary": "Gabriel Magalhaes saved Arsenal from a rare defeat in the north London derby but a fourth straight draw dealt a further blow to their Premier League title defence.",
+   "image": "https://prod-media.beinsports.com/image/1796583601372_3581e290-ad10-4219-8645-6869c20aa7ba.1080.jpg",
+   "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/tottenham-hotspur-vs-arsenal-match-highlights-2026-12-06",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "Premier League",
+   "date": "2026-12-06T18:28:57.791Z",
+   "video": true
+  },
+  {
    "id": "real-madrid-held-at-athletic-bilbao-after-tchouameni-red-card",
    "title": "Real Madrid held at Athletic Bilbao after Tchouameni red card",
    "summary": "Real Madrid stumbled to a 1-1 draw at Athletic Bilbao in LaLiga on Sunday, playing much of the game with 10 men after Aurelien Tchouameni's first half dismissal.",
@@ -9553,6 +9371,18 @@
    "video": false
   },
   {
+   "id": "sunderland-continue-tyne-wear-derby-winning-streak",
+   "title": "Sunderland continue Tyne-Wear derby winning streak",
+   "summary": "Newcastle United vs Sunderland Match Highlights | Premier League – Matchday 14",
+   "image": "https://prod-media.beinsports.com/image/1796573559143_f9bc2388-e080-4102-805c-6cfb23ad574c.1080.png",
+   "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/newcastle-united-vs-sunderland-match-highlights-2026-12-06",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "Premier League",
+   "date": "2026-12-06T16:10:09.581Z",
+   "video": true
+  },
+  {
    "id": "a-tale-of-two-penalties-bay-defy-the-odds-to-hold-galaxy",
    "title": "A TALE OF TWO PENALTIES: Bay defy the odds to hold Galaxy",
    "summary": "Richards Bay rallied to hold TS Galaxy to a 1-1 stalemate in their Betway Premiership encounter at the storied 2010 FIFA World Cup venue, Mbombela Stadium, on Sunday afternoon.",
@@ -9563,6 +9393,18 @@
    "league": "Betway Premiership",
    "date": "2026-12-06T16:04:00.000Z",
    "video": false
+  },
+  {
+   "id": "everton-v-fulham-match-highlights-premier-league-matchday-14",
+   "title": "Everton vs Fulham Match Highlights | Premier League – Matchday 14",
+   "summary": "Everton vs Fulham Match Highlights | Premier League – Matchday 14",
+   "image": "https://prod-media.beinsports.com/image/dailymotion-xc2xi96.1080.jpg",
+   "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/everton-vs-fulham-match-highlights-2026-12-06",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "Premier League",
+   "date": "2026-12-06T16:00:08.400Z",
+   "video": true
   },
   {
    "id": "sundowns-planning-paid-off-cardoso",
@@ -9625,6 +9467,18 @@
    "video": false
   },
   {
+   "id": "manchester-city-slip-up-again-at-brentford",
+   "title": "Manchester City slip up again at Brentford",
+   "summary": "Manchester City's Premier League title challenge suffered another blow as Brentford struck late through Igor Thiago to salvage a 1-1 draw.",
+   "image": "https://prod-media.beinsports.com/image/%D8%A8%D8%B1%D9%8A%D9%86%D8%AA%D9%81%D9%88%D8%B1%D8%AF%20%D9%8A%D9%8F%D8%B3%D9%82%D8%B7%20%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D9%81%D9%8A%20%D9%81%D8%AE%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84.1080.png",
+   "url": "https://www.beinsports.com/en-mena/football/premier-league/articles-video/brentford-vs-manchester-city-match-highlights-2026-12-06",
+   "source": "beIN SPORTS",
+   "sport": "football",
+   "league": "Premier League",
+   "date": "2026-12-05T22:03:27.474Z",
+   "video": true
+  },
+  {
    "id": "esposito-saves-inter-in-4-4-draw-at-frosinone-napoli-lose",
    "title": "Esposito saves Inter in 4-4 draw at Frosinone, Napoli lose",
    "summary": "Francesco Pio Esposito scored a stoppage-time equaliser as Inter Milan fought back from three goals down to claim a dramatic 4-4 draw away to Frosinone on a day of upsets in Serie A, as Lecce beat Napoli and Monza stunne",
@@ -9658,6 +9512,18 @@
    "sport": "football",
    "league": "Serie A",
    "date": "2026-12-05T17:32:00.000Z",
+   "video": false
+  },
+  {
+   "id": "spurs-beat-mavs-and-hawks-down-76ers-to-reach-nba-cup-semis",
+   "title": "Spurs beat Mavs and Hawks down 76ers to reach NBA Cup semis",
+   "summary": "Victor Wembanyama scored 40 points and the San Antonio Spurs advanced to the NBA Cup semi-finals with a 129-122 victory at Dallas on Friday while LeBron James and Philadelphia also exited.",
+   "image": "https://prod-media.beinsports.com/image/1796454002459_37f5541d-aa71-4561-bbbe-3b336f40c58f.1080.jpg",
+   "url": "https://www.beinsports.com/en-mena/basketball/nba/articles-video/spurs-beat-mavs-and-hawks-down-76ers-to-reach-nba-cup-semis-2026-12-05",
+   "source": "beIN SPORTS",
+   "sport": "basketball",
+   "league": "NBA",
+   "date": "2026-12-05T13:04:17.806Z",
    "video": false
   },
   {
@@ -9730,6 +9596,18 @@
    "sport": "tennis",
    "league": "",
    "date": "2026-12-04T04:32:00.000Z",
+   "video": false
+  },
+  {
+   "id": "kings-fire-christie-as-coach-after-nba-worst-2-19-start",
+   "title": "Kings fire Christie as coach after NBA-worst 2-19 start",
+   "summary": "Doug Christie was fired as coach of the Sacramento Kings with the club off to an NBA-worst 2-19 start and mired in a five-game losing streak.",
+   "image": "https://prod-media.beinsports.com/image/1796324402389_3d552665-22a8-4837-ae36-2859ef3e3626.1080.jpg",
+   "url": "https://www.beinsports.com/en-mena/basketball/nba/articles-video/kings-fire-christie-as-coach-after-nba-worst-2-19-start-2026-12-03",
+   "source": "beIN SPORTS",
+   "sport": "basketball",
+   "league": "NBA",
+   "date": "2026-12-03T21:58:52.052Z",
    "video": false
   },
   {
@@ -9820,7 +9698,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-09T16:17:50.686Z",
+   "checked": "2026-12-09T16:26:29.080Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -9848,7 +9726,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-09T16:17:51.345Z",
+   "checked": "2026-12-09T16:26:29.616Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -9869,7 +9747,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-09T16:17:51.719Z",
+   "checked": "2026-12-09T16:26:30.009Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }

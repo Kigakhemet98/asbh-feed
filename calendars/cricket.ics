@@ -8,40 +8,32 @@ X-WR-TIMEZONE:Africa/Nairobi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:d91eaa72c1aa3967b8eb@asbh
-DTSTAMP:20261209T161232Z
+UID:ce8999d3da1a59e9fab8@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261210T021000Z
 DTEND:20261210T103000Z
-SUMMARY:Australia v New Zealand 1st Test Day 2 · International Cricket ·
- 
-  1st Test Day 2
+SUMMARY:Australia v New Zealand · International Cricket · 1st Test Day 2
 DESCRIPTION:International Cricket · 1st Test Day 2\nLIVE on: SuperSport E
  
- xtra (DStv 230 · 210)\nSource: SuperSport guide · SuperSport media s
- che
- dule
+ xtra (DStv 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Australia v New Zealand 1st Test Day 2 starts in 10 minutes
+DESCRIPTION:Australia v New Zealand starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1a2245ebd7e0086e06e1@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261210T025000Z
 DTEND:20261210T070000Z
 SUMMARY:New Zealand v Bangladesh · International Cricket · 1st T20
 DESCRIPTION:International Cricket · 1st T20\nLIVE on: SuperSport Grandsta
  
- nd (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSource: S
- upe
- rSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ nd (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -50,42 +42,32 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:61e4fe5e857e0a097106@asbh
-DTSTAMP:20261209T161232Z
+UID:4a835dc0aac49c932267@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261210T075000Z
 DTEND:20261210T153000Z
-SUMMARY:South Africa v India Test Day 2 · International Cricket · Test D
- 
- ay 2
+SUMMARY:South Africa v India · International Cricket · Test Day 2
 DESCRIPTION:International Cricket · Test Day 2\nLIVE on: SuperSport Grand
  
- stand (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSource
- : S
- uperSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ stand (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:South Africa v India Test Day 2 starts in 10 minutes
+DESCRIPTION:South Africa v India starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f3b9946cafeb98830b30@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261210T155000Z
 DTEND:20261210T200000Z
 SUMMARY:South Africa v Bangladesh · International Cricket · 1st T20
 DESCRIPTION:International Cricket · 1st T20\nLIVE on: SuperSport Grandsta
  
- nd (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSource: S
- upe
- rSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ nd (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -94,67 +76,53 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:17420fccd0946ad3b989@asbh
-DTSTAMP:20261209T161232Z
+UID:8e1a0731d0f5cd89d356@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261211T021000Z
 DTEND:20261211T073500Z
-SUMMARY:Australia v New Zealand 1st Test Day 3 · International Cricket ·
- 
-  1st Test Day 3
+SUMMARY:Australia v New Zealand · International Cricket · 1st Test Day 3
 DESCRIPTION:International Cricket · 1st Test Day 3\nLIVE on: SuperSport G
  
- randstand (DStv 221 · 201)\, SuperSport Extra (DStv 230 · 210)\, Sup
- erS
- port Cricket (DStv 232 · 212)\nSource: SuperSport guide · SuperSp
- ort me
- dia schedule
+ randstand (DStv 221 · 201)\, SuperSport Extra (DStv 230 · 210)\nSour
+ ce:
+  SuperSport guide
 LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Extra (DStv
  
-  230 · 210) · SuperSport Cricket (DStv 232 · 212)
+  230 · 210)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Australia v New Zealand 1st Test Day 3 starts in 10 minutes
+DESCRIPTION:Australia v New Zealand starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6b302694e7526fc4fb61@asbh
-DTSTAMP:20261209T161232Z
+UID:bb5262ffe040a8deb950@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261211T075500Z
 DTEND:20261211T155500Z
-SUMMARY:South Africa v India Test Day 3 · International Cricket · Test D
- 
- ay 3
+SUMMARY:South Africa v India · International Cricket · Test Day 3
 DESCRIPTION:International Cricket · Test Day 3\nLIVE on: SuperSport Grand
  
- stand (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSource
- : S
- uperSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ stand (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:South Africa v India Test Day 3 starts in 10 minutes
+DESCRIPTION:South Africa v India starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed011fea51659993fd43@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261211T235000Z
 DTEND:20261212T040000Z
 SUMMARY:New Zealand v Bangladesh · International Cricket · 2nd T20
 DESCRIPTION:International Cricket · 2nd T20\nLIVE on: SuperSport Grandsta
  
- nd (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSource: S
- upe
- rSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ nd (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -163,86 +131,66 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e1b39eb6a6e8ddc6526f@asbh
-DTSTAMP:20261209T161232Z
+UID:3bfce706065943154b01@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261212T021000Z
 DTEND:20261212T101500Z
-SUMMARY:Australia v New Zealand 1st Test Day 4 · International Cricket ·
- 
-  1st Test Day 4
+SUMMARY:Australia v New Zealand · International Cricket · 1st Test Day 4
 DESCRIPTION:International Cricket · 1st Test Day 4\nLIVE on: SuperSport E
  
- xtra (DStv 230 · 210)\nSource: SuperSport guide · SuperSport media s
- che
- dule
+ xtra (DStv 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Australia v New Zealand 1st Test Day 4 starts in 10 minutes
+DESCRIPTION:Australia v New Zealand starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:27ca2e1503e0f048d57e@asbh
-DTSTAMP:20261209T161232Z
+UID:6d3d5cb0e98d0d53057e@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261212T075000Z
 DTEND:20261212T153500Z
-SUMMARY:South Africa v India Test Day 4 · International Cricket · Test D
- 
- ay 4
+SUMMARY:South Africa v India · International Cricket · Test Day 4
 DESCRIPTION:International Cricket · Test Day 4\nLIVE on: SuperSport Grand
  
- stand (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSource
- : S
- uperSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ stand (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:South Africa v India Test Day 4 starts in 10 minutes
+DESCRIPTION:South Africa v India starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8975769732ffa4fba835@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261212T090500Z
-DTEND:20261212T130000Z
-SUMMARY:Melbourne Renegades v Perth Scorchers · Aus Cricket - Big Bash Tw
+UID:e50affa68b2809b99af8@asbh
+DTSTAMP:20261209T162228Z
+DTSTART:20261212T091000Z
+DTEND:20261212T123000Z
+SUMMARY:Melbourne v Perth Scorchers · Big Bash League
+DESCRIPTION:Big Bash League\nLIVE on: Sport 24 (In flight · At sea)\nSour
  
- enty20
-DESCRIPTION:Aus Cricket - Big Bash Twenty20\nLIVE on: SuperSport Extra 2 (
- 
- DStv 217 (South Africa))\, Sport 24 (In flight · At sea)\nSource: Sup
- erS
- port media schedule · Sport 24 guide
-LOCATION:SuperSport Extra 2 (DStv 217 (South Africa)) · Sport 24 (In flig
- 
- ht · At sea)
+ ce: Sport 24 guide
+LOCATION:Sport 24 (In flight · At sea)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Melbourne Renegades v Perth Scorchers starts in 10 minutes
+DESCRIPTION:Melbourne v Perth Scorchers starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:367578899418e2dadb57@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261212T155500Z
 DTEND:20261212T200000Z
 SUMMARY:South Africa v Bangladesh · International Cricket · 2nd T20
 DESCRIPTION:International Cricket · 2nd T20\nLIVE on: SuperSport Grandsta
  
- nd (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSource: S
- upe
- rSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ nd (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -251,42 +199,32 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4f96e85df49a072d8e1f@asbh
-DTSTAMP:20261209T161232Z
+UID:c5d339edc579a92d1609@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261213T021000Z
 DTEND:20261213T102000Z
-SUMMARY:Australia v New Zealand 1st Test Day 5 · International Cricket ·
- 
-  1st Test Day 5
+SUMMARY:Australia v New Zealand · International Cricket · 1st Test Day 5
 DESCRIPTION:International Cricket · 1st Test Day 5\nLIVE on: SuperSport G
  
- randstand (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSo
- urc
- e: SuperSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ randstand (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Australia v New Zealand 1st Test Day 5 starts in 10 minutes
+DESCRIPTION:Australia v New Zealand starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:57f4ab606ab515cff002@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261213T082000Z
 DTEND:20261213T170000Z
 SUMMARY:India v Sri Lanka · International Cricket · 1st ODI
 DESCRIPTION:International Cricket · 1st ODI\nLIVE on: SuperSport Africa (
  
- DStv 228 · 208)\, SuperSport Action (DStv 229 · 209)\nSource: SuperS
- por
- t guide · SuperSport media schedule
-LOCATION:SuperSport Africa (DStv 228 · 208) · SuperSport Action (DStv 22
- 
- 9 · 209)
+ DStv 228 · 208)\nSource: SuperSport guide
+LOCATION:SuperSport Africa (DStv 228 · 208)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -296,18 +234,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:148615d2ac3b3d053fef@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261213T155000Z
 DTEND:20261213T200000Z
 SUMMARY:South Africa v Bangladesh · International Cricket · 3rd T20
 DESCRIPTION:International Cricket · 3rd T20\nLIVE on: SuperSport Grandsta
  
- nd (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSource: S
- upe
- rSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ nd (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -317,18 +251,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:29048b93e8275d3c2ec1@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261215T025000Z
 DTEND:20261215T065500Z
 SUMMARY:New Zealand v Bangladesh · International Cricket · 3rd T20
 DESCRIPTION:International Cricket · 3rd T20\nLIVE on: SuperSport Grandsta
  
- nd (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSource: S
- upe
- rSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ nd (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -338,20 +268,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11a652a7e7c9c10cbd60@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261215T081000Z
 DTEND:20261215T122000Z
 SUMMARY:Brisbane Heat v Sydney Sixers · Big Bash League
 DESCRIPTION:Big Bash League\nLIVE on: SuperSport Grandstand (DStv 221 · 2
  
- 01)\, SuperSport Cricket (DStv 232 · 212)\, Sport 24 (In flight · At
-  se
- a)\nSource: SuperSport guide · SuperSport media schedule · Sport 
- 24 gui
- de
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
+ 01)\, Sport 24 (In flight · At sea)\nSource: SuperSport guide · Spor
+ t 2
+ 4 guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201) · Sport 24 (In flight ·
  
- tv 232 · 212) · Sport 24 (In flight · At sea)
+  At sea)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -361,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:47aeca828d45ac7f0020@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261216T074000Z
 DTEND:20261216T160000Z
 SUMMARY:South Africa v India · International Cricket · 1st ODI
@@ -378,7 +306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:73b28d97f9a6040251e2@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261216T080000Z
 DTEND:20261216T113000Z
 SUMMARY:Sydney v Adelaide Strikers · Big Bash League
@@ -395,7 +323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:19bc6fbf52830ccf2d34@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261216T081000Z
 DTEND:20261216T122000Z
 SUMMARY:SYT v ADS · Big Bash League
@@ -412,7 +340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3a4442b5e5a44867f5cf@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261216T082000Z
 DTEND:20261216T170000Z
 SUMMARY:India v Sri Lanka · International Cricket · 2nd ODI
@@ -429,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3a4442b5e5a44867f5cf@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261216T160000Z
 DTEND:20261216T170000Z
 SUMMARY:India v Sri Lanka · International Cricket · 2nd ODI
@@ -446,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e0e5557f07c7cc79f61b@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261217T002000Z
 DTEND:20261217T070000Z
 SUMMARY:Australia v New Zealand · International Cricket · 2nd Test Day 1
@@ -467,7 +395,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5a2039ddb3f214454b4f@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261217T075000Z
 DTEND:20261217T160000Z
 SUMMARY:South Africa v England · International Cricket · 1st Test Day 1
@@ -484,7 +412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:71ab27b890a13086d1ec@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261217T080000Z
 DTEND:20261217T113000Z
 SUMMARY:Melbourne Stars v Adelaide Strikers · Big Bash League
@@ -501,7 +429,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:965a812f94db0a6b39ca@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261217T081000Z
 DTEND:20261217T123000Z
 SUMMARY:HBH v BRH · Big Bash League
@@ -518,7 +446,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1a30eb6feea08e5f241b@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261217T223000Z
 DTEND:20261218T063000Z
 SUMMARY:New Zealand v Bangladesh · International Cricket · 1st ODI
@@ -535,7 +463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d35c174eb4be4e436b49@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261218T002000Z
 DTEND:20261218T081000Z
 SUMMARY:Australia v New Zealand · International Cricket · 2nd Test Day 2
@@ -552,7 +480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:037fee19b5f56aaf3643@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261218T075000Z
 DTEND:20261218T160000Z
 SUMMARY:South Africa v England · International Cricket · 1st Test Day 2
@@ -569,7 +497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0d24e19806e7d7ea7f6c@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261218T081000Z
 DTEND:20261218T115500Z
 SUMMARY:Melbourne Stars v Adelaide Strikers · Big Bash League
@@ -590,7 +518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:26ac987e2ade78fd3b2a@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T002000Z
 DTEND:20261219T073000Z
 SUMMARY:Australia v New Zealand · International Cricket · 2nd Test Day 3
@@ -611,7 +539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8e3dcbfa18040680964a@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T075000Z
 DTEND:20261219T160000Z
 SUMMARY:South Africa v England · International Cricket · 1st Test Day 3
@@ -628,7 +556,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5030c17cb1f4ffe38137@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T081000Z
 DTEND:20261219T122000Z
 SUMMARY:SYT v SYS · Big Bash League
@@ -645,7 +573,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca4617f53126e37b42b6@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T082000Z
 DTEND:20261219T170000Z
 SUMMARY:India v Sri Lanka · International Cricket · 3rd ODI

@@ -8,52 +8,42 @@ X-WR-TIMEZONE:Africa/Nairobi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:05db8176f744f78518bd@asbh
-DTSTAMP:20261209T161232Z
+UID:b5037064886abba3ebe8@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
-SUMMARY:UFC 335: Lightweight Bout: Charles Hooper v Chris Padilla · UFC 3
- 
- 35 Prelims
+SUMMARY:Hooper v Padilla · UFC 335 Prelims
 DESCRIPTION:UFC 335 Prelims\nLIVE on: SuperSport Action (DStv 229 · 209)\
  
  , SuperSport Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSpor
  t g
- uide · SuperSport media schedule
+ uide
 LOCATION:SuperSport Action (DStv 229 · 209) · SuperSport Máximo 1 (DStv
  
   241 · Angola/Moz 601)
 CATEGORIES:ufc
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UFC 335: Lightweight Bout: Charles Hooper v Chris Padilla star
- 
- ts in 10 minutes
+DESCRIPTION:Hooper v Padilla starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1064719ab7e5b3d59c5c@asbh
-DTSTAMP:20261209T161232Z
+UID:631ea96ee5dcd84ccb0b@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261213T020000Z
 DTEND:20261213T050000Z
-SUMMARY:UFC 335: Lightweight Bout: Charles Oliveira v Diego Lopes · UFC 3
- 
- 35
+SUMMARY:Oliveira v Lopes · UFC 335
 DESCRIPTION:UFC 335\nLIVE on: SuperSport Action (DStv 229 · 209)\, SuperS
  
- port Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSport guide 
- · 
- SuperSport media schedule
+ port Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSport guide
 LOCATION:SuperSport Action (DStv 229 · 209) · SuperSport Máximo 1 (DStv
  
   241 · Angola/Moz 601)
 CATEGORIES:ufc
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UFC 335: Lightweight Bout: Charles Oliveira v Diego Lopes star
- 
- ts in 10 minutes
+DESCRIPTION:Oliveira v Lopes starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

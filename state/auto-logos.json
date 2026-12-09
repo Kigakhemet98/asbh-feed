@@ -692,6 +692,321 @@
    "file": "auto/football-ca-osasuna.png",
    "source": "https://en.wikipedia.org/wiki/CA_Osasuna",
    "image": "CA_Osasuna_2024_crest.svg"
+  },
+  {
+   "key": "football:se-palmeiras",
+   "id": "auto-football-se-palmeiras",
+   "name": "SE Palmeiras",
+   "sport": "football",
+   "aliases": [
+    "se-palmeiras"
+   ],
+   "comps": [
+    "FIFA Intercontinental Cup"
+   ],
+   "file": "auto/football-se-palmeiras.png",
+   "source": "https://en.wikipedia.org/wiki/SE_Palmeiras",
+   "image": "Sociedade_Esportiva_Palmeiras_logo_(1_red_star).svg"
+  },
+  {
+   "key": "football:toluca-fc",
+   "id": "auto-football-toluca-fc",
+   "name": "Toluca FC",
+   "sport": "football",
+   "aliases": [
+    "toluca-fc"
+   ],
+   "comps": [
+    "FIFA Intercontinental Cup"
+   ],
+   "file": "auto/football-toluca-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Toluca_FC",
+   "image": "Club_Toluca_Logo.svg"
+  },
+  {
+   "key": "cricket:new-zealand-1st-test-day-2",
+   "id": "auto-cricket-new-zealand-1st-test-day-2",
+   "name": "New Zealand 1st Test Day 2",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-1st-test-day-2"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-1st-test-day-2.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "hockey:women-namibia",
+   "id": "auto-hockey-women-namibia",
+   "name": "Women: Namibia",
+   "sport": "hockey",
+   "aliases": [
+    "women-namibia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-namibia.png",
+   "source": "https://en.wikipedia.org/wiki/Namibia_women's_national_indoor_hockey_team",
+   "image": "Flag_of_Namibia.svg"
+  },
+  {
+   "key": "hockey:women-new-zealand",
+   "id": "auto-hockey-women-new-zealand",
+   "name": "Women: New Zealand",
+   "sport": "hockey",
+   "aliases": [
+    "women-new-zealand"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-new-zealand.png",
+   "source": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+   "image": "Hockey_India_Logo.svg"
+  },
+  {
+   "key": "cricket:india-test-day-2",
+   "id": "auto-cricket-india-test-day-2",
+   "name": "India Test Day 2",
+   "sport": "cricket",
+   "aliases": [
+    "india-test-day-2"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-india-test-day-2.png",
+   "source": "https://en.wikipedia.org/wiki/India_national_cricket_team",
+   "image": "Board_of_Control_for_Cricket_in_India_Logo_(2024).svg"
+  },
+  {
+   "key": "hockey:women-south-africa",
+   "id": "auto-hockey-women-south-africa",
+   "name": "Women: South Africa",
+   "sport": "hockey",
+   "aliases": [
+    "women-south-africa"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-south-africa.png",
+   "source": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+   "image": "Hockey_India_Logo.svg"
+  },
+  {
+   "key": "hockey:men-namibia",
+   "id": "auto-hockey-men-namibia",
+   "name": "Men: Namibia",
+   "sport": "hockey",
+   "aliases": [
+    "men-namibia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-namibia.png",
+   "source": "https://en.wikipedia.org/wiki/Namibia_men's_national_indoor_hockey_team",
+   "image": "Flag_of_Namibia.svg"
+  },
+  {
+   "key": "hockey:men-south-africa",
+   "id": "auto-hockey-men-south-africa",
+   "name": "Men: South Africa",
+   "sport": "hockey",
+   "aliases": [
+    "men-south-africa"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-south-africa.png",
+   "source": "https://en.wikipedia.org/wiki/South_Africa_men's_national_field_hockey_team",
+   "image": "Flag_of_South_Africa.svg"
+  },
+  {
+   "key": "hockey:women-australia",
+   "id": "auto-hockey-women-australia",
+   "name": "Women: Australia",
+   "sport": "hockey",
+   "aliases": [
+    "women-australia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-australia.png",
+   "source": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+   "image": "Hockey_India_Logo.svg"
+  },
+  {
+   "key": "football:sl-benfica",
+   "id": "auto-football-sl-benfica",
+   "name": "SL Benfica",
+   "sport": "football",
+   "aliases": [
+    "sl-benfica"
+   ],
+   "comps": [
+    "UEFA Europa League"
+   ],
+   "file": "auto/football-sl-benfica.png",
+   "source": "https://en.wikipedia.org/wiki/S.L._Benfica",
+   "image": "SL_Benfica_logo.svg"
+  },
+  {
+   "key": "cricket:new-zealand-1st-test-day-3",
+   "id": "auto-cricket-new-zealand-1st-test-day-3",
+   "name": "New Zealand 1st Test Day 3",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-1st-test-day-3"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-1st-test-day-3.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "hockey:men-australia",
+   "id": "auto-hockey-men-australia",
+   "name": "Men: Australia",
+   "sport": "hockey",
+   "aliases": [
+    "men-australia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-australia.png",
+   "source": "https://en.wikipedia.org/wiki/Australia_men's_national_field_hockey_team",
+   "image": "Coat_of_arms_of_the_Commonwealth_of_Australia.svg"
+  },
+  {
+   "key": "cricket:india-test-day-3",
+   "id": "auto-cricket-india-test-day-3",
+   "name": "India Test Day 3",
+   "sport": "cricket",
+   "aliases": [
+    "india-test-day-3"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-india-test-day-3.png",
+   "source": "https://en.wikipedia.org/wiki/India_national_cricket_team",
+   "image": "Board_of_Control_for_Cricket_in_India_Logo_(2024).svg"
+  },
+  {
+   "key": "cricket:new-zealand-1st-test-day-4",
+   "id": "auto-cricket-new-zealand-1st-test-day-4",
+   "name": "New Zealand 1st Test Day 4",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-1st-test-day-4"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-1st-test-day-4.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "cricket:india-test-day-4",
+   "id": "auto-cricket-india-test-day-4",
+   "name": "India Test Day 4",
+   "sport": "cricket",
+   "aliases": [
+    "india-test-day-4"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-india-test-day-4.png",
+   "source": "https://en.wikipedia.org/wiki/India_national_cricket_team",
+   "image": "Board_of_Control_for_Cricket_in_India_Logo_(2024).svg"
+  },
+  {
+   "key": "hockey:women-zimbabwe",
+   "id": "auto-hockey-women-zimbabwe",
+   "name": "Women: Zimbabwe",
+   "sport": "hockey",
+   "aliases": [
+    "women-zimbabwe"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-zimbabwe.png",
+   "source": "https://en.wikipedia.org/wiki/Zimbabwe_women's_national_field_hockey_team",
+   "image": "Flag_of_Zimbabwe.svg"
+  },
+  {
+   "key": "hockey:men-new-zealand",
+   "id": "auto-hockey-men-new-zealand",
+   "name": "Men: New Zealand",
+   "sport": "hockey",
+   "aliases": [
+    "men-new-zealand"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-new-zealand.png",
+   "source": "https://en.wikipedia.org/wiki/New_Zealand_men's_national_ice_hockey_team",
+   "image": "New_Zealand_ice_hockey_team_Logo.png"
+  },
+  {
+   "key": "hockey:women-ireland",
+   "id": "auto-hockey-women-ireland",
+   "name": "Women: Ireland",
+   "sport": "hockey",
+   "aliases": [
+    "women-ireland"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-women-ireland.png",
+   "source": "https://en.wikipedia.org/wiki/India_women's_national_field_hockey_team",
+   "image": "Hockey_India_Logo.svg"
+  },
+  {
+   "key": "hockey:men-usa",
+   "id": "auto-hockey-men-usa",
+   "name": "Men: USA",
+   "sport": "hockey",
+   "aliases": [
+    "men-usa"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-usa.png",
+   "source": "https://en.wikipedia.org/wiki/USA_Hockey",
+   "image": "USA_hockey_logo.svg"
+  },
+  {
+   "key": "hockey:men-malaysia",
+   "id": "auto-hockey-men-malaysia",
+   "name": "Men: Malaysia",
+   "sport": "hockey",
+   "aliases": [
+    "men-malaysia"
+   ],
+   "comps": [
+    "Nkosi Cup (hockey)"
+   ],
+   "file": "auto/hockey-men-malaysia.png",
+   "source": "https://en.wikipedia.org/wiki/Malaysia_men's_national_field_hockey_team",
+   "image": "Flag_of_Malaysia.svg"
   }
  ],
  "comps": [
@@ -758,6 +1073,62 @@
    "file": "auto/comp-qatar-cup.png",
    "source": "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup",
    "image": "2023_AFC_Asian_Cup_logo.svg"
+  },
+  {
+   "key": "comp:fifa-intercontinental-cup",
+   "comp": "^FIFA Intercontinental Cup$",
+   "name": "FIFA Intercontinental Cup",
+   "file": "auto/comp-fifa-intercontinental-cup.png",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup",
+   "image": "FIFA_Intercontinental_Cup_logo.svg"
+  },
+  {
+   "key": "comp:the-line-up",
+   "comp": "^The Line Up$",
+   "name": "The Line Up",
+   "file": "auto/comp-the-line-up.png",
+   "source": "https://en.wikipedia.org/wiki/Lineman_(gridiron_football)",
+   "image": "Linemen.svg"
+  },
+  {
+   "key": "comp:soccer-africa",
+   "comp": "^Soccer Africa$",
+   "name": "Soccer Africa",
+   "file": "auto/comp-soccer-africa.png",
+   "source": "https://en.wikipedia.org/wiki/South_Africa_national_soccer_team",
+   "image": "South_Africa_national_soccer_team_logo.svg"
+  },
+  {
+   "key": "comp:fifa-women-s-world-cup-draw",
+   "comp": "^FIFA Women's World Cup Draw$",
+   "name": "FIFA Women's World Cup Draw",
+   "file": "auto/comp-fifa-women-s-world-cup-draw.png",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_U-17_World_Cup",
+   "image": "2026_FIFA_U-17_World_Cup_logo.svg"
+  },
+  {
+   "key": "comp:the-linkup-european-football",
+   "comp": "^The LinkUp European Football$",
+   "name": "The LinkUp European Football",
+   "file": "auto/comp-the-linkup-european-football.png",
+   "source": "https://en.wikipedia.org/wiki/European_League_of_Football",
+   "image": "ELF-Logo-WhiteOutline.svg"
+  },
+  {
+   "key": "comp:european-rugby-challenge-cup-build-up",
+   "comp": "^European Rugby Challenge Cup Build Up$",
+   "name": "European Rugby Challenge Cup Build Up",
+   "file": "auto/comp-european-rugby-challenge-cup-build-up.png",
+   "source": "https://en.wikipedia.org/wiki/European_Rugby_Champions_Cup",
+   "image": "InvestecChampionsCupLogo.svg"
+  },
+  {
+   "key": "comp:nkosi-cup-indoor-hockey",
+   "comp": "^Nkosi Cup Indoor Hockey$",
+   "name": "Nkosi Cup Indoor Hockey",
+   "file": "auto/comp-nkosi-cup-indoor-hockey.png",
+   "source": "https://en.wikipedia.org/wiki/Namibia_women's_national_indoor_hockey_team",
+   "image": "Flag_of_Namibia.svg"
   }
  ],
  "misses": {
@@ -792,7 +1163,18 @@
   "comp:cyclo-cross-wc-w-elite-glasgow": 1796825919063,
   "comp:pnc-championship": 1796825921095,
   "comp:cyclo-cross-wc-w-elite-antwerp": 1796825921379,
-  "comp:spl-super-cup": 1796825921645
+  "comp:spl-super-cup": 1796825921645,
+  "rugby:u20-match-2-south-africa": 1796833325468,
+  "football:fenerbah-e": 1796833327040,
+  "football:hungry-lions-fc": 1796833336398,
+  "football:leicesterford-city-fc": 1796833336663,
+  "rugby:stade-fran-ais": 1796833336889,
+  "cricket:new-zealand-1st-test-day-5": 1796833340968,
+  "rugby:union-bordeaux-b-gles": 1796833342514,
+  "comp:junior-women-s-incoming-friendly": 1796833342910,
+  "comp:uefa-el": 1796833345378,
+  "comp:world-darts-championship": 1796833347244,
+  "comp:xaba-boxing-promotions-build-up": 1796833348185
  },
  "block": [
   "cricket:melbourne",

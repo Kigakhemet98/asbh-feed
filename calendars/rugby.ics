@@ -8,30 +8,11 @@ X-WR-TIMEZONE:Africa/Nairobi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:bfb47ce25a585d25b277@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261209T135500Z
-DTEND:20261209T160000Z
-SUMMARY:U20 Match 2: South Africa v Netherlands · Junior Women's Incoming
- 
-  Friendly
-DESCRIPTION:Junior Women's Incoming Friendly\nLIVE on: SuperSport Rugby (D
- 
- Stv 231 · 211)\nSource: SuperSport media schedule
-LOCATION:SuperSport Rugby (DStv 231 · 211)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:U20 Match 2: South Africa v Netherlands starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:cc4ca603f737af49f13c@asbh
-DTSTAMP:20261209T161232Z
+UID:624d4c4d4e0017609014@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261211T195500Z
 DTEND:20261211T220000Z
-SUMMARY:Stade Français v Norway · Champions Cup
+SUMMARY:Stade Français v Northampton Saints · Champions Cup
 DESCRIPTION:Champions Cup\nLIVE on: SuperSport Grandstand (DStv 221 · 201
  
  )\nSource: SuperSport guide
@@ -39,54 +20,30 @@ LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:rugby
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Stade Français v Norway starts in 10 minutes
+DESCRIPTION:Stade Français v Northampton Saints starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3c8bdd7d633054ba8045@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261211T195500Z
+UID:673b08303d3e35e3ce08@asbh
+DTSTAMP:20261209T162228Z
+DTSTART:20261211T200000Z
 DTEND:20261211T220000Z
-SUMMARY:Glasgow Warriors v Section Paloise · Champions Cup
-DESCRIPTION:Champions Cup\nLIVE on: SuperSport Extra 2 (DStv 217 (South Af
+SUMMARY:Glasgow v Paloise · Champions Cup
+DESCRIPTION:Champions Cup\nLIVE on: Sport 24 (In flight · At sea)\nSource
  
- rica))\, Sport 24 (In flight · At sea)\nSource: SuperSport media sche
- dul
- e · Sport 24 guide
-LOCATION:SuperSport Extra 2 (DStv 217 (South Africa)) · Sport 24 (In flig
- 
- ht · At sea)
+ : Sport 24 guide
+LOCATION:Sport 24 (In flight · At sea)
 CATEGORIES:rugby
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Glasgow Warriors v Section Paloise starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:633debab6d843b76c8d5@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261211T195500Z
-DTEND:20261211T220000Z
-SUMMARY:Stade Fran�ais v Northampton SAints · Champions Cup
-DESCRIPTION:Champions Cup\nLIVE on: SuperSport Grandstand (DStv 221 · 201
- 
- )\, SuperSport Rugby (DStv 231 · 211)\nSource: SuperSport media sched
- ule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Rugby (DStv
- 
-  231 · 211)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Stade Fran�ais v Northampton SAints starts in 10 minutes
+DESCRIPTION:Glasgow v Paloise starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ef14b4b5c2317c88466e@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261212T025400Z
 DTEND:20261212T040000Z
 SUMMARY:Kobe Steelers vs Verblitz · Japan Rugby League One
@@ -104,164 +61,67 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0f6c4aa365295f8b9964@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261212T123000Z
-DTEND:20261212T125500Z
-SUMMARY:10bet Lions v Stade Toulousain · Champions Cup Build Up
-DESCRIPTION:Champions Cup Build Up\nLIVE on: SuperSport Action (DStv 229 
- 
- · 209)\, SuperSport Rugby (DStv 231 · 211)\nSource: SuperSport media 
- sc
- hedule
-LOCATION:SuperSport Action (DStv 229 · 209) · SuperSport Rugby (DStv 231
- 
-  · 211)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:10bet Lions v Stade Toulousain starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:381caeb425ca7d3f7bdc@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261212T151000Z
-DTEND:20261212T171500Z
-SUMMARY:Leicester Tigers v ASM Clermont Auvergne · Champions Cup
-DESCRIPTION:Champions Cup\nLIVE on: SuperSport Extra 2 (DStv 217 (South Af
- 
- rica))\nSource: SuperSport media schedule
-LOCATION:SuperSport Extra 2 (DStv 217 (South Africa))
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Leicester Tigers v ASM Clermont Auvergne starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:99bf84be5de53b5b4ad9@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261212T151000Z
-DTEND:20261212T171500Z
-SUMMARY:Montpellier v Vodacom Bulls · Champions Cup
-DESCRIPTION:Champions Cup\nLIVE on: SuperSport Rugby (DStv 231 · 211)\nSo
- 
- urce: SuperSport media schedule
-LOCATION:SuperSport Rugby (DStv 231 · 211)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Montpellier v Vodacom Bulls starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:55c17ddeed74978ce705@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261212T171500Z
-DTEND:20261212T172500Z
-SUMMARY:Hollywoodbets Sharks v Scarlets · European Rugby Challenge Cup Bu
- 
- ild Up
-DESCRIPTION:European Rugby Challenge Cup Build Up\nLIVE on: SuperSport Rug
- 
- by (DStv 231 · 211)\nSource: SuperSport media schedule
-LOCATION:SuperSport Rugby (DStv 231 · 211)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hollywoodbets Sharks v Scarlets starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:35211c07f81755a04945@asbh
-DTSTAMP:20261209T161232Z
+UID:23b7422ac207d6a7261e@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261212T172500Z
 DTEND:20261212T193000Z
-SUMMARY:Leinster Rugby v SAle Sharks · Champions Cup
+SUMMARY:Leinster v Sale Sharks · Champions Cup
 DESCRIPTION:Champions Cup\nLIVE on: SuperSport Motorsport (DStv 235 · 215
  
  )\, Sport 24 Extra (In flight · At sea)\nSource: SuperSport guide · 
- Sup
- erSport media schedule · Sport 24 guide
+ Spo
+ rt 24 guide
 LOCATION:SuperSport Motorsport (DStv 235 · 215) · Sport 24 Extra (In fli
  
  ght · At sea)
 CATEGORIES:rugby
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Leinster Rugby v SAle Sharks starts in 10 minutes
+DESCRIPTION:Leinster v Sale Sharks starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b6f94713b6c71f8e5bf0@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261212T172500Z
-DTEND:20261212T193000Z
-SUMMARY:SAracens v Stade Rochelais · Champions Cup
-DESCRIPTION:Champions Cup\nLIVE on: SuperSport Extra 2 (DStv 217 (South Af
- 
- rica))\nSource: SuperSport media schedule
-LOCATION:SuperSport Extra 2 (DStv 217 (South Africa))
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:SAracens v Stade Rochelais starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ec09398a4e63c17abc29@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261212T195500Z
-DTEND:20261212T220000Z
-SUMMARY:Cardiff Rugby v Bath Rugby · Champions Cup
-DESCRIPTION:Champions Cup\nLIVE on: SuperSport Extra 2 (DStv 217 (South Af
- 
- rica))\, Sport 24 (In flight · At sea)\nSource: SuperSport media sche
- dul
- e · Sport 24 guide
-LOCATION:SuperSport Extra 2 (DStv 217 (South Africa)) · Sport 24 (In flig
- 
- ht · At sea)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Cardiff Rugby v Bath Rugby starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2f4225fac231518b6bb3@asbh
-DTSTAMP:20261209T161232Z
+UID:a7f2b13fd36cc00b4020@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
-SUMMARY:Bristol Bears v Munster Rugby · Champions Cup
+SUMMARY:Bristol Bears v Munster · Champions Cup
 DESCRIPTION:Champions Cup\nLIVE on: SuperSport Grandstand (DStv 221 · 201
  
- )\, SuperSport Rugby (DStv 231 · 211)\, Sport 24 Extra (In flight · 
- At 
- sea)\nSource: SuperSport guide · SuperSport media schedule · Spor
- t 24 g
- uide
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Rugby (DStv
+ )\, Sport 24 Extra (In flight · At sea)\nSource: SuperSport guide · 
+ Spo
+ rt 24 guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201) · Sport 24 Extra (In fli
  
-  231 · 211) · Sport 24 Extra (In flight · At sea)
+ ght · At sea)
 CATEGORIES:rugby
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Bristol Bears v Munster Rugby starts in 10 minutes
+DESCRIPTION:Bristol Bears v Munster starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34a07a878d6ff614a4cd@asbh
+DTSTAMP:20261209T162228Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Cardiff v Bath · Champions Cup
+DESCRIPTION:Champions Cup\nLIVE on: Sport 24 (In flight · At sea)\nSource
+ 
+ : Sport 24 guide
+LOCATION:Sport 24 (In flight · At sea)
+CATEGORIES:rugby
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cardiff v Bath starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be51750cdba050da67af@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261213T052500Z
 DTEND:20261213T073000Z
 SUMMARY:Spears vs Shizuoka BlueRevs · Japan Rugby League One
@@ -277,84 +137,42 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b28831cc380f9bf256b4@asbh
-DTSTAMP:20261209T161232Z
+UID:6b9f1fc6c12a7af51350@asbh
+DTSTAMP:20261209T162228Z
 DTSTART:20261213T125500Z
 DTEND:20261213T150000Z
-SUMMARY:Toyota Cheetahs v Dragons RFC · EPCR Challenge Cup
+SUMMARY:CHE v Dragons · EPCR Challenge Cup
 DESCRIPTION:EPCR Challenge Cup\nLIVE on: SuperSport Grandstand (DStv 221 
  
- · 201)\, SuperSport Rugby (DStv 231 · 211)\nSource: SuperSport guide 
- ·
-  SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Rugby (DStv
- 
-  231 · 211)
+ · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:rugby
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Toyota Cheetahs v Dragons RFC starts in 10 minutes
+DESCRIPTION:CHE v Dragons starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4e631daa4ec766165e4f@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261213T125500Z
-DTEND:20261213T150000Z
-SUMMARY:Exeter Chiefs v Connacht Rugby · Champions Cup
-DESCRIPTION:Champions Cup\nLIVE on: SuperSport Extra 2 (DStv 217 (South Af
+UID:aa6bc6ff2ecd86392258@asbh
+DTSTAMP:20261209T162228Z
+DTSTART:20261213T151500Z
+DTEND:20261213T171500Z
+SUMMARY:Bordeaux v Stormers · Champions Cup
+DESCRIPTION:Champions Cup\nLIVE on: Sport 24 Extra (In flight · At sea)\n
  
- rica))\nSource: SuperSport media schedule
-LOCATION:SuperSport Extra 2 (DStv 217 (South Africa))
+ Source: Sport 24 guide
+LOCATION:Sport 24 Extra (In flight · At sea)
 CATEGORIES:rugby
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Exeter Chiefs v Connacht Rugby starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:3b9a0a2f4cf5e0aeeafe@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261213T151000Z
-DTEND:20261213T171000Z
-SUMMARY:Union Bordeaux B�gles v DHL Stormers · Champions Cup
-DESCRIPTION:Champions Cup\nLIVE on: SuperSport Rugby (DStv 231 · 211)\, S
- 
- port 24 Extra (In flight · At sea)\nSource: SuperSport media schedule
-  ·
-  Sport 24 guide
-LOCATION:SuperSport Rugby (DStv 231 · 211) · Sport 24 Extra (In flight 
- 
- · At sea)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Union Bordeaux B�gles v DHL Stormers starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5753f9eb38db0503e6a6@asbh
-DTSTAMP:20261209T161232Z
-DTSTART:20261213T172500Z
-DTEND:20261213T193000Z
-SUMMARY:Racing 92 v Gloucester Rugby · Champions Cup
-DESCRIPTION:Champions Cup\nLIVE on: SuperSport Rugby (DStv 231 · 211)\nSo
- 
- urce: SuperSport media schedule
-LOCATION:SuperSport Rugby (DStv 231 · 211)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Racing 92 v Gloucester Rugby starts in 10 minutes
+DESCRIPTION:Bordeaux v Stormers starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c520f75fb1e3eebb5077@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261218T194000Z
 DTEND:20261218T214500Z
 SUMMARY:Munster v Scarlets · United Rugby Championship
@@ -371,7 +189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c8d35b7db7ec6c35da85@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T132200Z
 DTEND:20261219T153000Z
 SUMMARY:Lyon vs Toulon · Top14
@@ -388,7 +206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b1c1556494da47f7591c@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T132500Z
 DTEND:20261219T153000Z
 SUMMARY:Zebre Parma v Benetton · United Rugby Championship
@@ -405,7 +223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:59e68ce092d5c2a50c4d@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T145500Z
 DTEND:20261219T170000Z
 SUMMARY:Cardiff Rugby v Dragons · United Rugby Championship
@@ -422,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d388428aa2d6dc8a6650@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T162500Z
 DTEND:20261219T183000Z
 SUMMARY:Sharks v Bulls · United Rugby Championship
@@ -439,7 +257,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1d91d1b2ecd0e15879dc@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T172500Z
 DTEND:20261219T193000Z
 SUMMARY:Northampton Saints v Exeter Chiefs · Premiership Rugby
@@ -456,7 +274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4a7a23e149dbac9fd4cf@asbh
-DTSTAMP:20261209T161232Z
+DTSTAMP:20261209T162228Z
 DTSTART:20261219T172500Z
 DTEND:20261219T193000Z
 SUMMARY:Leinster v Glasgow Warriors · United Rugby Championship
