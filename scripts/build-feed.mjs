@@ -728,7 +728,7 @@ const OTA_TEAMS = [
   { id: 'ota-hb-caen', name: "Caen Handball", sport: 'handball', aliases: ["caen-handball", "caen"], comps: ["French Handball · Starligue"], logo: RAW + 'teams/hb-caen.png' },
   { id: 'ota-vb-poitiers', name: "Stade Poitevin Volley-Ball", sport: 'volleyball', aliases: ["stade-poitevin-volley-ball", "poitiers"], comps: ["Ligue A"], logos: { light: RAW + 'teams/vb-poitiers.png', dark: RAW + 'teams/vb-poitiers-on-dark.png' } }
 ];
-const APP = { latest: '2.3.2', downloads: 'https://github.com/Kigakhemet98/asbh-feed#download-the-apps', notes: 'SuperSport Swahili (DStv 216) live guide, plus new team and league logos sent over the air' };
+const APP = { latest: '2.4.0', downloads: 'https://github.com/Kigakhemet98/asbh-feed#download-the-apps', notes: 'New Material 3 design with light and dark mode, tablet and foldable layouts, no duplicate matches, logos that fix themselves, Uganda Premier League channels. Android: uninstall the old app first (new signing key).' };
 const feed = {
   version: 2,
   app: APP,
