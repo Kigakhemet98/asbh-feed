@@ -151,21 +151,6 @@
    "image": "Logo-hapoel-positive.svg"
   },
   {
-   "key": "volleyball:saint-nazaire",
-   "id": "auto-volleyball-saint-nazaire",
-   "name": "Saint-Nazaire",
-   "sport": "volleyball",
-   "aliases": [
-    "saint-nazaire"
-   ],
-   "comps": [
-    "Volleyball"
-   ],
-   "file": "auto/volleyball-saint-nazaire.png",
-   "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_Volleyball",
-   "image": "Logo_Paris_SG_1992.svg"
-  },
-  {
    "key": "football:plzen",
    "id": "auto-football-plzen",
    "name": "Plzen",
@@ -198,7 +183,7 @@
   {
    "key": "football:egnatia-rrogozhine",
    "id": "auto-football-egnatia-rrogozhine",
-   "name": "Egnatia Rrogozhinë",
+   "name": "Egnatia Rrogozhin\u00eb",
    "sport": "football",
    "aliases": [
     "egnatia-rrogozhine"
@@ -241,21 +226,6 @@
    "image": "Toyota_Verblitz_team_logo.png"
   },
   {
-   "key": "cricket:melbourne",
-   "id": "auto-cricket-melbourne",
-   "name": "Melbourne",
-   "sport": "cricket",
-   "aliases": [
-    "melbourne"
-   ],
-   "comps": [
-    "Big Bash League"
-   ],
-   "file": "auto/cricket-melbourne.png",
-   "source": "https://en.wikipedia.org/wiki/Melbourne_Cricket_Club",
-   "image": "Melbourne_Cricket_Club_logo.svg"
-  },
-  {
    "key": "football:london-lionesses",
    "id": "auto-football-london-lionesses",
    "name": "London Lionesses",
@@ -269,21 +239,6 @@
    "file": "auto/football-london-lionesses.png",
    "source": "https://en.wikipedia.org/wiki/London_City_Lionesses",
    "image": "London_City_Lionesses.svg"
-  },
-  {
-   "key": "football:arrows",
-   "id": "auto-football-arrows",
-   "name": "Arrows",
-   "sport": "football",
-   "aliases": [
-    "arrows"
-   ],
-   "comps": [
-    "CCC"
-   ],
-   "file": "auto/football-arrows.png",
-   "source": "https://en.wikipedia.org/wiki/Lamontville_Golden_Arrows_F.C.",
-   "image": "Lamontville_Golden_Arrows_logo.svg"
   },
   {
    "key": "rugby:spears",
@@ -389,36 +344,6 @@
    "file": "auto/nfl-kennesaw.png",
    "source": "https://en.wikipedia.org/wiki/Kennesaw_State_Owls_football",
    "image": "Kennesaw_State_Owls_logo.svg"
-  },
-  {
-   "key": "nfl:north-texas",
-   "id": "auto-nfl-north-texas",
-   "name": "North Texas",
-   "sport": "nfl",
-   "aliases": [
-    "north-texas"
-   ],
-   "comps": [
-    "College Football"
-   ],
-   "file": "auto/nfl-north-texas.png",
-   "source": "https://en.wikipedia.org/wiki/2026_Texas_Longhorns_football_team",
-   "image": "Texas_Longhorns_logo.svg"
-  },
-  {
-   "key": "cricket:sydney",
-   "id": "auto-cricket-sydney",
-   "name": "Sydney",
-   "sport": "cricket",
-   "aliases": [
-    "sydney"
-   ],
-   "comps": [
-    "Big Bash League"
-   ],
-   "file": "auto/cricket-sydney.png",
-   "source": "https://en.wikipedia.org/wiki/Sydney_Thunder",
-   "image": "Sydney_Thunder_logo.svg"
   },
   {
    "key": "football:palace",
@@ -669,5 +594,12 @@
   "football:y-africans": 1796824978530,
   "football:al-qadisah": 1796824978723,
   "football:kcca": 1796824983385
- }
+ },
+ "block": [
+  "cricket:melbourne",
+  "cricket:sydney",
+  "football:arrows",
+  "nfl:north-texas",
+  "volleyball:saint-nazaire"
+ ]
 }

@@ -18,7 +18,8 @@ const OUT = path.join(ROOT, 'logos', 'auto'); fs.mkdirSync(OUT, { recursive: tru
 const UA = 'asbh-feed-auto-logos/1.0 (https://github.com/Kigakhemet98/asbh-feed; non-commercial)';
 const MAX = +(process.env.MAX || 60);
 const state = (() => { try { return JSON.parse(fs.readFileSync(STATE, 'utf8')); } catch (e) { return {}; } })();
-state.teams = state.teams || []; state.comps = state.comps || []; state.misses = state.misses || {};
+state.teams = state.teams || []; state.block = state.block || [];   // block: wrong matches removed by hand, never looked up again
+ state.comps = state.comps || []; state.misses = state.misses || {};
 
 /* ---------- the apps' registry, run as the apps run it ---------- */
 const store = {};
@@ -84,7 +85,7 @@ const recent = (k) => state.misses[k] && Date.now() - state.misses[k] < 7 * 864e
 if (process.env.LIST) { for (const [k] of teams) console.log("T", k); for (const [k, c] of comps) console.log("C", c.name); }
 let done = 0;
 for (const [k, t] of teams) {
-  if (done >= MAX) break; if (recent(k) || state.teams.some((x) => x.key === k)) continue; done++;
+  if (done >= MAX) break; if (state.block.includes(k) || recent(k) || state.teams.some((x) => x.key === k)) continue; done++;
   try {
     const hit = await lookup(t.q || `${t.name} ${WORD[t.sport] || t.sport}`, t.name);
     if (!hit) { state.misses[k] = Date.now(); console.log('miss', k); continue; }
