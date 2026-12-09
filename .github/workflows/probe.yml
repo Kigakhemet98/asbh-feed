@@ -1,0 +1,12 @@
+name: Probe pages (debug)
+on:
+  workflow_dispatch:
+    inputs:
+      urls: { description: 'URLs separated by spaces', required: true }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - run: node scripts/probe.mjs ${{ inputs.urls }}
