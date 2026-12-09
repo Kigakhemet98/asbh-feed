@@ -244,7 +244,7 @@
   }
 
   /* ---------- sports picker + follow favourites (Sky Sports style, floating above the navigation bar) ---------- */
-  const sportsOnOffer = () => { const n = {}; upcoming().forEach((e) => (n[e.sport] = (n[e.sport] || 0) + 1)); (A.NEWS || []).forEach((x) => (n[x.sport] = (n[x.sport] || 0) + 0.01));
+  const sportsOnOffer = () => { const n = {}; upcoming().forEach((e) => (n[e.sport] = (n[e.sport] || 0) + 1));
     return A.SPORTS.filter((sp) => n[sp.id] && sp.id !== 'other').sort((a, b) => ((FAV.sports || []).includes(b.id) - (FAV.sports || []).includes(a.id)) || (n[b.id] - n[a.id])); };
   function fabBar() {
     const sp = M.homeSport ? A.sport(M.homeSport) : null;
@@ -279,7 +279,7 @@
     const on = (FAV.sports || []).includes(M.homeSport);
     document.getElementById('m-top').innerHTML = bar(sp.name.toUpperCase(), { left: iconBtn('pick', ICON.back, 'All sports', 'data-s=""'),
       right: `<button class="m-btn ${on ? 'tonal' : ''} sm" data-act="favsport" data-s="${E(M.homeSport)}">${on ? ICON.check + 'Following' : ICON.plus + 'Follow'}</button>` });
-    document.getElementById('m-sub').innerHTML = `<div class="m-tabs" role="tablist">${[['latest', 'Latest'], ['fixtures', 'Scores & Fixtures'], ['leagues', 'Leagues']].map(([k, l]) => `<button class="m-tab ${M.sportTab === k ? 'on' : ''}" data-act="sporttab" data-v="${k}">${l}</button>`).join('')}</div>`;
+    document.getElementById('m-sub').innerHTML = `<div class="m-tabs" role="tablist">${[['latest', 'Latest'], ['fixtures', 'Fixtures'], ['leagues', 'Leagues']].map(([k, l]) => `<button class="m-tab ${M.sportTab === k ? 'on' : ''}" data-act="sporttab" data-v="${k}">${l}</button>`).join('')}</div>`;
     const ev = upcoming().filter((e) => e.sport === M.homeSport);
     let html = '';
     if (M.sportTab === 'fixtures') {
@@ -289,12 +289,11 @@
       const n = {}; ev.forEach((e) => (n[e.comp] = (n[e.comp] || 0) + 1));
       html = `<div class="m-cards"><section class="m-card m-list">${Object.keys(n).sort((a, b) => n[b] - n[a]).map((c) => `<div class="m-li-wrap">${listItem(compLogo(c, 32), shortComp(c), 'gocomp', `data-c="${E(c)}"`, `${n[c]} upcoming`, '')}${favBtn(FAV.comps.includes(c), 'favcomp', `data-c="${E(c)}"`)}</div>`).join('') || '<p class="m-hint">No leagues on TV this week.</p>'}</section></div>`;
     } else {
-      const leagues = [...new Set(newsFor(M.homeSport).map((n) => n.league).filter(Boolean))];
-      const nw = newsFor(M.homeSport, M.newsLeague);
       const live = ev.filter((e) => +new Date(e.start) - +A.now() < 10 * 3600e3).sort((a, b) => (A.isLive(b, A.now()) - A.isLive(a, A.now())) || (new Date(a.start) - new Date(b.start))).slice(0, 10);
+      const soon = rankGroups(groupByComp(ev.filter((e) => dk(e) === today() || +new Date(e.start) - +A.now() < 36 * 3600e3)));
       html = (live.length ? `<section class="m-sec"><div class="m-sh"><h2>Live &amp; upcoming</h2><button class="m-link" data-act="sporttab" data-v="fixtures">All fixtures${ICON.right}</button></div><div class="m-rail-x">${live.map(heroCard).join('')}</div></section>` : '')
-        + (leagues.length > 1 ? `<div class="m-rail-x chips m-nwchips"><button class="m-fchip ${!M.newsLeague ? 'sel' : ''}" data-act="newsleague" data-v="">All news</button>${leagues.map((l) => `<button class="m-fchip ${M.newsLeague === l ? 'sel' : ''}" data-act="newsleague" data-v="${E(l)}">${compLogo(l, 20)}<span>${E(l)}</span></button>`).join('')}</div>` : '')
-        + (nw.length ? newsBlock(nw.slice(0, 30), M.newsLeague || 'Latest news') : `<div class="m-empty">${ICON.news}<p>No ${E(sp.name.toLowerCase())} news yet.</p></div>`);
+        + (soon.length ? `<section class="m-sec"><div class="m-sh"><h2>Today &amp; tomorrow</h2></div><div class="m-cards">${soon.map(([k, l]) => compCard(k, l, { limit: 4, collapsible: false, day: true })).join('')}</div></section>`
+          : `<div class="m-empty">${ICON.tv}<p>No ${E(sp.name.toLowerCase())} on TV in the next day or so.</p><button class="m-btn tonal" data-act="sporttab" data-v="fixtures">See all fixtures</button></div>`);
     }
     document.getElementById('m-main').innerHTML = html + fabBar();
   }
@@ -312,10 +311,6 @@
     let html = '';
     html += `<section class="m-sec"><div class="m-sh"><h2>Live &amp; upcoming</h2><button class="m-link" data-act="tab" data-t="live">See all${ICON.right}</button></div>
       ${soon.length ? `<div class="m-rail-x">${soon.map(heroCard).join('')}</div>` : '<p class="m-hint">Nothing on air in the next few hours.</p>'}</section>`;
-    const favSp = FAV.sports || [];
-    const top = uniq(A.NEWS || []).filter((n) => !favSp.length || favSp.includes(n.sport) || isFavEv({ comp: n.league, sport: n.sport }));
-    html += newsBlock((top.length >= 3 ? top : uniq(A.NEWS || [])).slice(0, 6), 'Top stories');
-    const shown = new Set((top.length >= 3 ? top : uniq(A.NEWS || [])).slice(0, 6).map(newsKey));
     /* favourites (Sky: "+ Follow favourites") */
     const favItems = FAV.comps.map((c) => `<button class="m-fchip" data-act="gocomp" data-c="${E(c)}">${compLogo(c, 22)}<span>${E(shortComp(c))}</span></button>`)
       .concat(FAV.teams.map((k) => { const [x, sp] = tsplit(k); return `<button class="m-fchip" data-act="goteam" data-t="${E(x)}" data-s="${E(sp)}">${A.crest(x, 22, sp)}<span>${E(x)}</span></button>`; })).join('');
@@ -326,10 +321,6 @@
     const order = rankGroups(groupByComp(todays)).slice(0, 8);
     html += `<section class="m-sec"><div class="m-sh"><h2>Today</h2><button class="m-link" data-act="tab" data-t="matches">All matches${ICON.right}</button></div>
       <div class="m-cards">${order.length ? order.map(([k, l]) => compCard(k, l, { limit: 4, collapsible: false })).join('') : '<p class="m-hint">No more broadcasts today.</p>'}</div></section>`;
-    /* more news by sport, after the day's matches (Sky: one block per sport) */
-    const bySport = {}; uniq(A.NEWS || []).filter((n) => !shown.has(newsKey(n))).forEach((n) => { (bySport[n.sport] = bySport[n.sport] || []).push(n); });
-    Object.keys(bySport).sort((a, b) => (favSp.includes(b) - favSp.includes(a)) || bySport[b].length - bySport[a].length).slice(0, 4)
-      .forEach((sp) => { html += newsBlock(bySport[sp].slice(0, 4), sportName(sp), `<button class="m-link" data-act="pick" data-s="${E(sp)}">More${ICON.right}</button>`); });
     document.getElementById('m-main').innerHTML = html + fabBar();
   }
 
