@@ -1007,6 +1007,22 @@
    "file": "auto/hockey-men-malaysia.png",
    "source": "https://en.wikipedia.org/wiki/Malaysia_men's_national_field_hockey_team",
    "image": "Flag_of_Malaysia.svg"
+  },
+  {
+   "key": "football:celta-de-vigo",
+   "id": "auto-football-celta-de-vigo",
+   "name": "Celta de Vigo",
+   "sport": "football",
+   "aliases": [
+    "celta-de-vigo"
+   ],
+   "comps": [
+    "UEFA Europa League",
+    "LaLiga"
+   ],
+   "file": "auto/football-celta-de-vigo.png",
+   "source": "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo",
+   "image": "RC_Celta_de_Vigo_logo.svg"
   }
  ],
  "comps": [
