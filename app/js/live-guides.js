@@ -165,7 +165,13 @@
     return out;
   }
 
-  const SOURCES = { supersport, bein, dazn, nba, fixtures };
+  /* ---------- LiveSoccerTV competition pages (Uganda Premier League → StarTimes / Sanyuka Prime) ---------- */
+  async function livesoccertv() {
+    const out = [];
+    for (const [p, comp] of A.LST_PAGES || []) out.push(...A.parseLiveSoccerTV(await A.netFetch(`https://www.livesoccertv.com/competitions/${p}/`, 'text'), comp));
+    return out;
+  }
+  const SOURCES = { supersport, bein, dazn, nba, fixtures, livesoccertv };
   let running = null;
   A.refreshGuides = async (force) => {
     if (!A.netAvailable()) return null;
@@ -201,7 +207,7 @@
   /* ---------- plugin: same match from several sources → one listing ----------
    * Keyed by sport + both teams (order-free). The newest source wins the kick-off time (a moved
    * or postponed match therefore shows its new time once) and channel lists are combined. */
-  const RANK = { 'guide:supersport': 5, 'guide:bein': 5, 'guide:dazn': 5, feeds: 4, imported: 4, fixtures: 3, bundled: 1 };
+  const RANK = { 'guide:livesoccertv': 5, 'guide:supersport': 5, 'guide:bein': 5, 'guide:dazn': 5, feeds: 4, imported: 4, fixtures: 3, bundled: 1 };
   const DROP = /^(fc|afc|cf|sc|sfc|bc|cd|ud|sd|rc|rcd|ac|as|ss|sv|vfl|tsg|fk|sk|bk|if|real|club|1|the|de|w|women)$/;
   const norm = (s) => A.slug(s).split('-').filter((w) => !DROP.test(w)).join('-');
   /* a side resolves to its registry team when known, so "Cleveland" and "Cavaliers" are one team */
@@ -217,6 +223,7 @@
     id: 'dedupe', builtin: true, name: 'One listing per match', version: A.version,
     description: 'Merges the same match coming from different guides and keeps the newest kick-off time.',
     transform: (events) => {
+      if (A.resolveCodes) A.resolveCodes(events);   // "LEIN v SAL" + "Leinster v Sale Sharks" at the same time → full names
       const out = []; const byKey = new Map();
       for (const e of events) {
         const k = teamKey(e);

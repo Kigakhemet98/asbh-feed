@@ -201,6 +201,23 @@
     while (parts.length > 1 && STRIP.has(parts[parts.length - 1])) parts.pop();
     return pick(index.get(parts.join('-')), sport);
   };
+  /* best guess for a guide spelling the registry does not know: a short code ("LEIN") or a cut-off
+     name ("West Bromwich Albio") – only when exactly one team of that sport fits, preferring teams of the competition */
+  A.guessTeam = (name, sport, comp) => {
+    const v = String(name || '').trim(); if (v.length < 2 || /^(tbd|tbc|team|winner|loser|home|away)\b/i.test(v)) return null;
+    const code = /^[A-Z][A-Z0-9]{1,4}$/.test(v); const s = A.slug(v); if (!code && s.length < 5) return null;
+    const c = String(comp || '').split('·')[0].trim().toLowerCase();
+    const all = []; const seen = new Set();
+    index.forEach((list) => list.forEach((t) => { if (!seen.has(t.id) && !t.flag && A.teamSport(t) === (sport || 'football')) { seen.add(t.id); all.push(t); } }));
+    const fit = (t) => { const n = A.slug(t.name); const w = n.split('-'); const al = (t.aliases || []).map(A.slug);
+      if (code) { const k = s; return w.some((x) => x.length > 2 && x.startsWith(k)) && k.length >= 3 || w.map((x) => x[0]).join('') === k; }
+      return n.startsWith(s) || al.some((a) => a.startsWith(s)); };
+    let hits = all.filter(fit);
+    const inComp = c ? hits.filter((t) => (t.comps || []).some((x) => x.toLowerCase() === c)) : [];
+    if (code) hits = inComp;                     // a code is only trusted inside its own competition ("URA" is not Urawa)
+    else if (hits.length > 1 && inComp.length) hits = inComp;
+    return hits.length === 1 ? hits[0] : null;
+  };
   /* -> { src, flag } for a background ('light' | 'dark'), or null */
   /* sport of a registry team, from its competitions */
   const US = { NBA: 'basketball', NFL: 'nfl', MLB: 'mlb', NHL: 'hockey' };
