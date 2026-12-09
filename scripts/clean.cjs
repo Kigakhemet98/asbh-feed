@@ -91,7 +91,7 @@
     'borussia-m-gladbach': 'Borussia Mönchengladbach', 'm-gladbach': 'Borussia Mönchengladbach', 'gladbach': 'Borussia Mönchengladbach', 'boru': 'Borussia Dortmund', 'darm': 'Darmstadt 98', 'rb-leip': 'RB Leipzig', 'hertha-bs': 'Hertha BSC',
     'valence': 'Valencia', 'sheff-united': 'Sheffield United', 'sheff-utd': 'Sheffield United', 'sheff-wed': 'Sheffield Wednesday', 'west-ham-unit': 'West Ham United', 'r-bay': 'Richards Bay FC', 'dbn-city': 'Durban City',
     'chippa': 'Chippa United', 'gallants': 'Marumo Gallants', 'az': 'AZ Alkmaar', 'rizespor': 'Çaykur Rizespor', 'afc-leopard': 'AFC Leopards', 'singida-bs': 'Singida Black Stars', 'as-maniema': 'AS Maniema Union',
-    'atletico-petroleus': 'Petro de Luanda', 'atletico-petroleos': 'Petro de Luanda', 'al-ahili-tripoli': 'Al Ahli Tripoli', 'usma': 'USM Alger', 'as-real-de-bamako': 'AS Real Bamako', 'mas-de-fes': 'MAS Fes', 'diriyah-club': 'Al Diriyah', 'nouadhibou': 'FC Nouadhibou', 'al-faisaily': 'Al Faisaly', 'c-palace': 'Crystal Palace', 'cr-palace': 'Crystal Palace', 'west-bromwich-albio': 'West Bromwich Albion', 'los-angeles-fc': 'LAFC', 'los-angeles-football-club': 'LAFC',
+    'atletico-petroleus': 'Petro de Luanda', 'atletico-petroleos': 'Petro de Luanda', 'al-ahili-tripoli': 'Al Ahli Tripoli', 'usma': 'USM Alger', 'as-real-de-bamako': 'AS Real Bamako', 'mas-de-fes': 'MAS Fes', 'diriyah-club': 'Al Diriyah', 'nouadhibou': 'FC Nouadhibou', 'al-faisaily': 'Al Faisaly', 'internazionale': 'Inter', 'inter-milan': 'Inter', 'fc-internazionale': 'Inter', 'atletico-de-madrid': 'Atletico Madrid', 'psv-eindhoven': 'PSV', 'vfb-stuttgart': 'Stuttgart', 'fk-bodo-glimt': 'Bodø/Glimt', 'bodo-glimt': 'Bodø/Glimt', 'c-palace': 'Crystal Palace', 'cr-palace': 'Crystal Palace', 'west-bromwich-albio': 'West Bromwich Albion', 'los-angeles-fc': 'LAFC', 'los-angeles-football-club': 'LAFC',
     'johor-darul-ta-zim': "Johor Darul Ta'zim", 'jdt': "Johor Darul Ta'zim", 'jeonbuk': 'Jeonbuk Hyundai Motors', 'daejeon-hana': 'Daejeon Hana Citizen' };
 
   const F1_PT = [[/treino livre (\d)/i, 'Practice $1'], [/qualifica[cç][aã]o sprint/i, 'Sprint Qualifying'], [/qualifica[cç][aã]o/i, 'Qualifying'], [/corrida sprint/i, 'Sprint'], [/corrida/i, 'Race'], [/grande pr[eé]mio/i, 'Grand Prix']];
@@ -124,6 +124,10 @@
     return k.some((x) => x.startsWith(c)) || w.join('').startsWith(c) || init === c || init2 === c || (c.length >= 3 && init.startsWith(c)) || (c.length >= 3 && (sub(k.join('')) || sub(w.join(''))));
   };
   const nameFits = (a, b) => { const x = slug(a); const y = slug(b); if (x === y || (x.length >= 4 && y.length >= 4 && (x.startsWith(y) || y.startsWith(x) || x.includes(y) || y.includes(x)))) return true;
+    /* "Atletico Madrid" = "Atlético de Madrid", "PSV" = "PSV Eindhoven": every word of the shorter name is in the longer one */
+    const W = (z) => z.split('-').filter((w) => w && !WEAK.has(w) && !/^(de|del|la|le|of|und|fk|sc|cf|vfb|afc|rfc|rugby)$/.test(w));
+    const wa = W(x), wb = W(y); const [sh, lo] = wa.length <= wb.length ? [wa, wb] : [wb, wa];
+    if (sh.length && sh.every((w) => lo.includes(w))) return true;
     /* "S Bratislava" = "Slovan Bratislava", "C Palace" = "Crystal Palace": same last word, first word cut to its initial */
     const p = x.split('-'), q = y.split('-'); if (p.length < 2 || q.length < 2) return false;
     return p[p.length - 1] === q[q.length - 1] && p[p.length - 1].length >= 4 && p[0][0] === q[0][0] && (p[0].length === 1 || q[0].length === 1); };
@@ -194,7 +198,7 @@
       const ch = A.ssMediaChannel(chName); if (!ch) continue;
       const dm = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(date); const tm = /^(\d{1,2}):(\d{2})$/.exec(t0); const te = /^(\d{1,2}):(\d{2})$/.exec(t1); if (!dm || !tm) continue;
       const start = Date.UTC(+dm[1], +dm[2] - 1, +dm[3], +tm[1] - offsetH, +tm[2]); let end = te ? Date.UTC(+dm[1], +dm[2] - 1, +dm[3], +te[1] - offsetH, +te[2]) : start + 2 * 3600e3; if (end <= start) end += 864e5;
-      const detail = title.replace(/^(matchday|round|week|game ?week|quarter-?final|semi-?final|final|group [a-z]|play-?off|last 16)[^:]*:\s*/i, '').trim() || title;
+      const detail = title.replace(/\b([A-Z])([A-Z])([a-z]{2,})/g, (m, x, y, z) => x + y.toLowerCase() + z).replace(/^(matchday|round|week|game ?week|quarter-?final|semi-?final|final|group [a-z]|play-?off|last 16)[^:]*:\s*/i, '').trim() || title;
       const k = start + '|' + detail.toLowerCase(); const prev = map.get(k);
       if (prev) { if (!prev.channels.includes(ch)) prev.channels.push(ch); continue; }
       map.set(k, { start: new Date(start).toISOString(), end: new Date(end).toISOString(), sport: ssmSport(sport, comp), comp, detail, channels: [ch], status: 'L', src: 'guide:supersport', via: 'SuperSport media schedule' });

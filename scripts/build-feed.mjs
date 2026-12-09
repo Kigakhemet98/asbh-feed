@@ -85,7 +85,7 @@ const FIFA = { GHA: 'Ghana', SOM: 'Somalia', CMR: 'Cameroon', NAM: 'Namibia', ZA
   SVN: 'Slovenia', SUI: 'Switzerland', NIR: 'Northern Ireland', UKR: 'Ukraine', ITA: 'Italy', SCO: 'Scotland', GEO: 'Georgia', ALB: 'Albania', MKD: 'North Macedonia', HUN: 'Hungary',
   POL: 'Poland', ARM: 'Armenia', BLR: 'Belarus', EST: 'Estonia', BUL: 'Bulgaria', FRA: 'France', FRO: 'Faroe Islands', AUT: 'Austria', IRL: 'Republic of Ireland', LIE: 'Liechtenstein',
   AZE: 'Azerbaijan', NZL: 'New Zealand', IND: 'India', AUS: 'Australia', BAN: 'Bangladesh', ARG: 'Argentina', JPN: 'Japan', FIJ: 'Fiji', IRE: 'Ireland', PAK: 'Pakistan', SRI: 'Sri Lanka', WIN: 'West Indies' };
-const CLUB_LEAGUE = /^(li|le|la|lf|pl|premier league|serie a|ligue ?[12]|la ?liga|nba|bundesliga|ucl|uel|uecl|uyl|uefa|champions league|europa|efl|championship|urc|united rugby|gpr|premiership|betway|dfb|copa del rey|caf champions|caf confed)\b/i;   // club codes there: ANG = Angers, not Angola
+const CLUB_LEAGUE = /^(li|le|la|lf|pl|premier league|serie a|ligue ?[12]|la ?liga|nba|bundesliga|ucl|uel|uecl|uyl|uefa|champions league|europa|efl|championship|urc|united rugby|gpr|premiership|betway|dfb|copa del rey|caf champions|caf confed|champions cup|challenge cup|epcr|investec|super rugby|currie cup|top 14|jrl|japan rugby)\b/i;   // club codes there: ANG = Angers, not Angola
 const expand = (d, c = '') => (CLUB_LEAGUE.test(c) ? d : d.replace(/\b([A-Z]{3})\b(?= v )|(?<= v )\b([A-Z]{3})\b/g, (x) => FIFA[x] || x)).replace(/^D(\d) M(\d)$/, 'Day $1 · Singles $2').replace(/^D(\d) Dbls (\d)$/, 'Day $1 · Doubles $2');   // same as the apps
 
 /* French (myt.mu / CANAL+) country names → the English names the apps use */
@@ -596,7 +596,7 @@ async function ssMedia() {
     const r = d === 0 ? await fetch('https://wsd.supersport.com/media/ms_schedule.asp', { headers: UA })
       : await fetch('https://wsd.supersport.com/media/ms_schedule.asp', { method: 'POST', headers: { ...UA, 'content-type': 'application/x-www-form-urlencoded' }, body });
     if (!r.ok) { if (d === 0) throw new Error(r.status + ' media schedule'); break; }
-    const evs = CLEAN.parseSSMedia(await r.text()); if (!evs.length && d > 0) break; events.push(...evs);
+    const evs = CLEAN.parseSSMedia(new TextDecoder('latin1').decode(await r.arrayBuffer()));   // the page is ISO-8859-1 if (!evs.length && d > 0) break; events.push(...evs);
   }
   return { events };
 }
