@@ -1,0 +1,14 @@
+name: Probe a page (debug)
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: 'URL', required: true }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sSL -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' -H 'accept-language: en' -o page.html -w '%{http_code}\n' "${{ inputs.url }}" || true
+          ls -la page.html; head -c 400 page.html
+      - uses: actions/upload-artifact@v4
+        with: { name: page, path: page.html }
