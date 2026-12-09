@@ -574,9 +574,147 @@
    "file": "auto/football-maroons.png",
    "source": "https://en.wikipedia.org/wiki/Maroons_FC",
    "image": "Maroons-white-logo.png"
+  },
+  {
+   "key": "football:entebbe-uppc",
+   "id": "auto-football-entebbe-uppc",
+   "name": "Entebbe UPPC",
+   "sport": "football",
+   "aliases": [
+    "entebbe-uppc"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-entebbe-uppc.png",
+   "source": "https://en.wikipedia.org/wiki/Entebbe_UPPC",
+   "image": "Entebbe_UPPC_logo.png"
+  },
+  {
+   "key": "football:kitara",
+   "id": "auto-football-kitara",
+   "name": "Kitara",
+   "sport": "football",
+   "aliases": [
+    "kitara"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-kitara.png",
+   "source": "https://en.wikipedia.org/wiki/Kitara_F.C.",
+   "image": "Kitara-FC-logo.png"
+  },
+  {
+   "key": "football:sc-villa",
+   "id": "auto-football-sc-villa",
+   "name": "SC Villa",
+   "sport": "football",
+   "aliases": [
+    "sc-villa"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-sc-villa.png",
+   "source": "https://en.wikipedia.org/wiki/SC_Villa",
+   "image": "Sc_villa_logo.png"
+  },
+  {
+   "key": "football:updf",
+   "id": "auto-football-updf",
+   "name": "UPDF",
+   "sport": "football",
+   "aliases": [
+    "updf"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-updf.png",
+   "source": "https://en.wikipedia.org/wiki/UPDF_FC",
+   "image": "UPDF_FC_logo.png"
+  },
+  {
+   "key": "football:auckland-city-fc",
+   "id": "auto-football-auckland-city-fc",
+   "name": "Auckland City FC",
+   "sport": "football",
+   "aliases": [
+    "auckland-city-fc"
+   ],
+   "comps": [],
+   "file": "auto/football-auckland-city-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Auckland_City_FC",
+   "image": "Auckland_City_Football_Club_logo.svg"
   }
  ],
- "comps": [],
+ "comps": [
+  {
+   "key": "comp:fifa-u-17-world-cup",
+   "comp": "^FIFA U-17 World Cup$",
+   "name": "FIFA U-17 World Cup",
+   "file": "auto/comp-fifa-u-17-world-cup.png",
+   "source": "https://en.wikipedia.org/wiki/2026_FIFA_U-17_World_Cup",
+   "image": "2026_FIFA_U-17_World_Cup_logo.svg"
+  },
+  {
+   "key": "comp:uefa-conference-league",
+   "comp": "^UEFA Conference League$",
+   "name": "UEFA Conference League",
+   "file": "auto/comp-uefa-conference-league.png",
+   "source": "https://en.wikipedia.org/wiki/UEFA_Conference_League",
+   "image": "UEFA_Conference_League_full_logo_(2024_version).svg"
+  },
+  {
+   "key": "comp:fifa-women-s-world-cup-draw-2027-draw",
+   "comp": "^FIFA Women's World Cup Draw 2027 Draw$",
+   "name": "FIFA Women's World Cup Draw 2027 Draw",
+   "file": "auto/comp-fifa-women-s-world-cup-draw-2027-draw.png",
+   "source": "https://en.wikipedia.org/wiki/2027_FIFA_Women's_World_Cup",
+   "image": "2027_FIFA_Women's_World_Cup.svg"
+  },
+  {
+   "key": "comp:heisman-trophy-presentation",
+   "comp": "^Heisman Trophy Presentation$",
+   "name": "Heisman Trophy Presentation",
+   "file": "auto/comp-heisman-trophy-presentation.png",
+   "source": "https://en.wikipedia.org/wiki/Heisman_Trophy",
+   "image": "Heisman_Trophy_Logo.png"
+  },
+  {
+   "key": "comp:hong-kong-cup",
+   "comp": "^Hong Kong Cup$",
+   "name": "Hong Kong Cup",
+   "file": "auto/comp-hong-kong-cup.png",
+   "source": "https://en.wikipedia.org/wiki/British_Hong_Kong",
+   "image": "Flag_of_Hong_Kong_(1959–1997).svg"
+  },
+  {
+   "key": "comp:epcr",
+   "comp": "^EPCR$",
+   "name": "EPCR",
+   "file": "auto/comp-epcr.png",
+   "source": "https://en.wikipedia.org/wiki/EPCR_Challenge_Cup",
+   "image": "EPCRchallengecuplogo.svg"
+  },
+  {
+   "key": "comp:premier-sports-cup",
+   "comp": "^Premier Sports Cup$",
+   "name": "Premier Sports Cup",
+   "file": "auto/comp-premier-sports-cup.png",
+   "source": "https://en.wikipedia.org/wiki/Premier_Sports",
+   "image": "PS_Logo_STACKED_4.png"
+  },
+  {
+   "key": "comp:qatar-cup",
+   "comp": "^Qatar Cup$",
+   "name": "Qatar Cup",
+   "file": "auto/comp-qatar-cup.png",
+   "source": "https://en.wikipedia.org/wiki/2023_AFC_Asian_Cup",
+   "image": "2023_AFC_Asian_Cup_logo.svg"
+  }
+ ],
  "misses": {
   "football:pfc-nasaf": 1796824956289,
   "football:mashujaa-fc": 1796824956727,
@@ -593,13 +731,22 @@
   "football:range": 1796824970235,
   "football:y-africans": 1796824978530,
   "football:al-qadisah": 1796824978723,
-  "football:kcca": 1796824983385
- },
- "block": [
-  "cricket:melbourne",
-  "cricket:sydney",
-  "football:arrows",
-  "nfl:north-texas",
-  "volleyball:saint-nazaire"
- ]
+  "football:kcca": 1796824983385,
+  "football:lugazi": 1796825561368,
+  "football:kataka": 1796825561551,
+  "football:blacks-power": 1796825561788,
+  "football:kigezi-homeboyz": 1796825561951,
+  "football:ntugasaze": 1796825562111,
+  "football:wellington-olympic": 1796825563094,
+  "comp:nkosi-cup-hockey": 1796825563298,
+  "comp:motsepe-champs": 1796825564888,
+  "comp:sorteio-da-copa-feminina-da-fifa": 1796825565892,
+  "comp:pdc-world-darts-championship": 1796825566208,
+  "comp:japan-rugby-league-one": 1796825566522,
+  "comp:fic": 1796825566710,
+  "comp:cyclo-cross-wc-w-elite-glasgow": 1796825568243,
+  "comp:pnc-championship": 1796825570362,
+  "comp:cyclo-cross-wc-w-elite-antwerp": 1796825570643,
+  "comp:spl-super-cup": 1796825570900
+ }
 }

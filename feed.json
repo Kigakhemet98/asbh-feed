@@ -6,72 +6,72 @@
   "notes": "SuperSport Swahili (DStv 216) live guide, plus new team and league logos sent over the air"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-09T14:07:37.838Z",
+ "updated": "2026-12-09T14:17:32.077Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
    "count": 359,
-   "at": "2026-12-09T14:03:09.868Z"
+   "at": "2026-12-09T14:12:53.593Z"
   },
   "bein": {
    "ok": true,
    "count": 132,
-   "at": "2026-12-09T14:03:12.255Z"
+   "at": "2026-12-09T14:12:56.054Z"
   },
   "nws": {
    "ok": true,
    "count": 34,
-   "at": "2026-12-09T14:03:14.734Z"
+   "at": "2026-12-09T14:12:58.810Z"
   },
   "azam": {
    "ok": true,
    "count": 4,
-   "at": "2026-12-09T14:03:24.158Z"
+   "at": "2026-12-09T14:13:07.301Z"
   },
   "startimes": {
    "ok": true,
-   "count": 41,
-   "at": "2026-12-09T14:06:54.163Z"
+   "count": 16,
+   "at": "2026-12-09T14:17:02.994Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-09T14:07:07.813Z"
+   "at": "2026-12-09T14:17:16.766Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-09T14:07:07.905Z"
+   "at": "2026-12-09T14:17:16.874Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-09T14:07:14.987Z"
+   "at": "2026-12-09T14:17:24.797Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T14:07:15.122Z"
+   "at": "2026-12-09T14:17:25.007Z"
   },
   "sport24": {
    "ok": true,
    "count": 66,
-   "at": "2026-12-09T14:07:33.230Z"
+   "at": "2026-12-09T14:17:26.509Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-09T14:07:33.376Z"
+   "at": "2026-12-09T14:17:26.721Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 3,
-   "at": "2026-12-09T14:07:33.569Z"
+   "at": "2026-12-09T14:17:27.023Z"
   }
  },
  "assignments": [
@@ -139,18 +139,6 @@
    ],
    "channels": [
     "st-sports-premium"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-12T17:00:00.000Z",
-   "date": "2026-12-12",
-   "teams": [
-    "Esperanca",
-    "Samuel"
-   ],
-   "channels": [
-    "st-sports-arena"
    ],
    "source": "StarTimes guide (auto)"
   }
@@ -381,13 +369,13 @@
    "end": "2026-12-09T19:45:00.000Z",
    "sport": "football",
    "comp": "UEFA Champions League",
-   "detail": "Benfica v Shakhtar Donetsk",
+   "detail": "SLB v Shakhtar Donetsk",
    "channels": [
     "ss-maximo-2"
    ],
    "status": "L",
    "via": "SuperSport guide",
-   "home": "Benfica",
+   "home": "SLB",
    "away": "Shakhtar Donetsk"
   },
   {
@@ -637,21 +625,21 @@
   {
    "start": "2026-12-10T06:30:00.000Z",
    "end": "2026-12-10T07:50:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Namibia v MAS",
+   "detail": "Namibia v Malaysia",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "Namibia",
-   "away": "MAS"
+   "away": "Malaysia"
   },
   {
    "start": "2026-12-10T07:50:00.000Z",
    "end": "2026-12-10T09:10:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "New Zealand v Ireland",
    "channels": [
@@ -691,7 +679,7 @@
   {
    "start": "2026-12-10T09:10:00.000Z",
    "end": "2026-12-10T10:50:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v Zimbabwe",
    "channels": [
@@ -705,7 +693,7 @@
   {
    "start": "2026-12-10T10:50:00.000Z",
    "end": "2026-12-10T12:10:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Namibia v New Zealand",
    "channels": [
@@ -732,15 +720,15 @@
   {
    "start": "2026-12-10T12:10:00.000Z",
    "end": "2026-12-10T13:30:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "MAS v USA",
+   "detail": "Malaysia v USA",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
-   "home": "MAS",
+   "home": "Malaysia",
    "away": "USA"
   },
   {
@@ -758,7 +746,7 @@
   {
    "start": "2026-12-10T13:30:00.000Z",
    "end": "2026-12-10T15:10:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v Ireland",
    "channels": [
@@ -811,16 +799,16 @@
   {
    "start": "2026-12-10T15:10:00.000Z",
    "end": "2026-12-10T16:30:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Australia v MAS",
+   "detail": "Australia v Malaysia",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "Australia",
-   "away": "MAS"
+   "away": "Malaysia"
   },
   {
    "start": "2026-12-10T15:20:00.000Z",
@@ -879,7 +867,7 @@
   {
    "start": "2026-12-10T16:30:00.000Z",
    "end": "2026-12-10T17:50:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Namibia v Zimbabwe",
    "channels": [
@@ -1210,7 +1198,7 @@
   {
    "start": "2026-12-10T17:50:00.000Z",
    "end": "2026-12-10T19:10:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v Ireland",
    "channels": [
@@ -1616,7 +1604,7 @@
   {
    "start": "2026-12-11T06:50:00.000Z",
    "end": "2026-12-11T08:05:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Australia v Ireland",
    "channels": [
@@ -1658,7 +1646,7 @@
   {
    "start": "2026-12-11T08:05:00.000Z",
    "end": "2026-12-11T09:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v New Zealand",
    "channels": [
@@ -1698,7 +1686,7 @@
   {
    "start": "2026-12-11T09:20:00.000Z",
    "end": "2026-12-11T11:05:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Namibia v USA",
    "channels": [
@@ -1726,7 +1714,7 @@
   {
    "start": "2026-12-11T11:05:00.000Z",
    "end": "2026-12-11T12:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Australia v Zimbabwe",
    "channels": [
@@ -1765,7 +1753,7 @@
   {
    "start": "2026-12-11T12:20:00.000Z",
    "end": "2026-12-11T13:35:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Namibia v Ireland",
    "channels": [
@@ -1832,7 +1820,7 @@
   {
    "start": "2026-12-11T13:35:00.000Z",
    "end": "2026-12-11T15:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v New Zealand",
    "channels": [
@@ -1886,7 +1874,7 @@
   {
    "start": "2026-12-11T15:20:00.000Z",
    "end": "2026-12-11T16:35:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Australia v New Zealand",
    "channels": [
@@ -1981,16 +1969,16 @@
   {
    "start": "2026-12-11T16:35:00.000Z",
    "end": "2026-12-11T17:50:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Namibia v MAS",
+   "detail": "Namibia v Malaysia",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "Namibia",
-   "away": "MAS"
+   "away": "Malaysia"
   },
   {
    "start": "2026-12-11T16:56:00.000Z",
@@ -2053,7 +2041,7 @@
   {
    "start": "2026-12-11T17:50:00.000Z",
    "end": "2026-12-11T19:30:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v USA",
    "channels": [
@@ -2366,7 +2354,7 @@
   {
    "start": "2026-12-12T06:50:00.000Z",
    "end": "2026-12-12T08:05:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Australia v Ireland",
    "channels": [
@@ -2394,7 +2382,7 @@
   {
    "start": "2026-12-12T08:05:00.000Z",
    "end": "2026-12-12T09:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Namibia v New Zealand",
    "channels": [
@@ -2435,16 +2423,16 @@
   {
    "start": "2026-12-12T09:20:00.000Z",
    "end": "2026-12-12T11:05:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Zimbabwe v MAS",
+   "detail": "Zimbabwe v Malaysia",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "Zimbabwe",
-   "away": "MAS"
+   "away": "Malaysia"
   },
   {
    "start": "2026-12-12T10:00:00.000Z",
@@ -2461,7 +2449,7 @@
   {
    "start": "2026-12-12T11:05:00.000Z",
    "end": "2026-12-12T12:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Australia v USA",
    "channels": [
@@ -2499,7 +2487,7 @@
   {
    "start": "2026-12-12T12:20:00.000Z",
    "end": "2026-12-12T13:35:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "New Zealand v Ireland",
    "channels": [
@@ -2602,16 +2590,16 @@
   {
    "start": "2026-12-12T13:35:00.000Z",
    "end": "2026-12-12T15:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "South Africa v MAS",
+   "detail": "South Africa v Malaysia",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "South Africa",
-   "away": "MAS"
+   "away": "Malaysia"
   },
   {
    "start": "2026-12-12T13:55:00.000Z",
@@ -2737,16 +2725,16 @@
   {
    "start": "2026-12-12T15:20:00.000Z",
    "end": "2026-12-12T16:35:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "New Zealand v MAS",
+   "detail": "New Zealand v Malaysia",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "New Zealand",
-   "away": "MAS"
+   "away": "Malaysia"
   },
   {
    "start": "2026-12-12T15:55:00.000Z",
@@ -2806,7 +2794,7 @@
   {
    "start": "2026-12-12T16:35:00.000Z",
    "end": "2026-12-12T17:50:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Ireland v Zimbabwe",
    "channels": [
@@ -2853,11 +2841,10 @@
    "comp": "PFL Africa",
    "detail": "Esperanca v Samuel",
    "channels": [
-    "ss-action",
-    "st-sports-arena"
+    "ss-action"
    ],
    "status": "L",
-   "via": "SuperSport guide · StarTimes guide",
+   "via": "SuperSport guide",
    "home": "Esperanca",
    "away": "Samuel"
   },
@@ -2946,7 +2933,7 @@
   {
    "start": "2026-12-12T17:50:00.000Z",
    "end": "2026-12-12T19:15:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v Australia",
    "channels": [
@@ -3410,7 +3397,7 @@
   {
    "start": "2026-12-13T11:50:00.000Z",
    "end": "2026-12-13T13:05:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "USA v New Zealand",
    "channels": [
@@ -3492,14 +3479,14 @@
    "end": "2026-12-13T15:00:00.000Z",
    "sport": "rugby",
    "comp": "EPCR",
-   "detail": "CHE v DRA",
+   "detail": "Cheetahs v Dragons",
    "channels": [
     "ss-grandstand"
    ],
    "status": "L",
    "via": "SuperSport guide",
-   "home": "CHE",
-   "away": "DRA"
+   "home": "Cheetahs",
+   "away": "Dragons"
   },
   {
    "start": "2026-12-13T12:55:00.000Z",
@@ -3520,15 +3507,15 @@
   {
    "start": "2026-12-13T13:05:00.000Z",
    "end": "2026-12-13T14:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "MAS v Ireland",
+   "detail": "Malaysia v Ireland",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
-   "home": "MAS",
+   "home": "Malaysia",
    "away": "Ireland"
   },
   {
@@ -3627,7 +3614,7 @@
   {
    "start": "2026-12-13T14:20:00.000Z",
    "end": "2026-12-13T16:05:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Australia v Namibia",
    "channels": [
@@ -3781,16 +3768,16 @@
   {
    "start": "2026-12-13T16:05:00.000Z",
    "end": "2026-12-13T17:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "South Africa v MAS",
+   "detail": "South Africa v Malaysia",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "South Africa",
-   "away": "MAS"
+   "away": "Malaysia"
   },
   {
    "start": "2026-12-13T16:05:00.000Z",
@@ -3915,7 +3902,7 @@
   {
    "start": "2026-12-13T18:35:00.000Z",
    "end": "2026-12-13T20:00:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "New Zealand v Zimbabwe",
    "channels": [
@@ -4121,21 +4108,21 @@
   {
    "start": "2026-12-14T06:10:00.000Z",
    "end": "2026-12-14T08:05:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "MAS v New Zealand",
+   "detail": "Malaysia v New Zealand",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
-   "home": "MAS",
+   "home": "Malaysia",
    "away": "New Zealand"
   },
   {
    "start": "2026-12-14T08:05:00.000Z",
    "end": "2026-12-14T09:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Namibia v Ireland",
    "channels": [
@@ -4149,7 +4136,7 @@
   {
    "start": "2026-12-14T09:20:00.000Z",
    "end": "2026-12-14T11:05:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v Australia",
    "channels": [
@@ -4163,7 +4150,7 @@
   {
    "start": "2026-12-14T11:05:00.000Z",
    "end": "2026-12-14T12:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Australia v New Zealand",
    "channels": [
@@ -4177,21 +4164,21 @@
   {
    "start": "2026-12-14T12:20:00.000Z",
    "end": "2026-12-14T13:35:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Ireland v MAS",
+   "detail": "Ireland v Malaysia",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "Ireland",
-   "away": "MAS"
+   "away": "Malaysia"
   },
   {
    "start": "2026-12-14T13:35:00.000Z",
    "end": "2026-12-14T15:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v Namibia",
    "channels": [
@@ -4220,21 +4207,21 @@
   {
    "start": "2026-12-14T15:20:00.000Z",
    "end": "2026-12-14T16:35:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
-   "detail": "Australia v MAS",
+   "detail": "Australia v Malaysia",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
    "home": "Australia",
-   "away": "MAS"
+   "away": "Malaysia"
   },
   {
    "start": "2026-12-14T16:35:00.000Z",
    "end": "2026-12-14T17:50:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "USA v Ireland",
    "channels": [
@@ -4277,7 +4264,7 @@
   {
    "start": "2026-12-14T17:50:00.000Z",
    "end": "2026-12-14T19:00:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "South Africa v Namibia",
    "channels": [
@@ -4457,7 +4444,7 @@
   {
    "start": "2026-12-15T06:50:00.000Z",
    "end": "2026-12-15T08:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Nkosi Cup IHOC '26 5th & 6th Place P/O",
    "channels": [
@@ -4467,38 +4454,24 @@
    "via": "SuperSport guide"
   },
   {
-   "start": "2026-12-15T08:00:00.000Z",
-   "duration": 210,
-   "sport": "cricket",
-   "comp": "Big Bash League",
-   "detail": "Brisbane Heat v Sydney Sixers",
-   "channels": [
-    "s24"
-   ],
-   "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Brisbane Heat",
-   "away": "Sydney Sixers"
-  },
-  {
    "start": "2026-12-15T08:10:00.000Z",
    "end": "2026-12-15T12:20:00.000Z",
    "sport": "cricket",
    "comp": "Big Bash League",
-   "detail": "BRH v SYS",
+   "detail": "Brisbane Heat v Sydney Sixers",
    "channels": [
-    "ss-grandstand"
+    "ss-grandstand",
+    "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide",
-   "home": "BRH",
-   "away": "SYS"
+   "via": "SuperSport guide · Sport 24 guide",
+   "home": "Brisbane Heat",
+   "away": "Sydney Sixers"
   },
   {
    "start": "2026-12-15T08:20:00.000Z",
    "end": "2026-12-15T09:50:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Nkosi Cup IHOC '26 5th & 6th Place P/O",
    "channels": [
@@ -4510,7 +4483,7 @@
   {
    "start": "2026-12-15T09:50:00.000Z",
    "end": "2026-12-15T11:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Nkosi Cup IHOC '26 3rd & 4th Place P/O",
    "channels": [
@@ -4522,7 +4495,7 @@
   {
    "start": "2026-12-15T11:20:00.000Z",
    "end": "2026-12-15T13:00:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Nkosi Cup IHOC '26 3rd & 4th Place P/O",
    "channels": [
@@ -4547,7 +4520,7 @@
   {
    "start": "2026-12-15T15:50:00.000Z",
    "end": "2026-12-15T17:20:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Final",
    "channels": [
@@ -4574,7 +4547,7 @@
   {
    "start": "2026-12-15T17:20:00.000Z",
    "end": "2026-12-15T19:00:00.000Z",
-   "sport": "football",
+   "sport": "hockey",
    "comp": "Nkosi Cup (hockey)",
    "detail": "Final",
    "channels": [
@@ -4707,6 +4680,8 @@
     "ss-swahili",
     "ss-grandstand",
     "ss-premier-league",
+    "ss-maximo-1",
+    "ss-maximo-2",
     "bein-english-1",
     "bein-1"
    ],
@@ -4714,21 +4689,6 @@
    "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Manchester City",
    "away": "Bradford"
-  },
-  {
-   "start": "2026-12-15T19:55:00.000Z",
-   "end": "2026-12-15T22:30:00.000Z",
-   "sport": "football",
-   "comp": "Carabao QF1",
-   "detail": "MCI v BRA",
-   "channels": [
-    "ss-maximo-1",
-    "ss-maximo-2"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "MCI",
-   "away": "BRA"
   },
   {
    "start": "2026-12-15T22:30:00.000Z",
@@ -5338,33 +5298,19 @@
    "away": "England"
   },
   {
-   "start": "2026-12-18T08:00:00.000Z",
-   "duration": 210,
-   "sport": "cricket",
-   "comp": "Big Bash League",
-   "detail": "Melbourne Stars v Adelaide Strikers",
-   "channels": [
-    "s24"
-   ],
-   "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Melbourne Stars",
-   "away": "Adelaide Strikers"
-  },
-  {
    "start": "2026-12-18T08:10:00.000Z",
    "end": "2026-12-18T11:55:00.000Z",
    "sport": "cricket",
    "comp": "Big Bash League",
-   "detail": "MLS v ADS",
+   "detail": "Melbourne Stars v Adelaide Strikers",
    "channels": [
-    "ss-extra-1"
+    "ss-extra-1",
+    "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide",
-   "home": "MLS",
-   "away": "ADS"
+   "via": "SuperSport guide · Sport 24 guide",
+   "home": "Melbourne Stars",
+   "away": "Adelaide Strikers"
   },
   {
    "start": "2026-12-18T12:00:00.000Z",
@@ -6993,6 +6939,38 @@
     "light": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/comps/c-fip.png",
     "dark": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/comps/c-fip-on-dark.png"
    }
+  },
+  {
+   "comp": "^FIFA U-17 World Cup$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-fifa-u-17-world-cup.png"
+  },
+  {
+   "comp": "^UEFA Conference League$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-uefa-conference-league.png"
+  },
+  {
+   "comp": "^FIFA Women's World Cup Draw 2027 Draw$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-fifa-women-s-world-cup-draw-2027-draw.png"
+  },
+  {
+   "comp": "^Heisman Trophy Presentation$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-heisman-trophy-presentation.png"
+  },
+  {
+   "comp": "^Hong Kong Cup$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-hong-kong-cup.png"
+  },
+  {
+   "comp": "^EPCR$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-epcr.png"
+  },
+  {
+   "comp": "^Premier Sports Cup$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-premier-sports-cup.png"
+  },
+  {
+   "comp": "^Qatar Cup$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-qatar-cup.png"
   }
  ],
  "teams": [
@@ -7999,6 +7977,84 @@
    "source": "https://en.wikipedia.org/wiki/Maroons_FC",
    "image": "Maroons-white-logo.png",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-maroons.png"
+  },
+  {
+   "key": "football:entebbe-uppc",
+   "id": "auto-football-entebbe-uppc",
+   "name": "Entebbe UPPC",
+   "sport": "football",
+   "aliases": [
+    "entebbe-uppc"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-entebbe-uppc.png",
+   "source": "https://en.wikipedia.org/wiki/Entebbe_UPPC",
+   "image": "Entebbe_UPPC_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-entebbe-uppc.png"
+  },
+  {
+   "key": "football:kitara",
+   "id": "auto-football-kitara",
+   "name": "Kitara",
+   "sport": "football",
+   "aliases": [
+    "kitara"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-kitara.png",
+   "source": "https://en.wikipedia.org/wiki/Kitara_F.C.",
+   "image": "Kitara-FC-logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-kitara.png"
+  },
+  {
+   "key": "football:sc-villa",
+   "id": "auto-football-sc-villa",
+   "name": "SC Villa",
+   "sport": "football",
+   "aliases": [
+    "sc-villa"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-sc-villa.png",
+   "source": "https://en.wikipedia.org/wiki/SC_Villa",
+   "image": "Sc_villa_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-sc-villa.png"
+  },
+  {
+   "key": "football:updf",
+   "id": "auto-football-updf",
+   "name": "UPDF",
+   "sport": "football",
+   "aliases": [
+    "updf"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-updf.png",
+   "source": "https://en.wikipedia.org/wiki/UPDF_FC",
+   "image": "UPDF_FC_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-updf.png"
+  },
+  {
+   "key": "football:auckland-city-fc",
+   "id": "auto-football-auckland-city-fc",
+   "name": "Auckland City FC",
+   "sport": "football",
+   "aliases": [
+    "auckland-city-fc"
+   ],
+   "comps": [],
+   "file": "auto/football-auckland-city-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Auckland_City_FC",
+   "image": "Auckland_City_Football_Club_logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-auckland-city-fc.png"
   }
  ],
  "rules": {
@@ -8045,7 +8101,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-09T14:07:36.846Z",
+   "checked": "2026-12-09T14:17:30.898Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -8073,7 +8129,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-09T14:07:37.362Z",
+   "checked": "2026-12-09T14:17:31.486Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -8094,7 +8150,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-09T14:07:37.838Z",
+   "checked": "2026-12-09T14:17:32.077Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
