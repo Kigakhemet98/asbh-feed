@@ -13,7 +13,7 @@ jobs:
           python3 - <<'PY'
           import re
           h=open('page.html',encoding='utf-8',errors='ignore').read()
-          i=h.find('/match/')
+          i=h.find('Sanyuka')
           print(h[max(0,i-3000):i+9000])
           PY
       - uses: actions/upload-artifact@v4
