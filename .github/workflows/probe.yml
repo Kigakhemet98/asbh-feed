@@ -2,7 +2,8 @@ name: Probe pages (debug)
 on:
   workflow_dispatch:
     inputs:
-      urls: { description: 'URLs separated by spaces', required: true }
+      urls: { description: "URLs separated by spaces", required: true }
+      mark: { description: "text to centre on", required: false }
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -10,3 +11,4 @@ jobs:
       - uses: actions/checkout@v4
         with: { sparse-checkout: scripts }
       - run: node scripts/probe.mjs ${{ inputs.urls }}
+        env: { PROBE_MARK: "${{ inputs.mark }}" }
