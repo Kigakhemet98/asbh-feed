@@ -584,7 +584,7 @@ async function news() {
   const keep = Object.values(seen).filter((x) => x && x.date && NOW - +new Date(x.date) < 10 * 864e5).sort((a, b) => b.date.localeCompare(a.date));
   fs.writeFileSync(file, JSON.stringify(Object.fromEntries(keep.map((x) => [x.url, x])), null, 0));
   log('news', keep.length, 'articles (', opened, 'opened )');
-  return keep.slice(0, 160);
+  const once = new Set(); return keep.filter((x) => { const k = CLEAN.slugTitle(x.title).slice(0, 42); if (once.has(k)) return false; once.add(k); return true; }).slice(0, 160);
 }
 /* SuperSport media schedule: every channel's listing for the day, live rows only (L). Seven days by posting the date form. */
 async function ssMedia() {
