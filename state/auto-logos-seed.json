@@ -245,6 +245,31 @@
    "sport": "football",
    "comp": "Uganda Premier League",
    "q": "Ntugasaze FC"
+  },
+  {
+   "name": "Cheetahs",
+   "sport": "rugby",
+   "q": "Cheetahs rugby union team"
+  },
+  {
+   "name": "Dragons",
+   "sport": "rugby",
+   "q": "Dragons RFC"
+  },
+  {
+   "name": "Auckland City FC",
+   "sport": "football",
+   "q": "Auckland City FC"
+  },
+  {
+   "name": "Wellington Olympic",
+   "sport": "football",
+   "q": "Wellington Olympic AFC"
+  },
+  {
+   "name": "Anderlecht",
+   "sport": "football",
+   "q": "R.S.C. Anderlecht"
   }
  ]
 }
