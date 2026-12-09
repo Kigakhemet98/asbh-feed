@@ -120,7 +120,10 @@
     const sub = (txt) => { if (!txt || txt[0] !== c[0]) return false; let i = 0; for (const ch of txt) if (ch === c[i]) i++; return i === c.length; };
     return k.some((x) => x.startsWith(c)) || w.join('').startsWith(c) || init === c || init2 === c || (c.length >= 3 && init.startsWith(c)) || (c.length >= 3 && (sub(k.join('')) || sub(w.join(''))));
   };
-  const nameFits = (a, b) => { const x = slug(a); const y = slug(b); return x === y || (x.length >= 4 && y.length >= 4 && (x.startsWith(y) || y.startsWith(x) || x.includes(y) || y.includes(x))); };
+  const nameFits = (a, b) => { const x = slug(a); const y = slug(b); if (x === y || (x.length >= 4 && y.length >= 4 && (x.startsWith(y) || y.startsWith(x) || x.includes(y) || y.includes(x)))) return true;
+    /* "S Bratislava" = "Slovan Bratislava", "C Palace" = "Crystal Palace": same last word, first word cut to its initial */
+    const p = x.split('-'), q = y.split('-'); if (p.length < 2 || q.length < 2) return false;
+    return p[p.length - 1] === q[q.length - 1] && p[p.length - 1].length >= 4 && p[0][0] === q[0][0] && (p[0].length === 1 || q[0].length === 1); };
   const sideFits = (a, b) => (isCode(a) && !isCode(b) ? codeFits(a, b) : nameFits(a, b));
   A.resolveCodes = (events) => {
     const full = events.filter((e) => e.home && e.away && !isCode(e.home) && !isCode(e.away));
@@ -130,6 +133,16 @@
       const hits = full.filter((f) => f !== e && f.sport === e.sport && Math.abs(+new Date(f.start) - t) <= 75 * 60e3 && sideFits(e.home, f.home) && sideFits(e.away, f.away));
       const names = [...new Set(hits.map((f) => f.home + '|' + f.away))];
       if (names.length === 1) { [e.home, e.away] = names[0].split('|'); e.detail = `${e.home} v ${e.away}`; }
+      else if (names.length > 1) { const best = names.sort((x, y) => y.length - x.length)[0].split('|');   // several spellings of one match: the fullest
+        if (names.every((n) => { const [h, a2] = n.split('|'); return nameFits(h, best[0]) && nameFits(a2, best[1]); })) { [e.home, e.away] = best; e.detail = `${e.home} v ${e.away}`; } }
+    }
+    /* one spelling per match across guides ("S Bratislava v Shakhtar" → "Slovan Bratislava v Shakhtar Donetsk") so they merge into one listing */
+    const named = events.filter((e) => e.home && e.away && !isCode(e.home) && !isCode(e.away));
+    for (const e of named) {
+      const t = +new Date(e.start);
+      const sib = named.filter((f) => f !== e && f.sport === e.sport && Math.abs(+new Date(f.start) - t) <= 75 * 60e3 && nameFits(e.home, f.home) && nameFits(e.away, f.away));
+      const best = sib.concat(e).sort((x, y) => (y.home.length + y.away.length) - (x.home.length + x.away.length))[0];
+      if (best !== e && best.home.length + best.away.length > e.home.length + e.away.length) { e.home = best.home; e.away = best.away; e.detail = `${e.home} v ${e.away}`; }
     }
     return events;
   };
