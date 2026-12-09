@@ -534,6 +534,72 @@ const NO_TEAMS = new Set(['golf', 'tennis', 'f1', 'motogp', 'wec', 'wrc', 'nasca
 const sameMatch = (a, b) => { const s = sides(a), o = sides(b); if (!s || !o) return false; return (sameTeam(s[0], o[0]) && sameTeam(s[1], o[1])) || (sameTeam(s[0], o[1]) && sameTeam(s[1], o[0])); };
 
 /* ---------- run ---------- */
+/* ---------- news: latest SuperSport and beIN SPORTS MENA articles per sport and league ----------
+ * Section pages list article links; each article's own share tags (og:title, og:image, published time) give the card.
+ * Articles already seen are kept in state/news.json so each run only opens new ones. */
+const NEWS_SECTIONS = [
+  ['supersport', 'football', '', 'https://supersport.com/football'], ['supersport', 'football', 'Premier League', 'https://supersport.com/football/tour/premier-league'],
+  ['supersport', 'football', 'UEFA Champions League', 'https://supersport.com/football/tour/uefa-champions-league'], ['supersport', 'football', 'Betway Premiership', 'https://supersport.com/football/tour/betway-premiership'],
+  ['supersport', 'football', 'LaLiga', 'https://supersport.com/football/tour/spain'], ['supersport', 'football', 'Serie A', 'https://supersport.com/football/tour/italy'],
+  ['supersport', 'rugby', '', 'https://supersport.com/rugby'], ['supersport', 'cricket', '', 'https://supersport.com/cricket'], ['supersport', 'f1', '', 'https://supersport.com/motorsport'],
+  ['supersport', 'golf', '', 'https://supersport.com/golf'], ['supersport', 'tennis', '', 'https://supersport.com/tennis'], ['supersport', 'boxing', '', 'https://supersport.com/boxing'],
+  ['supersport', 'basketball', '', 'https://supersport.com/basketball'], ['supersport', 'athletics', '', 'https://supersport.com/athletics'],
+  ['bein', 'football', '', 'https://www.beinsports.com/en-mena/football'], ['bein', 'football', 'Premier League', 'https://www.beinsports.com/en-mena/football/premier-league'],
+  ['bein', 'football', 'UEFA Champions League', 'https://www.beinsports.com/en-mena/football/uefa-champions-league'], ['bein', 'football', 'LaLiga', 'https://www.beinsports.com/en-mena/football/la-liga'],
+  ['bein', 'football', 'Ligue 1', 'https://www.beinsports.com/en-mena/football/ligue-1'], ['bein', 'football', 'CAF Champions League', 'https://www.beinsports.com/en-mena/football/caf-champions-league'],
+  ['bein', 'tennis', '', 'https://www.beinsports.com/en-mena/tennis'], ['bein', 'basketball', 'NBA', 'https://www.beinsports.com/en-mena/basketball'], ['bein', 'f1', '', 'https://www.beinsports.com/en-mena/motorsport']];
+const BEIN_LEAGUE = { 'premier-league': 'Premier League', 'uefa-champions-league': 'UEFA Champions League', 'la-liga': 'LaLiga', 'ligue-1': 'Ligue 1', 'serie-a': 'Serie A', 'caf-champions-league': 'CAF Champions League',
+  'afc-champions-league': 'AFC Champions League Elite', 'uefa-europa-league': 'UEFA Europa League', 'uefa-conference-league': 'UEFA Conference League', 'caf-confederation-cup': 'CAF Confederation Cup', 'nba': 'NBA', 'sper-lig': 'Süper Lig' };
+async function news() {
+  const UA = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36', 'accept-language': 'en' };
+  const file = new URL('../state/news.json', import.meta.url);
+  const seen = (() => { try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { return {}; } })();
+  const meta = (t, k) => { const m = new RegExp(`<meta[^>]+(?:property|name)="${k}"[^>]+content="([^"]*)"`, 'i').exec(t) || new RegExp(`<meta[^>]+content="([^"]*)"[^>]+(?:property|name)="${k}"`, 'i').exec(t); return m ? m[1].replace(/&amp;/g, '&').replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"') : ''; };
+  const found = new Map();
+  for (const [src, sport, league, url] of NEWS_SECTIONS) {
+    try {
+      const html = await (await fetch(url, { headers: UA })).text();
+      const re = src === 'supersport' ? /href="((?:https:\/\/supersport\.com)?\/[a-z-]+\/news\/[0-9a-f-]{36}\/[a-z0-9-]+)"/g : /href="(\/en-mena\/[a-z0-9-]+\/(?:[a-z0-9%-]+\/)?articles-video\/[a-z0-9%-]+)"/g;
+      let n = 0;
+      for (const m of html.matchAll(re)) {
+        const u = new URL(m[1], url).href; if (found.has(u)) { const f = found.get(u); if (league && !f.league) f.league = league; continue; }
+        const lg = league || (src === 'bein' ? BEIN_LEAGUE[(/\/en-mena\/[a-z0-9-]+\/([a-z0-9-]+)\/articles-video\//.exec(u) || [])[1]] || '' : '');
+        found.set(u, { url: u, source: src, sport, league: lg }); if (++n >= 10) break;
+      }
+    } catch (e) { log('news section', url, e.message); }
+  }
+  let opened = 0;
+  for (const [u, a] of found) {
+    if (seen[u]) { Object.assign(seen[u], { sport: seen[u].sport || a.sport, league: seen[u].league || a.league }); continue; }
+    if (opened >= 90) break; opened++;
+    try {
+      const t = await (await fetch(u, { headers: UA })).text();
+      const title = meta(t, 'og:title'); if (!title) continue;
+      const date = meta(t, 'article:published_time') || (/"datePublished"\s*:\s*"([^"]+)"/.exec(t) || [])[1] || (/(\d{4}-\d{2}-\d{2})$/.exec(u) || [])[1] || new Date().toISOString();
+      seen[u] = { id: CLEAN.slugTitle(title).slice(0, 80), title: title.replace(/\s*\|\s*(SuperSport|beIN SPORTS).*$/i, ''), summary: meta(t, 'og:description').slice(0, 220), image: meta(t, 'og:image'), url: u,
+        source: a.source === 'bein' ? 'beIN SPORTS' : 'SuperSport', sport: a.sport, league: a.league, date: new Date(date).toISOString(), video: /match-highlights|\/videos?\//.test(u) };
+    } catch (e) { log('news article', u, e.message); }
+    await new Promise((r) => setTimeout(r, 150));
+  }
+  const keep = Object.values(seen).filter((x) => x && x.date && NOW - +new Date(x.date) < 10 * 864e5).sort((a, b) => b.date.localeCompare(a.date));
+  fs.writeFileSync(file, JSON.stringify(Object.fromEntries(keep.map((x) => [x.url, x])), null, 0));
+  log('news', keep.length, 'articles (', opened, 'opened )');
+  return keep.slice(0, 160);
+}
+/* SuperSport media schedule: every channel's listing for the day, live rows only (L). Seven days by posting the date form. */
+async function ssMedia() {
+  const UA = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' };
+  const events = [];
+  for (let d = 0; d < 7; d++) {
+    const dt = new Date(NOW + 2 * 3600e3 + d * 864e5);   // South African date
+    const body = new URLSearchParams({ f_year: String(dt.getUTCFullYear()), f_month: String(dt.getUTCMonth() + 1), f_day: String(dt.getUTCDate()), btn_process: 'Fetch results' });
+    const r = d === 0 ? await fetch('https://wsd.supersport.com/media/ms_schedule.asp', { headers: UA })
+      : await fetch('https://wsd.supersport.com/media/ms_schedule.asp', { method: 'POST', headers: { ...UA, 'content-type': 'application/x-www-form-urlencoded' }, body });
+    if (!r.ok) { if (d === 0) throw new Error(r.status + ' media schedule'); break; }
+    const evs = CLEAN.parseSSMedia(await r.text()); if (!evs.length && d > 0) break; events.push(...evs);
+  }
+  return { events };
+}
 /* LiveSoccerTV competition pages: which channel shows each Uganda Premier League match (Sanyuka Prime / StarTimes) */
 async function livesoccertv() {
   const events = [];
@@ -544,7 +610,7 @@ async function livesoccertv() {
   }
   return { events };
 }
-const SOURCES = { supersport, bein, nws, azam, startimes, canalplus, zap, azamtv, mlbApple, sport24, nbaIntl, livesoccertv };   // dazn(): DAZN refuses servers outside Africa (403 on GitHub); the apps read its schedule on the device
+const SOURCES = { supersport, bein, nws, azam, startimes, canalplus, zap, azamtv, mlbApple, sport24, nbaIntl, livesoccertv, ssMedia };   // dazn(): DAZN refuses servers outside Africa (403 on GitHub); the apps read its schedule on the device
 const prevParts = read('state/parts.json', {});
 const parts = {}; const status = {};
 for (const [name, fn] of Object.entries(SOURCES)) {
@@ -564,12 +630,17 @@ for (const name of Object.keys(parts)) if (parts[name].events) parts[name].event
   return !(CLEAN.SHOW_RE && CLEAN.SHOW_RE.test(`${e.comp || ''} ${e.detail || ''}`) && !e.home);
 });
 const fx = (await fixtures()).events; log('fixtures', fx.length);
+/* the media schedule's clock is checked against the SuperSport guide (same match, same channel) and shifted if it is not UTC+2 */
+try { const ss = (parts.supersport || {}).events || []; const diffs = [];
+  for (const e of (parts.ssMedia || {}).events || []) { const m = ss.find((x) => x.channels.some((c) => e.channels.includes(c)) && CLEAN.slugTitle && CLEAN.slugTitle(x.detail) === CLEAN.slugTitle(e.detail)); if (m) diffs.push(Math.round((+new Date(m.start) - +new Date(e.start)) / 3600e3)); }
+  diffs.sort((a, b) => a - b); const shift = diffs.length >= 3 ? diffs[Math.floor(diffs.length / 2)] : 0; log('ssMedia clock check', diffs.length, 'matches, shift', shift, 'h');
+  if (shift) for (const e of parts.ssMedia.events) { e.start = new Date(+new Date(e.start) + shift * 3600e3).toISOString(); e.end = new Date(+new Date(e.end) + shift * 3600e3).toISOString(); } } catch (err) { log('ssMedia clock', err.message); }
 /* short codes ("LEIN v SAL") take the full names of the same match listed by another guide */
 CLEAN.resolveCodes([].concat(...Object.values(parts).map((p) => p.events || []), fx));
 
 /* 1) live events from guides that mark live sport, merged by match */
 const events = [];
-for (const name of ['supersport', 'bein', 'azam', 'azamtv', 'nws', 'mlbApple', 'sport24', 'nbaIntl', 'livesoccertv']) for (const e of (parts[name] || {}).events || []) {
+for (const name of ['supersport', 'ssMedia', 'bein', 'azam', 'azamtv', 'nws', 'mlbApple', 'sport24', 'nbaIntl', 'livesoccertv']) for (const e of (parts[name] || {}).events || []) {
   const t = +new Date(e.start);
   /* same match = same two teams within 4 h (guides disagree on kick-off by up to an hour), or same title within 45 min.
      Sources run in trust order, so the first (SuperSport / beIN) keeps its kick-off time. */
@@ -609,6 +680,9 @@ for (const a of manual.assignments || []) {
 events.sort((a, b) => a.start.localeCompare(b.start));
 /* a real channel from a broadcaster replaces its "channel TBA" placeholder */
 for (const e of events) { const real = new Set(e.channels.filter((c) => !/-tbc$/.test(c)).map((c) => (CHAN[c] || {}).provider)); e.channels = e.channels.filter((c) => !/-tbc$/.test(c) || !real.has((CHAN[c] || {}).provider)); }
+/* SuperSport broadcasts every Investec Champions Cup match: a listing without a SuperSport channel gets "SuperSport (channel TBA)" */
+for (const e of events) if (/^champions cup\b/i.test(e.comp || '') && e.sport === 'rugby' && !e.channels.some((c) => /^ss-/.test(c))) e.channels.push('ss-tbc');
+const NEWS = await news().catch((e) => { log('news FAILED', e.message); return []; });
 const finalEvents = events.filter((e) => +new Date(e.start) > NOW - 4 * 3600e3).map(({ lang, ...e }) => e);
 
 /* ---------- calendars (.ics) ---------- */
@@ -749,6 +823,7 @@ const feed = {
   compLogos: OTA.compLogos.concat(manual.compLogos || [], (AUTO.comps || []).map((c) => ({ comp: c.comp, logo: RAW + c.file }))),
   teams: OTA_TEAMS.concat(manual.teams || [], (AUTO.teams || []).map((t) => ({ ...t, logo: RAW + t.file }))),
   rules: RULES,
+  news: NEWS,
   rightsWatch: rw.watch
 };
 fs.mkdirSync(path.join(ROOT, 'state'), { recursive: true });

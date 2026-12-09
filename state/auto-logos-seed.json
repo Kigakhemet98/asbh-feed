@@ -270,6 +270,168 @@
    "name": "Anderlecht",
    "sport": "football",
    "q": "R.S.C. Anderlecht"
+  },
+  {
+   "name": "Aviron Bayonnais",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Aviron Bayonnais rugby"
+  },
+  {
+   "name": "Black Lion",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Black Lion rugby Georgia"
+  },
+  {
+   "name": "Castres Olympique",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Castres Olympique"
+  },
+  {
+   "name": "Lyon",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Lyon OU rugby"
+  },
+  {
+   "name": "Toulon",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "RC Toulonnais"
+  },
+  {
+   "name": "Vannes",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "RC Vannes"
+  },
+  {
+   "name": "Perpignan",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "USA Perpignan"
+  },
+  {
+   "name": "Zebre Parma",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Zebre Parma"
+  },
+  {
+   "name": "Section Paloise",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Section Paloise"
+  },
+  {
+   "name": "Stade Français",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Stade Français Paris"
+  },
+  {
+   "name": "Clermont",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "ASM Clermont Auvergne"
+  },
+  {
+   "name": "Stade Toulousain",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Stade Toulousain"
+  },
+  {
+   "name": "Stade Rochelais",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Stade Rochelais"
+  },
+  {
+   "name": "Montpellier",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Montpellier Hérault Rugby"
+  },
+  {
+   "name": "Bordeaux Bègles",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Union Bordeaux Bègles"
+  },
+  {
+   "name": "Racing 92",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Racing 92"
+  },
+  {
+   "name": "Bulls",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Bulls (rugby union)"
+  },
+  {
+   "name": "Lions",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Lions (United Rugby Championship)"
+  },
+  {
+   "name": "Stormers",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Stormers"
+  },
+  {
+   "name": "Edinburgh",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Edinburgh Rugby"
+  },
+  {
+   "name": "Ulster",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Ulster Rugby"
+  },
+  {
+   "name": "Connacht",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Connacht Rugby"
+  },
+  {
+   "name": "Ospreys",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Ospreys (rugby union)"
+  },
+  {
+   "name": "Scarlets",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Scarlets"
+  },
+  {
+   "name": "Cardiff",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Cardiff Rugby"
+  },
+  {
+   "name": "Glasgow Warriors",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Glasgow Warriors"
+  },
+  {
+   "name": "Benetton",
+   "sport": "rugby",
+   "comp": "EPCR Challenge Cup",
+   "q": "Benetton Rugby"
   }
  ]
 }
