@@ -6,7 +6,7 @@ on:
     - cron: '17 */3 * * *'
   workflow_dispatch:
   push:
-    paths: ['manual.json', 'channels.json', 'scripts/**', '.github/workflows/update-feed.yml']
+    paths: ['manual.json', 'channels.json', 'scripts/**', 'state/rules.json', 'state/auto-logos-seed.json', '.github/workflows/update-feed.yml']
 permissions:
   contents: write
   issues: write
@@ -32,6 +32,12 @@ jobs:
           node-version: 20
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
+      - name: App team and logo lists (for the missing-logo finder)
+        uses: actions/checkout@v4
+        with: { ref: app-src, path: app-src, sparse-checkout: app/js }
+      - name: Find missing team crests and competition logos
+        run: node scripts/auto-logos.mjs || echo "auto-logos failed – the feed is built anyway"
+        env: { APP_DIR: app-src/app, MAX: '60' }
       - run: node scripts/build-feed.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -39,7 +45,7 @@ jobs:
         run: |
           git config user.name "asbh-feed-bot"
           git config user.email "asbh-feed-bot@users.noreply.github.com"
-          git add feed.json calendar.ics calendars state
+          git add feed.json calendar.ics calendars state logos/auto
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Live guides update $(date -u +'%Y-%m-%d %H:%M') UTC"
           # the files are rebuilt from scratch each run, so this run's copy wins any clash with a run that finished first

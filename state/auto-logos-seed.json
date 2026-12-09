@@ -1,0 +1,250 @@
+{
+ "_how": "Teams the apps show from on-device guides (DAZN etc.) that the feed job cannot see. Add a name here and the auto-logos job finds its crest. q = optional Wikipedia search text.",
+ "teams": [
+  {
+   "name": "Sporting Charleroi",
+   "sport": "football",
+   "comp": "Jupiler Pro League",
+   "q": "R. Charleroi S.C."
+  },
+  {
+   "name": "Westerlo",
+   "sport": "football",
+   "comp": "Jupiler Pro League",
+   "q": "K.V.C. Westerlo"
+  },
+  {
+   "name": "Palmeiras",
+   "sport": "football",
+   "q": "Sociedade Esportiva Palmeiras"
+  },
+  {
+   "name": "Deportivo Toluca",
+   "sport": "football",
+   "q": "Deportivo Toluca F.C."
+  },
+  {
+   "name": "FC Arkadag",
+   "sport": "football",
+   "q": "FC Arkadag"
+  },
+  {
+   "name": "Al Jazira Club",
+   "sport": "football",
+   "q": "Al Jazira Club"
+  },
+  {
+   "name": "Al Khaldiya SC",
+   "sport": "football",
+   "q": "Al-Khaldiya SC Bahrain"
+  },
+  {
+   "name": "Mashujaa FC",
+   "sport": "football",
+   "q": "Mashujaa F.C."
+  },
+  {
+   "name": "CR Belouizdad",
+   "sport": "football",
+   "q": "CR Belouizdad"
+  },
+  {
+   "name": "Al Sadd",
+   "sport": "football",
+   "q": "Al Sadd SC"
+  },
+  {
+   "name": "Al Rayyan",
+   "sport": "football",
+   "q": "Al-Rayyan SC"
+  },
+  {
+   "name": "Al Wahda",
+   "sport": "football",
+   "q": "Al Wahda FC Abu Dhabi"
+  },
+  {
+   "name": "PFC Nasaf",
+   "sport": "football",
+   "q": "FC Nasaf"
+  },
+  {
+   "name": "Kairat",
+   "sport": "football",
+   "q": "FC Kairat"
+  },
+  {
+   "name": "Leinster",
+   "sport": "rugby",
+   "q": "Leinster Rugby"
+  },
+  {
+   "name": "Munster",
+   "sport": "rugby",
+   "q": "Munster Rugby"
+  },
+  {
+   "name": "Kobe Steelers",
+   "sport": "rugby",
+   "q": "Kobe Steelers rugby"
+  },
+  {
+   "name": "Verblitz",
+   "sport": "rugby",
+   "q": "Toyota Verblitz"
+  },
+  {
+   "name": "Shizuoka BlueRevs",
+   "sport": "rugby",
+   "q": "Shizuoka BlueRevs"
+  },
+  {
+   "name": "Spears",
+   "sport": "rugby",
+   "q": "Kubota Spears Funabashi Tokyo-Bay"
+  },
+  {
+   "name": "Hapoel Maoz Daniel Holon",
+   "sport": "basketball",
+   "q": "Hapoel Holon B.C."
+  },
+  {
+   "name": "Spartak Office Shoes",
+   "sport": "basketball",
+   "q": "KK Spartak Subotica"
+  },
+  {
+   "name": "Itelyum Varese",
+   "sport": "basketball",
+   "q": "Pallacanestro Varese"
+  },
+  {
+   "name": "BMA365 Bamberg Baskets",
+   "sport": "basketball",
+   "q": "Brose Bamberg"
+  },
+  {
+   "name": "Rytas Vilnius",
+   "sport": "basketball",
+   "q": "BC Rytas"
+  },
+  {
+   "name": "Nice",
+   "sport": "volleyball",
+   "q": "Nice Volley-Ball"
+  },
+  {
+   "name": "Saint-Nazaire",
+   "sport": "volleyball",
+   "q": "Saint-Nazaire Volley-Ball Atlantique"
+  },
+  {
+   "name": "URA",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "URA FC"
+  },
+  {
+   "name": "BUL",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "BUL FC"
+  },
+  {
+   "name": "Vipers",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Vipers SC"
+  },
+  {
+   "name": "KCCA",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Kampala Capital City Authority FC"
+  },
+  {
+   "name": "Express",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Express FC Uganda"
+  },
+  {
+   "name": "Police",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Police FC Uganda"
+  },
+  {
+   "name": "Maroons",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Maroons FC"
+  },
+  {
+   "name": "Mbarara City",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Mbarara City FC"
+  },
+  {
+   "name": "SC Villa",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "SC Villa"
+  },
+  {
+   "name": "NEC",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "NEC FC Uganda"
+  },
+  {
+   "name": "UPDF",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "UPDF FC"
+  },
+  {
+   "name": "Kitara",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Kitara FC"
+  },
+  {
+   "name": "Lugazi",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Lugazi Municipal FC"
+  },
+  {
+   "name": "Entebbe UPPC",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "UPPC FC Entebbe"
+  },
+  {
+   "name": "Kataka",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Kataka FC"
+  },
+  {
+   "name": "Blacks Power",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Blacks Power FC"
+  },
+  {
+   "name": "Kigezi Homeboyz",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Kigezi Homeboyz FC"
+  },
+  {
+   "name": "Ntugasaze",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "q": "Ntugasaze FC"
+  }
+ ]
+}

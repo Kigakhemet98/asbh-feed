@@ -28,6 +28,9 @@
     [/^SPL$/, 'Saudi Pro League'], [/^GPR$/, 'Premiership Rugby'], [/^French League - Ligue 1$/i, 'Ligue 1'], [/^French League - Ligue 2$/i, 'Ligue 2'], [/^Betway Prem$/i, 'Betway Premiership'],
     [/^Moto ?GP - World Championship$/i, 'MotoGP'], [/^Formula One World Championship$/i, 'Formula 1'], [/^Taça de Inglaterra$/i, 'FA Cup'], [/^HSBC World Rugby Sevens\b.*/i, 'HSBC SVNS'],
     [/^UCL Match Centre\b.*/i, 'UEFA Champions League · Match Centre'], [/^CAF (Awards|Prémios)\b.*/i, 'CAF Awards'], [/^Next Gen ATP Finals\b.*/i, 'Next Gen ATP Finals'], [/^WAS Champs$/i, 'World Aquatics Swimming Championships'],
+    [/^Spanish League - Primera Divisi[oó]n$/i, 'LaLiga'], [/^Spanish League - Segunda Divisi[oó]n$/i, 'LaLiga 2'], [/^Italian League - Serie A$/i, 'Serie A'], [/^German League - Bundesliga$/i, 'Bundesliga'], [/^English League - Premier League$/i, 'Premier League'],
+    [/^JRL$/, 'Japan Rugby League One'], [/^CCC$/, 'CAF Confederation Cup'], [/^CCL$|^CAF CL$/, 'CAF Champions League'], [/^PSC$/, 'Premier Sports Cup'], [/^BCL$/, 'Basketball Champions League'], [/^WDC$|^World Darts Champs\b.*/i, 'PDC World Darts Championship'],
+    [/^Nkosi Cup IHOC.*/i, 'Nkosi Cup (hockey)'], [/^UPL$|^Uganda Premier League$/i, 'Uganda Premier League'],
     [/^F2$/, 'Formula 2'], [/^Ligue ?1$/i, 'Ligue 1'], [/^Ligue ?2$/i, 'Ligue 2'], [/^PSA$/, 'PSA World Tour']
   ];
 
@@ -56,10 +59,12 @@
   CLUB_CODES['efl'] = CLUB_CODES['efl championship'];
   CLUB_CODES['united rugby championship'] = { GLA: 'Glasgow Warriors', LEIN: 'Leinster', LEI: 'Leinster', MUN: 'Munster', ULS: 'Ulster', CON: 'Connacht', EDI: 'Edinburgh', CAR: 'Cardiff Rugby', DRA: 'Dragons', SCA: 'Scarlets', OSP: 'Ospreys', BEN: 'Benetton', ZEB: 'Zebre Parma', STO: 'Stormers', BUL: 'Bulls', SHA: 'Sharks', LIO: 'Lions' };
   CLUB_CODES['premiership rugby'] = { BAT: 'Bath Rugby', BRI: 'Bristol Bears', EXE: 'Exeter Chiefs', GLO: 'Gloucester Rugby', HAR: 'Harlequins', LEI: 'Leicester Tigers', NEW: 'Newcastle Red Bulls', NOR: 'Northampton Saints', SAL: 'Sale Sharks', SAR: 'Saracens' };
+  ['champions cup', 'challenge cup', 'investec champions cup', 'epcr challenge cup'].forEach((k) => { CLUB_CODES[k] = Object.assign({}, CLUB_CODES['united rugby championship'], CLUB_CODES['premiership rugby'], { TOU: 'Toulouse', STA: 'Stade Français', SFP: 'Stade Français', RAC: 'Racing 92', R92: 'Racing 92', CLE: 'Clermont', ASM: 'Clermont', LAR: 'La Rochelle', SR: 'La Rochelle', BOR: 'Bordeaux Bègles', UBB: 'Bordeaux Bègles', TLN: 'Toulon', RCT: 'Toulon', CAS: 'Castres', PAU: 'Pau', MHR: 'Montpellier', MON: 'Montpellier', BAY: 'Bayonne', LYO: 'Lyon', LOU: 'Lyon', PER: 'Perpignan', USAP: 'Perpignan', VAN: 'Vannes' }, { MUN: 'Munster', LEI: 'Leicester Tigers', LEIN: 'Leinster', SHA: 'Sharks', NEW: 'Newcastle Red Bulls' }); });
   CLUB_CODES['caf champions league'] = { APL: 'Petro de Luanda', OPFC: 'Orlando Pirates', USMA: 'USM Alger', MSFC: 'Mamelodi Sundowns', SUN: 'Mamelodi Sundowns', PIR: 'Orlando Pirates', AHL: 'Al Ahly', ZAM: 'Zamalek', ESS: 'Espérance de Tunis', EST: 'Espérance de Tunis', RCA: 'Raja Casablanca', WAC: 'Wydad Casablanca', FAR: 'AS FAR', SIM: 'Simba SC', YAN: 'Young Africans', MAS: 'MAS Fes' }; CLUB_CODES['caf confederation cup'] = CLUB_CODES['caf champions league'];
   /* club names that only mean one team inside a competition ("Arrows" = Golden Arrows in South Africa, Red Arrows in Zambia) */
   const COMP_NAMES = { 'betway premiership': { arrows: 'Golden Arrows', galaxy: 'TS Galaxy', chiefs: 'Kaizer Chiefs', pirates: 'Orlando Pirates', sundowns: 'Mamelodi Sundowns', polokwane: 'Polokwane City FC', stellies: 'Stellenbosch' },
     'dstv diski challenge': { arrows: 'Golden Arrows', galaxy: 'TS Galaxy', chiefs: 'Kaizer Chiefs', pirates: 'Orlando Pirates', sundowns: 'Mamelodi Sundowns' },
+    'premier sports cup': { range: 'Rangers', hibs: 'Hibernian', 'st-mirren': 'St Mirren' }, 'scottish premiership': { range: 'Rangers', hibs: 'Hibernian' },
     'caf champions league': { hilal: 'Al Hilal Omdurman' }, 'caf confederation cup': { hilal: 'Al Hilal Omdurman' } };
   const clubTable = (comp) => { const c = String(comp || '').toLowerCase(); return Object.keys(CLUB_CODES).find((k) => c === k || c.startsWith(k + ' ')) || null; };
   const compNames = (comp) => { const c = String(comp || '').toLowerCase(); const k = Object.keys(COMP_NAMES).find((x) => c === x || c.startsWith(x + ' ')); return k ? COMP_NAMES[k] : {}; };
@@ -83,7 +88,7 @@
     'borussia-m-gladbach': 'Borussia Mönchengladbach', 'm-gladbach': 'Borussia Mönchengladbach', 'gladbach': 'Borussia Mönchengladbach', 'boru': 'Borussia Dortmund', 'darm': 'Darmstadt 98', 'rb-leip': 'RB Leipzig', 'hertha-bs': 'Hertha BSC',
     'valence': 'Valencia', 'sheff-united': 'Sheffield United', 'sheff-utd': 'Sheffield United', 'sheff-wed': 'Sheffield Wednesday', 'west-ham-unit': 'West Ham United', 'r-bay': 'Richards Bay FC', 'dbn-city': 'Durban City',
     'chippa': 'Chippa United', 'gallants': 'Marumo Gallants', 'az': 'AZ Alkmaar', 'rizespor': 'Çaykur Rizespor', 'afc-leopard': 'AFC Leopards', 'singida-bs': 'Singida Black Stars', 'as-maniema': 'AS Maniema Union',
-    'atletico-petroleus': 'Petro de Luanda', 'atletico-petroleos': 'Petro de Luanda', 'al-ahili-tripoli': 'Al Ahli Tripoli', 'usma': 'USM Alger', 'as-real-de-bamako': 'AS Real Bamako', 'mas-de-fes': 'MAS Fes', 'diriyah-club': 'Al Diriyah', 'nouadhibou': 'FC Nouadhibou', 'al-faisaily': 'Al Faisaly', 'los-angeles-fc': 'LAFC', 'los-angeles-football-club': 'LAFC',
+    'atletico-petroleus': 'Petro de Luanda', 'atletico-petroleos': 'Petro de Luanda', 'al-ahili-tripoli': 'Al Ahli Tripoli', 'usma': 'USM Alger', 'as-real-de-bamako': 'AS Real Bamako', 'mas-de-fes': 'MAS Fes', 'diriyah-club': 'Al Diriyah', 'nouadhibou': 'FC Nouadhibou', 'al-faisaily': 'Al Faisaly', 'c-palace': 'Crystal Palace', 'cr-palace': 'Crystal Palace', 'west-bromwich-albio': 'West Bromwich Albion', 'los-angeles-fc': 'LAFC', 'los-angeles-football-club': 'LAFC',
     'johor-darul-ta-zim': "Johor Darul Ta'zim", 'jdt': "Johor Darul Ta'zim", 'jeonbuk': 'Jeonbuk Hyundai Motors', 'daejeon-hana': 'Daejeon Hana Citizen' };
 
   const F1_PT = [[/treino livre (\d)/i, 'Practice $1'], [/qualifica[cç][aã]o sprint/i, 'Sprint Qualifying'], [/qualifica[cç][aã]o/i, 'Qualifying'], [/corrida sprint/i, 'Sprint'], [/corrida/i, 'Race'], [/grande pr[eé]mio/i, 'Grand Prix']];
@@ -93,6 +98,61 @@
 
   /* NBA: every way the guides write a team ("Dallas", "Mavericks", "LA Lakers") → its full name, so listings from different broadcasters merge */
   const NBA_FULL = {"portland-tbl": "Portland Trail Blazers", "hawks": "Atlanta Hawks", "atlanta": "Atlanta Hawks", "atlanta-hawks": "Atlanta Hawks", "boston-celtics": "Boston Celtics", "celtics": "Boston Celtics", "boston": "Boston Celtics", "nets": "Brooklyn Nets", "brooklyn": "Brooklyn Nets", "brooklyn-nets": "Brooklyn Nets", "charlotte": "Charlotte Hornets", "charlotte-hornets": "Charlotte Hornets", "hornets": "Charlotte Hornets", "bulls": "Chicago Bulls", "chicago": "Chicago Bulls", "chicago-bulls": "Chicago Bulls", "cavaliers": "Cleveland Cavaliers", "cleveland-cavaliers": "Cleveland Cavaliers", "cleveland": "Cleveland Cavaliers", "mavericks": "Dallas Mavericks", "dallas": "Dallas Mavericks", "dallas-mavericks": "Dallas Mavericks", "denver-nuggets": "Denver Nuggets", "nuggets": "Denver Nuggets", "denver": "Denver Nuggets", "detroit": "Detroit Pistons", "detroit-pistons": "Detroit Pistons", "pistons": "Detroit Pistons", "warriors": "Golden State Warriors", "golden-state": "Golden State Warriors", "golden-state-warriors": "Golden State Warriors", "houston": "Houston Rockets", "houston-rockets": "Houston Rockets", "rockets": "Houston Rockets", "indiana": "Indiana Pacers", "pacers": "Indiana Pacers", "indiana-pacers": "Indiana Pacers", "la-clippers": "LA Clippers", "clippers": "LA Clippers", "los-angeles-clippers": "LA Clippers", "los-angeles-lakers": "Los Angeles Lakers", "lakers": "Los Angeles Lakers", "memphis-grizzlies": "Memphis Grizzlies", "grizzlies": "Memphis Grizzlies", "memphis": "Memphis Grizzlies", "heat": "Miami Heat", "miami": "Miami Heat", "miami-heat": "Miami Heat", "bucks": "Milwaukee Bucks", "milwaukee-bucks": "Milwaukee Bucks", "milwaukee": "Milwaukee Bucks", "minnesota-timberwolves": "Minnesota Timberwolves", "minnesota": "Minnesota Timberwolves", "timberwolves": "Minnesota Timberwolves", "pelicans": "New Orleans Pelicans", "new-orleans-pelicans": "New Orleans Pelicans", "new-orleans": "New Orleans Pelicans", "knicks": "New York Knicks", "new-york-knicks": "New York Knicks", "new-york": "New York Knicks", "thunder": "Oklahoma City Thunder", "oklahoma-city-thunder": "Oklahoma City Thunder", "oklahoma-city": "Oklahoma City Thunder", "magic": "Orlando Magic", "orlando-magic": "Orlando Magic", "orlando": "Orlando Magic", "76ers": "Philadelphia 76ers", "philadelphia-76ers": "Philadelphia 76ers", "philadelphia": "Philadelphia 76ers", "phoenix-suns": "Phoenix Suns", "phoenix": "Phoenix Suns", "suns": "Phoenix Suns", "portland-trail-blazers": "Portland Trail Blazers", "portland": "Portland Trail Blazers", "trail-blazers": "Portland Trail Blazers", "kings": "Sacramento Kings", "sacramento": "Sacramento Kings", "sacramento-kings": "Sacramento Kings", "spurs": "San Antonio Spurs", "san-antonio": "San Antonio Spurs", "san-antonio-spurs": "San Antonio Spurs", "raptors": "Toronto Raptors", "toronto-raptors": "Toronto Raptors", "toronto": "Toronto Raptors", "utah-jazz": "Utah Jazz", "utah": "Utah Jazz", "jazz": "Utah Jazz", "washington-wizards": "Washington Wizards", "wizards": "Washington Wizards", "washington": "Washington Wizards", "la-lakers": "Los Angeles Lakers", "l-a-lakers": "Los Angeles Lakers", "l-a-clippers": "LA Clippers", "sixers": "Philadelphia 76ers", "blazers": "Portland Trail Blazers", "cavs": "Cleveland Cavaliers", "mavs": "Dallas Mavericks", "wolves": "Minnesota Timberwolves", "t-wolves": "Minnesota Timberwolves", "okc": "Oklahoma City Thunder", "gsw": "Golden State Warriors", "ny-knicks": "New York Knicks", "philadelphia-sixers": "Philadelphia 76ers"};
+  /* ---------- rules sent over the air (feed.rules, also state/rules.json in the feed repo) ----------
+   * { comps: [[pattern, flags, name]], codes: { competition: { CODE: name } }, names: { slug: name }, compNames: { competition: { slug: name } } }
+   * New guide spellings and short codes are fixed without a new app release. */
+  A.addCleanRules = (r) => {
+    if (!r || typeof r !== 'object') return;
+    (r.comps || []).forEach(([p, f, v]) => { try { COMP_FIX.unshift([new RegExp(p, f || 'i'), v]); } catch (e) { /* bad pattern: skip */ } });
+    Object.entries(r.codes || {}).forEach(([k, m]) => { CLUB_CODES[k.toLowerCase()] = Object.assign(CLUB_CODES[k.toLowerCase()] || {}, m); });
+    Object.assign(SHORT, r.names || {});
+    Object.entries(r.compNames || {}).forEach(([k, m]) => { COMP_NAMES[k.toLowerCase()] = Object.assign(COMP_NAMES[k.toLowerCase()] || {}, m); });
+  };
+  /* ---------- short codes from one guide ("LEIN v SAL") matched to the same match spelled out by another
+   * guide at about the same time ("Leinster v Sale Sharks") – codes never need listing by hand ---------- */
+  const isCode = (x) => /^[A-Z][A-Z0-9]{1,4}$/.test(String(x || ''));
+  const WEAK = new Set(['fc', 'afc', 'cf', 'sc', 'cd', 'ac', 'as', 'fk', 'sk', 'club', 'de', 'the', 'rugby', 'united', 'city']);
+  const codeFits = (code, name) => {
+    const c = code.toLowerCase(); const w = slug(name).split('-').filter(Boolean); const k = w.filter((x) => !WEAK.has(x));
+    const init = w.map((x) => x[0]).join(''); const init2 = k.map((x) => x[0]).join('');
+    return k.some((x) => x.startsWith(c)) || w.join('').startsWith(c) || init === c || init2 === c || (c.length >= 3 && init.startsWith(c));
+  };
+  const nameFits = (a, b) => { const x = slug(a); const y = slug(b); return x === y || (x.length >= 4 && y.length >= 4 && (x.startsWith(y) || y.startsWith(x) || x.includes(y) || y.includes(x))); };
+  const sideFits = (a, b) => (isCode(a) && !isCode(b) ? codeFits(a, b) : nameFits(a, b));
+  A.resolveCodes = (events) => {
+    const full = events.filter((e) => e.home && e.away && !isCode(e.home) && !isCode(e.away));
+    for (const e of events) {
+      if (!e.home || !e.away || !(isCode(e.home) || isCode(e.away))) continue;
+      const t = +new Date(e.start);
+      const hits = full.filter((f) => f !== e && f.sport === e.sport && Math.abs(+new Date(f.start) - t) <= 75 * 60e3 && sideFits(e.home, f.home) && sideFits(e.away, f.away));
+      const names = [...new Set(hits.map((f) => f.home + '|' + f.away))];
+      if (names.length === 1) { [e.home, e.away] = names[0].split('|'); e.detail = `${e.home} v ${e.away}`; }
+    }
+    return events;
+  };
+  A.isTeamCode = isCode;
+  /* ---------- LiveSoccerTV competition pages (e.g. /competitions/uganda/super-league/): kick-off (epoch ms in
+   * the page), teams and the TV channels listed under each match → events on our channel ids ---------- */
+  const LST_CH = [[/sanyuka/i, 'st-sanyuka'], [/\bubc\b/i, 'fta-ubc'], [/startimes sports? premium/i, 'st-sports-premium'], [/startimes sports? arena/i, 'st-sports-arena'],
+    [/startimes sports? life/i, 'st-sports-life'], [/startimes sports? focus/i, 'st-sports-focus'], [/startimes world football/i, 'st-world-football'],
+    [/azam sports ?(\d)/i, (m) => 'azam-' + m[1]], [/sporty ?tv/i, 'sportytv'], [/espn 2/i, 'espn2'], [/^espn\b/i, 'espn']];
+  A.LST_CH = LST_CH;
+  A.parseLiveSoccerTV = (html, comp, now = Date.now()) => {
+    const out = [];
+    for (const r0 of String(html).split(/<tr [^>]*class="matchrow/).slice(1)) {
+      const r = r0.split('</tr>')[0];
+      const dv = /dv=['"](\d{12,14})['"]/.exec(r); const m = /<a href="\/match\/[^"]+" title="([^"]+)"/.exec(r); if (!dv || !m) continue;
+      const t = +dv[1]; if (t < now - 3 * 3600e3) continue;   // finished
+      const names = [...r.matchAll(/<a href="\/channels\/[^"]*" title="([^"]+)"/g)].map((x) => x[1]);
+      const ids = [...new Set(names.map((n) => { for (const [re, id] of LST_CH) { const k = re.exec(n); if (k) return typeof id === 'function' ? id(k) : id; } return null; }).filter(Boolean))];
+      if (!ids.length) continue;
+      const [home, away] = m[1].replace(/&amp;/g, '&').split(/\s+vs\.?\s+/i); if (!home || !away) continue;
+      out.push({ start: new Date(t).toISOString(), end: new Date(t + 115 * 60e3).toISOString(), sport: 'football', comp, detail: `${home.trim()} v ${away.trim()}`, home: home.trim(), away: away.trim(), channels: ids, status: 'L', src: 'guide:livesoccertv', via: 'LiveSoccerTV' });
+    }
+    return out;
+  };
+  /* competitions read from LiveSoccerTV (page path → competition name) */
+  A.LST_PAGES = [['uganda/super-league', 'Uganda Premier League']];
   A.cleanEvent = (ev) => {
     if (!ev) return ev;
     let comp = String(ev.comp || '').trim(); let detail = String(ev.detail || '').trim();

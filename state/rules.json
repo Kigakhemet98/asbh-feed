@@ -1,0 +1,41 @@
+{
+ "_how": "Name and code fixes sent to every app over the air. comps: [pattern, flags, clean name]; codes: { competition: { CODE: team } }; names: { guide-spelling-slug: team }; compNames: { competition: { slug: team } }.",
+ "comps": [
+  [
+   "^CFP( First Round| Quarter-?final| Semi-?final)?$",
+   "i",
+   "College Football Playoff"
+  ],
+  [
+   "^FIFA WC U17$",
+   "i",
+   "FIFA U-17 World Cup"
+  ],
+  [
+   "^CarlingKO( Final)?$",
+   "i",
+   "Carling Knockout"
+  ]
+ ],
+ "codes": {},
+ "names": {
+  "deportivo-de-a-coruna": "Deportivo La Coruna",
+  "h-beer-sheva": "Hapoel Beer Sheva",
+  "hapoel-be-er-sheva": "Hapoel Beer Sheva",
+  "jaga": "Jagiellonia Bialystok",
+  "palace": "Crystal Palace",
+  "y-africans": "Young Africans",
+  "singida": "Singida Black Stars",
+  "bayern-leverkusen": "Bayer Leverkusen",
+  "plzen": "Viktoria Plzen",
+  "olympiakos-piraeus": "Olympiacos",
+  "sporting-braga": "Braga",
+  "come": "Como",
+  "stel-fc": "Stellenbosch",
+  "fleetwood": "Fleetwood Town",
+  "egnatia-rrogozhine": "Egnatia",
+  "london-lionesses": "London City Lionesses",
+  "kairat": "Kairat Almaty"
+ },
+ "compNames": {}
+}

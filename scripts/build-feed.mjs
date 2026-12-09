@@ -25,6 +25,11 @@ import crypto from 'node:crypto';
 import { createRequire } from 'node:module';
 /* same listing clean-up as the apps (web/js/clean.js, saved here as clean.cjs – keep the two copies identical) */
 const CLEAN = createRequire(import.meta.url)('./clean.cjs');
+/* name / code fixes kept in state/rules.json: applied here and sent to the apps (feed.rules) */
+const RULES = (() => { try { return JSON.parse(fs.readFileSync(new URL('../state/rules.json', import.meta.url), 'utf8')); } catch (e) { return {}; } })();
+CLEAN.addCleanRules(RULES);
+/* team crests and competition logos found automatically (scripts/auto-logos.mjs → state/auto-logos.json) */
+const AUTO = (() => { try { return JSON.parse(fs.readFileSync(new URL('../state/auto-logos.json', import.meta.url), 'utf8')); } catch (e) { return { teams: [], comps: [] }; } })();
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DAYS = 10;
@@ -529,7 +534,17 @@ const NO_TEAMS = new Set(['golf', 'tennis', 'f1', 'motogp', 'wec', 'wrc', 'nasca
 const sameMatch = (a, b) => { const s = sides(a), o = sides(b); if (!s || !o) return false; return (sameTeam(s[0], o[0]) && sameTeam(s[1], o[1])) || (sameTeam(s[0], o[1]) && sameTeam(s[1], o[0])); };
 
 /* ---------- run ---------- */
-const SOURCES = { supersport, bein, nws, azam, startimes, canalplus, zap, azamtv, mlbApple, sport24, nbaIntl };   // dazn(): DAZN refuses servers outside Africa (403 on GitHub); the apps read its schedule on the device
+/* LiveSoccerTV competition pages: which channel shows each Uganda Premier League match (Sanyuka Prime / StarTimes) */
+async function livesoccertv() {
+  const events = [];
+  for (const [p, comp] of CLEAN.LST_PAGES) {
+    const r = await fetch(`https://www.livesoccertv.com/competitions/${p}/`, { headers: { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36', 'accept-language': 'en' } });
+    if (!r.ok) throw new Error(r.status + ' ' + p);
+    events.push(...CLEAN.parseLiveSoccerTV(await r.text(), comp).map((e) => ({ ...e, via: 'LiveSoccerTV' })));
+  }
+  return { events };
+}
+const SOURCES = { supersport, bein, nws, azam, startimes, canalplus, zap, azamtv, mlbApple, sport24, nbaIntl, livesoccertv };   // dazn(): DAZN refuses servers outside Africa (403 on GitHub); the apps read its schedule on the device
 const prevParts = read('state/parts.json', {});
 const parts = {}; const status = {};
 for (const [name, fn] of Object.entries(SOURCES)) {
@@ -549,10 +564,12 @@ for (const name of Object.keys(parts)) if (parts[name].events) parts[name].event
   return !(CLEAN.SHOW_RE && CLEAN.SHOW_RE.test(`${e.comp || ''} ${e.detail || ''}`) && !e.home);
 });
 const fx = (await fixtures()).events; log('fixtures', fx.length);
+/* short codes ("LEIN v SAL") take the full names of the same match listed by another guide */
+CLEAN.resolveCodes([].concat(...Object.values(parts).map((p) => p.events || []), fx));
 
 /* 1) live events from guides that mark live sport, merged by match */
 const events = [];
-for (const name of ['supersport', 'bein', 'azam', 'azamtv', 'nws', 'mlbApple', 'sport24', 'nbaIntl']) for (const e of (parts[name] || {}).events || []) {
+for (const name of ['supersport', 'bein', 'azam', 'azamtv', 'nws', 'mlbApple', 'sport24', 'nbaIntl', 'livesoccertv']) for (const e of (parts[name] || {}).events || []) {
   const t = +new Date(e.start);
   /* same match = same two teams within 4 h (guides disagree on kick-off by up to an hour), or same title within 45 min.
      Sources run in trust order, so the first (SuperSport / beIN) keeps its kick-off time. */
@@ -729,8 +746,9 @@ const feed = {
     { id: 'prime-video', name: 'Prime Video', kind: 'stream', providers: ['primevideo'], logos: { light: RAW + 'prime-video-on-light.png', dark: RAW + 'prime-video-on-dark.png' }, regions: ['south', 'mena'], countries: 'South Africa · North Africa · Middle East', url: 'https://www.primevideo.com' },
     { id: 'zuku-tv', name: 'Zuku', kind: 'tv', providers: ['zuku', 'espn', 'sportytv'], logos: { light: RAW + 'zuku-on-light.png', dark: RAW + 'zuku-on-dark.png' }, regions: ['east'], countries: 'Kenya · Uganda · Tanzania', url: 'https://zuku.co.ke' }].concat(manual.platforms || []),
   rights: OTA.rights.concat(manual.rights || []),
-  compLogos: OTA.compLogos.concat(manual.compLogos || []),
-  teams: OTA_TEAMS.concat(manual.teams || []),
+  compLogos: OTA.compLogos.concat(manual.compLogos || [], (AUTO.comps || []).map((c) => ({ comp: c.comp, logo: RAW + c.file }))),
+  teams: OTA_TEAMS.concat(manual.teams || [], (AUTO.teams || []).map((t) => ({ ...t, logo: RAW + t.file }))),
+  rules: RULES,
   rightsWatch: rw.watch
 };
 fs.mkdirSync(path.join(ROOT, 'state'), { recursive: true });
