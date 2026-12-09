@@ -647,6 +647,51 @@
    "file": "auto/football-auckland-city-fc.png",
    "source": "https://en.wikipedia.org/wiki/Auckland_City_FC",
    "image": "Auckland_City_Football_Club_logo.svg"
+  },
+  {
+   "key": "football:bayer-04-leverkusen",
+   "id": "auto-football-bayer-04-leverkusen",
+   "name": "Bayer 04 Leverkusen",
+   "sport": "football",
+   "aliases": [
+    "bayer-04-leverkusen"
+   ],
+   "comps": [
+    "UEFA Europa League"
+   ],
+   "file": "auto/football-bayer-04-leverkusen.png",
+   "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
+   "image": "Bayer_04_Leverkusen_logo.svg"
+  },
+  {
+   "key": "football:olympique-marseille",
+   "id": "auto-football-olympique-marseille",
+   "name": "Olympique Marseille",
+   "sport": "football",
+   "aliases": [
+    "olympique-marseille"
+   ],
+   "comps": [
+    "Ligue 1"
+   ],
+   "file": "auto/football-olympique-marseille.png",
+   "source": "https://en.wikipedia.org/wiki/Olympique_de_Marseille",
+   "image": "Olympique_de_Marseille_2026_logo.svg"
+  },
+  {
+   "key": "football:ca-osasuna",
+   "id": "auto-football-ca-osasuna",
+   "name": "CA Osasuna",
+   "sport": "football",
+   "aliases": [
+    "ca-osasuna"
+   ],
+   "comps": [
+    "LaLiga"
+   ],
+   "file": "auto/football-ca-osasuna.png",
+   "source": "https://en.wikipedia.org/wiki/CA_Osasuna",
+   "image": "CA_Osasuna_2024_crest.svg"
   }
  ],
  "comps": [
