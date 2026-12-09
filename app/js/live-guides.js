@@ -58,7 +58,7 @@
     SVN: 'Slovenia', SLO: 'Slovenia', SUI: 'Switzerland', NIR: 'Northern Ireland', UKR: 'Ukraine', ITA: 'Italy', SCO: 'Scotland', GEO: 'Georgia', ALB: 'Albania', MKD: 'North Macedonia', HUN: 'Hungary',
     POL: 'Poland', ARM: 'Armenia', BLR: 'Belarus', EST: 'Estonia', BUL: 'Bulgaria', FRA: 'France', FRO: 'Faroe Islands', AUT: 'Austria', IRL: 'Republic of Ireland', LIE: 'Liechtenstein',
     AZE: 'Azerbaijan', NZL: 'New Zealand', IND: 'India', AUS: 'Australia', BAN: 'Bangladesh', ARG: 'Argentina', JPN: 'Japan', FIJ: 'Fiji', IRE: 'Ireland', PAK: 'Pakistan', SRI: 'Sri Lanka', WIN: 'West Indies' };
-  const CLUB_LEAGUE = /^(li|le|la|lf|pl|premier league|serie a|ligue ?[12]|la ?liga|nba|bundesliga|ucl|uel|uecl|uyl|uefa|champions league|europa|efl|championship|urc|united rugby|gpr|premiership|betway|dfb|copa del rey|caf champions|caf confed)\b/i;   // club codes there: ANG = Angers, not Angola
+  const CLUB_LEAGUE = /^(li|le|la|lf|pl|premier league|serie a|ligue ?[12]|la ?liga|nba|bundesliga|ucl|uel|uecl|uyl|uefa|champions league|europa|efl|championship|urc|united rugby|gpr|premiership|betway|dfb|copa del rey|caf champions|caf confed|champions cup|challenge cup|epcr|investec|super rugby|currie cup|top 14|jrl|japan rugby)\b/i;   // club codes there: ANG = Angers, not Angola
   const expand = (d, c = '') => (CLUB_LEAGUE.test(c) ? d : d.replace(/\b([A-Z]{3})\b(?= v )|(?<= v )\b([A-Z]{3})\b/g, (x) => FIFA[x] || x)).replace(/^D(\d) M(\d)$/, 'Day $1 · Singles $2').replace(/^D(\d) Dbls (\d)$/, 'Day $1 · Doubles $2');
 
   /* ---------- SuperSport 10-day guide (supersport.com/tv-guide) ---------- */
@@ -216,8 +216,15 @@
     const m = / v(?:s\.?)? | @ /i.exec(e.detail || ''); return m ? [side(e.detail.slice(0, m.index), e.sport), side(e.detail.slice(m.index + m[0].length), e.sport)] : null; };
   const same = (a, b) => a === b || (!a.startsWith('id:') && !b.startsWith('id:') && a.length >= 4 && b.length >= 4 && (a.includes(b) || b.includes(a)));
   const teamKey = (e) => { const s = sides(e); return s ? e.sport + ':' + s.slice().sort().join('|') : null; };
+  /* the same two clubs in two competitions are two matches (UEFA Youth League Arsenal v Real Madrid at 15:55, Champions League at 22:55) */
+  const YOUTH = /\b(youth|u-?\d{2}|under[- ]\d{2}|women|womens|\(w\)|reserves|academy|2nd xi)\b/i;
+  const compBase = (c) => norm(String(c || '').split('·')[0]);
+  const GENERIC = /^(football|basketball|rugby|cricket|hockey|tennis|volleyball|handball|other|)$/;
+  const compOk = (a, b) => { if (YOUTH.test(a.comp || '') !== YOUTH.test(b.comp || '')) return false;
+    const x = compBase(a.comp), y = compBase(b.comp); if (x === y || GENERIC.test(x) || GENERIC.test(y)) return true;
+    return Math.abs(+new Date(a.start) - +new Date(b.start)) <= 3 * 3600e3; };
   const twinOf = (e, list) => { const s = sides(e); const t = +new Date(e.start);
-    return list.find((x) => x.sport === e.sport && Math.abs(+new Date(x.start) - t) < 4 * 864e5 && (() => { const o = sides(x);
+    return list.find((x) => x.sport === e.sport && compOk(x, e) && Math.abs(+new Date(x.start) - t) < 4 * 864e5 && (() => { const o = sides(x);
       return (same(s[0], o[0]) && same(s[1], o[1])) || (same(s[0], o[1]) && same(s[1], o[0])); })()); };
   A.plugins.register({
     id: 'dedupe', builtin: true, name: 'One listing per match', version: A.version,

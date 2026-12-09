@@ -45,6 +45,7 @@
 
   /* name / code fixes received over the air on an earlier run apply from the first paint */
   try { const r = A.store && A.store.get('cleanRules', null); if (r && A.addCleanRules) A.addCleanRules(r); } catch (e) { /* none yet */ }
+  try { const n = A.store && A.store.get('news', null); if (n && n.list) A.NEWS = n.list; } catch (e) { /* none yet */ }
   /* ---------- normalisation ---------- */
   A.normalizeEvent = (e, src) => {
     const ev = Object.assign({}, e);
@@ -162,6 +163,7 @@
           if (Array.isArray(j.rights)) rights.push(...j.rights);          // which broadcaster shows a competition (over the air)
           if (Array.isArray(j.compLogos)) logos.push(...j.compLogos);     // competition logos hosted on GitHub
           if (Array.isArray(j.teams)) teams.push(...j.teams);             // team crests added over the air
+          if (Array.isArray(j.news)) { A.NEWS = j.news; try { A.store.set('news', { at: Date.now(), list: j.news }); } catch (e) { /* full */ } }   // SuperSport / beIN articles
           if (j.rules && A.addCleanRules) { A.addCleanRules(j.rules); try { A.store.set('cleanRules', j.rules); } catch (e) { /* full */ } }   // name / code fixes sent over the air
           if (Array.isArray(j.assignments)) assigns.push(...j.assignments);   // over-the-air channel announcements
           if (url === A.LIVE_FEED) { liveOk = true; if (j.app) A.appUpdate(j.app); }

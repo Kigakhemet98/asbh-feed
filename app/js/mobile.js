@@ -12,10 +12,11 @@
   const mq = window.matchMedia('(max-width: 760px)');
   const isPhone = () => mq.matches || root.classList.contains('android');
   const TZ = 'Africa/Nairobi';
-  const M = Object.assign({ tab: 'home', day: null, sport: '', open: {}, favOnly: false, q: '', comp: '', team: '', channel: '', browse: 'leagues', sel: '' }, A.store.get('mobile', {}));
+  const M = Object.assign({ tab: 'home', day: null, sport: '', open: {}, favOnly: false, q: '', comp: '', team: '', channel: '', browse: 'leagues', sel: '', homeSport: '', sportTab: 'latest', newsLeague: '' }, A.store.get('mobile', {}));
   if (!['home', 'matches', 'live', 'browse', 'more'].includes(M.tab)) M.tab = 'home';
   M.q = ''; M.searching = false;
   const FAV = Object.assign({ teams: [], comps: [] }, A.store.get('fav', {}));
+  FAV.sports = FAV.sports || [];
   const save = () => { A.store.set('mobile', Object.assign({}, M, { day: null, sel: '', searching: false, q: '' })); A.store.set('fav', FAV); };
   const today = () => A.dayKey(A.now(), TZ);
   const dk = (e) => A.dayKey(new Date(e.start), TZ);
@@ -79,19 +80,26 @@
     bell: I('<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15zM10 20.5a2 2 0 0 0 4 0"/>'),
     plus: I('<path d="M12 5v14M5 12h14"/>'),
     check: I('<path d="m5 12.5 4.5 4.5L19 7.5"/>'),
+    shareAlt: I('<circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"/>'),
+    link: I('<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'),
+    news: I('<rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7 9h6M7 12.5h10M7 16h10"/><rect x="14.5" y="8" width="3" height="2.5" class="d"/>'),
     globe: I('<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 2.5 14.4 0 17M12 3.5c-2.5 2.6-2.5 14.4 0 17"/>')
   };
   const BRAND = '<svg class="m-brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#e10a17"/><path d="M24 18v28l23-14z" fill="#fff"/></svg>';
 
   /* ---------- data helpers ---------- */
   const base = () => A.data.events.filter((e) => A.matchesFilters(e, { date: true, sport: true, comp: true }));
-  const isFavEv = (e) => FAV.comps.indexOf(e.comp) >= 0 || [e.home, e.away].some((n) => n && FAV.teams.indexOf(n) >= 0);
+  /* a team is its name plus its sport: Real Madrid football ≠ Real Madrid basketball, Sharks rugby ≠ San Jose Sharks */
+  const tkey = (name, sport) => `${name}|${sport || 'football'}`;
+  const tsplit = (k) => { const i = String(k).lastIndexOf('|'); return i > 0 ? [k.slice(0, i), k.slice(i + 1)] : [k, '']; };
+  const isFavTeam = (n, sp) => FAV.teams.indexOf(tkey(n, sp)) >= 0;
+  const isFavEv = (e) => FAV.comps.indexOf(e.comp) >= 0 || (FAV.sports || []).indexOf(e.sport) >= 0 || [e.home, e.away].some((n) => n && isFavTeam(n, e.sport));
   const qMatch = (e) => `${e.comp} ${e.detail} ${e.channels.map((c) => A.channel(c).name).join(' ')}`.toLowerCase().indexOf(M.q.toLowerCase()) >= 0;
   function dayEvents() {
     const d = M.day || today();
     return base().filter((e) => (dk(e) === d || (d === today() && A.isLive(e, A.now()))) && (!M.sport || e.sport === M.sport)
       && (!M.favOnly || isFavEv(e)) && (!M.comp || e.comp === M.comp) && (!M.channel || e.channels.indexOf(M.channel) >= 0)
-      && (!M.team || [e.home, e.away].indexOf(M.team) >= 0))
+      && (!M.team || ([e.home, e.away].indexOf(M.team) >= 0 && (!M.teamSport || e.sport === M.teamSport))))
       .sort((a, b) => new Date(a.start) - new Date(b.start));
   }
   const upcoming = () => base().filter((e) => new Date(e.end) > A.now());
@@ -148,8 +156,13 @@
     return `<div class="m-bar${center ? ' center' : ''}"><div class="m-l">${left}</div><div class="m-title">${center ? title : `<h1>${E(title)}</h1>`}${sub ? `<small>${E(sub)}</small>` : ''}</div><div class="m-r">${right}</div></div>`;
   }
   const iconBtn = (act, icon, label, extra = '') => `<button class="m-ic" data-act="${act}" aria-label="${label}" title="${label}" ${extra}>${icon}</button>`;
+  /* favourites saved before 2.4.1 were names only: attach the sport from the schedule */
+  function migrateFav() { let ch = false;
+    FAV.teams = FAV.teams.map((k) => { if (String(k).includes('|')) return k; const e = A.data.events.find((x) => x.home === k || x.away === k); if (!e) return k; ch = true; return tkey(k, e.sport); });
+    if (ch) save(); }
   function draw() {
     if (isPhone()) syncTabLayer();
+    if (A.data && A.data.events && A.data.events.length) migrateFav();
     document.querySelectorAll('#m-nav button, #m-rail button').forEach((b) => b.classList.toggle('on', b.dataset.tab === M.tab));
     root.dataset.tab = M.tab;
     ({ home: drawHome, matches: drawMatches, live: drawLive, browse: drawBrowse, more: drawMore })[M.tab]();
@@ -194,8 +207,101 @@
       <span class="m-hc-txt"><b>${E(e.home && e.away ? `${e.home} v ${e.away}` : e.detail)}</b><small>${E(shortComp(e.comp))}${c0 ? ' · ' + E(A.channel(c0).name) : ''}</small></span></button>`;
   }
 
+  /* ---------- news (SuperSport and beIN SPORTS MENA, from the feed) ---------- */
+  const ago = (d) => { const m = Math.round((A.now() - new Date(d)) / 60000); if (m < 60) return `${Math.max(1, m)}m ago`; const h = Math.round(m / 60); if (h < 24) return `${h}h ago`;
+    const dd = Math.round(h / 24); return dd === 1 ? 'Yesterday' : new Date(d).toLocaleDateString('en-GB', { day: '2-digit', month: 'short', timeZone: TZ }); };
+  /* one card per story: the same article under two links (or in two sections) shows once */
+  const newsKey = (n) => A.slug(n.title || '').slice(0, 42);
+  const uniq = (list) => { const seen = new Set(); return list.filter((n) => { const k = newsKey(n); if (seen.has(k)) return false; seen.add(k); return true; }); };
+  const newsFor = (sport, league) => uniq((A.NEWS || []).filter((n) => (!sport || n.sport === sport) && (!league || n.league === league)));
+  const newsTag = (n) => `<span class="m-nw-tag"><b class="${n.source === 'SuperSport' ? 'ss' : 'bn'}">${E(n.source)}</b>${n.league ? ` · ${E(n.league)}` : n.sport ? ` · ${E(sportName(n.sport))}` : ''}</span>`;
+  const shareBtn = (n) => `<button class="m-ic sm m-nw-share" data-act="share" data-u="${E(n.url)}" data-t="${E(n.title)}" aria-label="Share">${ICON.shareAlt}</button>`;
+  function newsHero(n) {
+    return `<article class="m-nw hero"><button class="m-nw-link" data-golink="${E(n.url)}">${n.image ? `<span class="m-nw-img"><img loading="lazy" src="${E(n.image)}" alt="" onerror="this.parentNode.classList.add('none')">${n.video ? '<i class="m-nw-play"></i>' : ''}</span>` : ''}
+      <span class="m-nw-body">${newsTag(n)}<b class="m-nw-title">${E(n.title)}</b><small>${E(ago(n.date))}</small></span></button>${shareBtn(n)}</article>`;
+  }
+  function newsRow(n) {
+    return `<article class="m-nw row"><button class="m-nw-link" data-golink="${E(n.url)}">${n.image ? `<span class="m-nw-img"><img loading="lazy" src="${E(n.image)}" alt="" onerror="this.parentNode.classList.add('none')">${n.video ? '<i class="m-nw-play"></i>' : ''}</span>` : ''}
+      <span class="m-nw-body">${newsTag(n)}<b class="m-nw-title">${E(n.title)}</b><small>${E(ago(n.date))}</small></span></button>${shareBtn(n)}</article>`;
+  }
+  const newsBlock = (list, title, more) => list.length ? `<section class="m-sec"><div class="m-sh"><h2>${E(title)}</h2>${more || ''}</div><div class="m-card m-news">${newsHero(list[0])}${list.slice(1).map(newsRow).join('')}</div></section>` : '';
+  function shareSheet(url, title) {
+    const u = encodeURIComponent(url), t = encodeURIComponent(title);
+    const opt = (label, href, cls) => `<button class="m-share-opt ${cls}" data-golink="${E(href)}"><i></i><span>${label}</span></button>`;
+    sheet(`<h2 class="m-sh-title2">Share</h2><p class="m-share-t">${E(title)}</p><div class="m-share">
+      ${opt('WhatsApp', `https://wa.me/?text=${t}%20${u}`, 'wa')}${opt('X', `https://twitter.com/intent/tweet?url=${u}&text=${t}`, 'x')}
+      ${opt('Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`, 'fb')}${opt('Telegram', `https://t.me/share/url?url=${u}&text=${t}`, 'tg')}
+      <button class="m-share-opt copy" data-act="copylink" data-u="${E(url)}"><i>${ICON.link}</i><span>Copy link</span></button></div>`);
+  }
+  async function share(url, title) {
+    try { if (navigator.share && !root.classList.contains('android')) { await navigator.share({ title, url }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+    shareSheet(url, title);
+  }
+  function copyLink(u) {
+    const done = () => { if (A.toast) A.toast('Link copied'); closeSheet(); };
+    try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(u).then(done, () => fallback()); return; } } catch (e) { /* */ }
+    fallback(); function fallback() { const ta = document.createElement('textarea'); ta.value = u; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) { /* */ } ta.remove(); done(); }
+  }
+
+  /* ---------- sports picker + follow favourites (Sky Sports style, floating above the navigation bar) ---------- */
+  const sportsOnOffer = () => { const n = {}; upcoming().forEach((e) => (n[e.sport] = (n[e.sport] || 0) + 1)); (A.NEWS || []).forEach((x) => (n[x.sport] = (n[x.sport] || 0) + 0.01));
+    return A.SPORTS.filter((sp) => n[sp.id] && sp.id !== 'other').sort((a, b) => ((FAV.sports || []).includes(b.id) - (FAV.sports || []).includes(a.id)) || (n[b.id] - n[a.id])); };
+  function fabBar() {
+    const sp = M.homeSport ? A.sport(M.homeSport) : null;
+    return `<div id="m-fab"><button class="m-fabbtn ${sp ? 'on' : ''}" data-act="sportsmenu" aria-haspopup="menu">${sp ? E(sp.name) : 'Sports'}${ICON.down}</button><button class="m-fabbtn" data-act="follow">${ICON.plus}Follow favourites</button></div>`;
+  }
+  function sportsMenu() {
+    const list = sportsOnOffer();
+    sheet(`<h2 class="m-sh-title2">Sports</h2><div class="m-menu">
+      <button class="m-menu-it ${!M.homeSport ? 'on' : ''}" data-act="pick" data-s=""><span class="m-dot" style="--c:var(--md-primary)"></span><span>All sports</span></button>
+      ${list.map((sp) => `<div class="m-menu-row"><button class="m-menu-it ${M.homeSport === sp.id ? 'on' : ''}" data-act="pick" data-s="${sp.id}"><span class="m-dot" style="--c:${sp.color}"></span><span>${E(sp.name)}</span></button>${favBtn((FAV.sports || []).includes(sp.id), 'favsport', `data-s="${sp.id}"`)}</div>`).join('')}</div>`);
+  }
+  /* Follow your favourites: search + suggested sports, leagues and teams with + buttons */
+  function followScreen(q = '') {
+    const ev = upcoming(); const comps = {}; const teams = {};
+    ev.forEach((e) => { comps[e.comp] = (comps[e.comp] || 0) + 1; COMP_SPORT[e.comp] = e.sport; [e.home, e.away].forEach((x) => { if (x && A.teamLogo(x, 'light', e.sport)) { const k = tkey(x, e.sport); teams[k] = (teams[k] || 0) + 1; } }); });
+    const ql = q.toLowerCase(); const hit = (x) => !ql || x.toLowerCase().includes(ql);
+    const rowF = (lead, name, sub, on, act, data) => `<div class="m-fl-row"><span class="m-lead">${lead}</span><span class="m-li-t">${E(name)}<small>${E(sub)}</small></span><button class="m-fl-add ${on ? 'on' : ''}" data-act="${act}" ${data} aria-label="${on ? 'Unfollow' : 'Follow'}">${on ? ICON.check : ICON.plus}</button></div>`;
+    const sp = sportsOnOffer().filter((x) => hit(x.name)).slice(0, q ? 20 : 6).map((x) => rowF(`<span class="m-dot big" style="--c:${x.color}"></span>`, x.name, 'Sport', (FAV.sports || []).includes(x.id), 'favsport', `data-s="${x.id}"`));
+    const lg = Object.keys(comps).filter(hit).sort((a, b) => comps[b] - comps[a]).slice(0, q ? 40 : 10).map((c) => rowF(compLogo(c, 30), shortComp(c), sportName(COMP_SPORT[c]), FAV.comps.includes(c), 'favcomp', `data-c="${E(c)}"`));
+    const tm = Object.keys(teams).filter((k) => hit(tsplit(k)[0])).sort((a, b) => teams[b] - teams[a]).slice(0, q ? 60 : 14).map((k) => { const [x, s2] = tsplit(k); return rowF(A.crest(x, 30, s2), x, sportName(s2), FAV.teams.includes(k), 'favteam', `data-t="${E(x)}" data-s="${E(s2)}"`); });
+    const body = `<div class="m-fl-list">${sp.join('')}${lg.join('')}${tm.join('')}${!sp.length && !lg.length && !tm.length ? '<p class="m-hint">Nothing found.</p>' : ''}</div>`;
+    const s0 = document.getElementById('m-sheet');
+    if (s0 && !s0.hidden && s0.querySelector('#m-flq')) { s0.querySelector('.m-fl-list').outerHTML = body; return; }
+    sheet(`<div class="m-fl"><h2 class="m-sh-title2">Follow your favourites</h2><p class="m-hint0">Add your favourites to Home and see more of what matters to you.</p>
+      <div class="m-search inset">${ICON.search}<input id="m-flq" type="search" placeholder="Search for a team, competition or sport" autocomplete="off"></div>
+      <h3 class="m-sh-h">Suggested</h3>${body}<button class="m-btn wide" data-act="closesheet">Continue</button></div>`, 'full');
+  }
+
+  /* ---------- a sport's page (Sky: FOOTBALL · Latest · Scores & Fixtures) ---------- */
+  function drawSport() {
+    const sp = A.sport(M.homeSport) || { name: M.homeSport };
+    const on = (FAV.sports || []).includes(M.homeSport);
+    document.getElementById('m-top').innerHTML = bar(sp.name.toUpperCase(), { left: iconBtn('pick', ICON.back, 'All sports', 'data-s=""'),
+      right: `<button class="m-btn ${on ? 'tonal' : ''} sm" data-act="favsport" data-s="${E(M.homeSport)}">${on ? ICON.check + 'Following' : ICON.plus + 'Follow'}</button>` });
+    document.getElementById('m-sub').innerHTML = `<div class="m-tabs" role="tablist">${[['latest', 'Latest'], ['fixtures', 'Scores & Fixtures'], ['leagues', 'Leagues']].map(([k, l]) => `<button class="m-tab ${M.sportTab === k ? 'on' : ''}" data-act="sporttab" data-v="${k}">${l}</button>`).join('')}</div>`;
+    const ev = upcoming().filter((e) => e.sport === M.homeSport);
+    let html = '';
+    if (M.sportTab === 'fixtures') {
+      const g = groupByComp(ev.filter((e) => +new Date(e.start) - +A.now() < 4 * 864e5));
+      html = g.size ? `<div class="m-cards">${rankGroups(g).map(([k, l]) => compCard(k, l, { collapsible: false, day: true })).join('')}</div>` : `<div class="m-empty">${ICON.tv}<p>Nothing scheduled in the next few days.</p></div>`;
+    } else if (M.sportTab === 'leagues') {
+      const n = {}; ev.forEach((e) => (n[e.comp] = (n[e.comp] || 0) + 1));
+      html = `<div class="m-cards"><section class="m-card m-list">${Object.keys(n).sort((a, b) => n[b] - n[a]).map((c) => `<div class="m-li-wrap">${listItem(compLogo(c, 32), shortComp(c), 'gocomp', `data-c="${E(c)}"`, `${n[c]} upcoming`, '')}${favBtn(FAV.comps.includes(c), 'favcomp', `data-c="${E(c)}"`)}</div>`).join('') || '<p class="m-hint">No leagues on TV this week.</p>'}</section></div>`;
+    } else {
+      const leagues = [...new Set(newsFor(M.homeSport).map((n) => n.league).filter(Boolean))];
+      const nw = newsFor(M.homeSport, M.newsLeague);
+      const live = ev.filter((e) => +new Date(e.start) - +A.now() < 10 * 3600e3).sort((a, b) => (A.isLive(b, A.now()) - A.isLive(a, A.now())) || (new Date(a.start) - new Date(b.start))).slice(0, 10);
+      html = (live.length ? `<section class="m-sec"><div class="m-sh"><h2>Live &amp; upcoming</h2><button class="m-link" data-act="sporttab" data-v="fixtures">All fixtures${ICON.right}</button></div><div class="m-rail-x">${live.map(heroCard).join('')}</div></section>` : '')
+        + (leagues.length > 1 ? `<div class="m-rail-x chips m-nwchips"><button class="m-fchip ${!M.newsLeague ? 'sel' : ''}" data-act="newsleague" data-v="">All news</button>${leagues.map((l) => `<button class="m-fchip ${M.newsLeague === l ? 'sel' : ''}" data-act="newsleague" data-v="${E(l)}">${compLogo(l, 20)}<span>${E(l)}</span></button>`).join('')}</div>` : '')
+        + (nw.length ? newsBlock(nw.slice(0, 30), M.newsLeague || 'Latest news') : `<div class="m-empty">${ICON.news}<p>No ${E(sp.name.toLowerCase())} news yet.</p></div>`);
+    }
+    document.getElementById('m-main').innerHTML = html + fabBar();
+  }
+
   /* ---------- Home ---------- */
   function drawHome() {
+    if (M.homeSport) { drawSport(); return; }
     document.getElementById('m-top').innerHTML = bar(`<span class="m-wordmark">${BRAND}<span><b>Sports</b> Hub</span></span>`, { center: true,
       left: iconBtn('favonly', M.favOnly ? ICON.starOn : ICON.star, 'Favourites only'), right: iconBtn('search', ICON.search, 'Search') });
     document.getElementById('m-sub').innerHTML = '';
@@ -206,9 +312,13 @@
     let html = '';
     html += `<section class="m-sec"><div class="m-sh"><h2>Live &amp; upcoming</h2><button class="m-link" data-act="tab" data-t="live">See all${ICON.right}</button></div>
       ${soon.length ? `<div class="m-rail-x">${soon.map(heroCard).join('')}</div>` : '<p class="m-hint">Nothing on air in the next few hours.</p>'}</section>`;
+    const favSp = FAV.sports || [];
+    const top = uniq(A.NEWS || []).filter((n) => !favSp.length || favSp.includes(n.sport) || isFavEv({ comp: n.league, sport: n.sport }));
+    html += newsBlock((top.length >= 3 ? top : uniq(A.NEWS || [])).slice(0, 6), 'Top stories');
+    const shown = new Set((top.length >= 3 ? top : uniq(A.NEWS || [])).slice(0, 6).map(newsKey));
     /* favourites (Sky: "+ Follow favourites") */
     const favItems = FAV.comps.map((c) => `<button class="m-fchip" data-act="gocomp" data-c="${E(c)}">${compLogo(c, 22)}<span>${E(shortComp(c))}</span></button>`)
-      .concat(FAV.teams.map((x) => `<button class="m-fchip" data-act="goteam" data-t="${E(x)}">${A.crest(x, 22)}<span>${E(x)}</span></button>`)).join('');
+      .concat(FAV.teams.map((k) => { const [x, sp] = tsplit(k); return `<button class="m-fchip" data-act="goteam" data-t="${E(x)}" data-s="${E(sp)}">${A.crest(x, 22, sp)}<span>${E(x)}</span></button>`; })).join('');
     html += `<section class="m-sec"><div class="m-sh"><h2>Your favourites</h2></div>${favItems ? `<div class="m-rail-x chips">${favItems}<button class="m-fchip add" data-act="browse" data-b="leagues">${ICON.plus}<span>Follow more</span></button></div>`
       : `<div class="m-card m-follow"><span class="m-follow-ic">${ICON.trophy}${ICON.shirt}${ICON.tv}</span><p>Follow leagues and teams to see their matches first.</p><button class="m-btn tonal" data-act="browse" data-b="leagues">${ICON.plus}Follow favourites</button></div>`}</section>`;
     /* today's competitions */
@@ -216,7 +326,11 @@
     const order = rankGroups(groupByComp(todays)).slice(0, 8);
     html += `<section class="m-sec"><div class="m-sh"><h2>Today</h2><button class="m-link" data-act="tab" data-t="matches">All matches${ICON.right}</button></div>
       <div class="m-cards">${order.length ? order.map(([k, l]) => compCard(k, l, { limit: 4, collapsible: false })).join('') : '<p class="m-hint">No more broadcasts today.</p>'}</div></section>`;
-    document.getElementById('m-main').innerHTML = html;
+    /* more news by sport, after the day's matches (Sky: one block per sport) */
+    const bySport = {}; uniq(A.NEWS || []).filter((n) => !shown.has(newsKey(n))).forEach((n) => { (bySport[n.sport] = bySport[n.sport] || []).push(n); });
+    Object.keys(bySport).sort((a, b) => (favSp.includes(b) - favSp.includes(a)) || bySport[b].length - bySport[a].length).slice(0, 4)
+      .forEach((sp) => { html += newsBlock(bySport[sp].slice(0, 4), sportName(sp), `<button class="m-link" data-act="pick" data-s="${E(sp)}">More${ICON.right}</button>`); });
+    document.getElementById('m-main').innerHTML = html + fabBar();
   }
 
   /* ---------- Matches (Sky Sports "Scores") ---------- */
@@ -291,9 +405,9 @@
     document.getElementById('m-main').innerHTML = `<div class="m-cards">${html}</div>`;
   }
   function browseTeams() {
-    const ev = upcoming(); const n = {}; const sp = {};
-    ev.forEach((e) => [e.home, e.away].forEach((x) => { if (x && A.teamLogo(x, 'light', e.sport)) { n[x] = (n[x] || 0) + 1; sp[x] = e.sport; } }));
-    const item = (x) => `<div class="m-li-wrap">${listItem(A.crest(x, 32, sp[x]), x, 'goteam', `data-t="${E(x)}"`, n[x] ? `${n[x]} upcoming · ${sportName(sp[x] || 'football')}` : 'nothing scheduled', '')}${favBtn(FAV.teams.indexOf(x) >= 0, 'favteam', `data-t="${E(x)}"`)}</div>`;
+    const ev = upcoming(); const n = {};
+    ev.forEach((e) => [e.home, e.away].forEach((x) => { if (x && A.teamLogo(x, 'light', e.sport)) { const k = tkey(x, e.sport); n[k] = (n[k] || 0) + 1; } }));
+    const item = (k) => { const [x, sp] = tsplit(k); return `<div class="m-li-wrap">${listItem(A.crest(x, 32, sp), x, 'goteam', `data-t="${E(x)}" data-s="${E(sp)}"`, `${n[k] ? n[k] + ' upcoming · ' : ''}${sportName(sp || 'football')}`, '')}${favBtn(FAV.teams.indexOf(k) >= 0, 'favteam', `data-t="${E(x)}" data-s="${E(sp)}"`)}</div>`; };
     const pop = Object.keys(n).sort((a, b) => n[b] - n[a] || a.localeCompare(b)).slice(0, 150);
     document.getElementById('m-main').innerHTML = `<div class="m-cards">${FAV.teams.length ? `<section class="m-card m-list"><h3 class="m-ch">Following</h3>${FAV.teams.map(item).join('')}</section>` : ''}
       <section class="m-card m-list"><h3 class="m-ch">On TV this week</h3>${pop.map(item).join('') || '<p class="m-hint">No teams listed yet.</p>'}</section></div>`;
@@ -323,7 +437,7 @@
     const nf = FAV.comps.length + FAV.teams.length;
     document.getElementById('m-main').innerHTML = `<div class="m-cards narrow">
       <section class="m-card m-following"><h3 class="m-ch">Following</h3>
-        ${nf ? `<div class="m-rail-x chips">${FAV.comps.map((c) => `<button class="m-fchip" data-act="gocomp" data-c="${E(c)}">${compLogo(c, 22)}<span>${E(shortComp(c))}</span></button>`).join('')}${FAV.teams.map((x) => `<button class="m-fchip" data-act="goteam" data-t="${E(x)}">${A.crest(x, 22)}<span>${E(x)}</span></button>`).join('')}</div>`
+        ${nf ? `<div class="m-rail-x chips">${FAV.comps.map((c) => `<button class="m-fchip" data-act="gocomp" data-c="${E(c)}">${compLogo(c, 22)}<span>${E(shortComp(c))}</span></button>`).join('')}${FAV.teams.map((k) => { const [x, sp] = tsplit(k); return `<button class="m-fchip" data-act="goteam" data-t="${E(x)}" data-s="${E(sp)}">${A.crest(x, 22, sp)}<span>${E(x)}</span></button>`; }).join('')}</div>`
           : `<div class="m-follow"><span class="m-follow-ic">${ICON.trophy}${ICON.shirt}${ICON.tv}</span><p>You're not following anything yet</p></div>`}
         <button class="m-btn text" data-act="browse" data-b="leagues">${nf ? 'Manage' : 'Get started'}</button></section>
       <section class="m-card m-list"><h3 class="m-ch">Appearance</h3>
@@ -367,8 +481,8 @@
       <div class="m-sh-acts">
         <button class="m-btn" data-act="exportmatch" data-id="${E(e.id)}">${ICON.share}Export poster</button>
         <button class="m-btn outline" data-act="favcomp" data-c="${E(e.comp)}">${FAV.comps.indexOf(e.comp) >= 0 ? ICON.starOn + 'Following league' : ICON.star + 'Follow league'}</button>
-        ${e.home ? `<button class="m-btn outline" data-act="favteam" data-t="${E(e.home)}">${FAV.teams.indexOf(e.home) >= 0 ? ICON.starOn : ICON.star}${E(e.home)}</button>` : ''}
-        ${e.away ? `<button class="m-btn outline" data-act="favteam" data-t="${E(e.away)}">${FAV.teams.indexOf(e.away) >= 0 ? ICON.starOn : ICON.star}${E(e.away)}</button>` : ''}
+        ${e.home ? `<button class="m-btn outline" data-act="favteam" data-t="${E(e.home)}" data-s="${E(e.sport)}">${isFavTeam(e.home, e.sport) ? ICON.starOn : ICON.star}${E(e.home)}</button>` : ''}
+        ${e.away ? `<button class="m-btn outline" data-act="favteam" data-t="${E(e.away)}" data-s="${E(e.sport)}">${isFavTeam(e.away, e.sport) ? ICON.starOn : ICON.star}${E(e.away)}</button>` : ''}
         ${A.orderOfPlay && A.orderOfPlay(e) ? `<a class="m-btn outline" href="${E(A.orderOfPlay(e))}" target="_blank" rel="noopener">Order of play</a>` : ''}
       </div>`;
   }
@@ -394,9 +508,9 @@
   /* Android back button / browser back: every sheet, dialog and non-home tab is one history step */
   let skipPop = 0; const layer = () => history.pushState({ asbh: Date.now() }, '');
   const unlayer = () => { skipPop++; history.back(); };
-  let sheetLayer = false, tabLayer = false;
+  let sheetLayer = false, tabLayer = false, sportLayer = false;
   const syncTabLayer = () => { if (M.tab !== 'home' && !tabLayer) { layer(); tabLayer = true; } else if (M.tab === 'home' && tabLayer) { tabLayer = false; unlayer(); } };
-  function sheet(html) { const s = document.getElementById('m-sheet'); s.querySelector('.m-sheet-in').innerHTML = `<div class="m-grab"></div><button class="m-ic sm m-sheet-x" data-act="closesheet" aria-label="Close">${ICON.close}</button>${html}`;
+  function sheet(html, kind) { const s = document.getElementById('m-sheet'); s.classList.toggle('full', kind === 'full'); s.querySelector('.m-sheet-in').innerHTML = `<div class="m-grab"></div><button class="m-ic sm m-sheet-x" data-act="closesheet" aria-label="Close">${ICON.close}</button>${html}`;
     if (s.hidden && !sheetLayer) { layer(); sheetLayer = true; }
     s.hidden = false; requestAnimationFrame(() => s.classList.add('show')); }
   function closeSheet(fromBack) { const s = document.getElementById('m-sheet'); if (!s || s.hidden) return;
@@ -419,6 +533,7 @@
   /* ---------- events ---------- */
   let qTimer = 0;
   function onInput(ev) {
+    if (ev.target.id === 'm-flq') { clearTimeout(qTimer); const v = ev.target.value; qTimer = setTimeout(() => followScreen(v), 150); return; }
     if (ev.target.id !== 'm-q') return;
     clearTimeout(qTimer); qTimer = setTimeout(() => { M.q = ev.target.value.trim(); if (M.tab !== 'matches') M.tab = 'matches';
       const pos = ev.target.selectionStart; drawMatches(); const i = document.getElementById('m-q'); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (e) { /* */ } } }, 180);
@@ -434,7 +549,7 @@
     if (a === 'sport') { M.sport = b.dataset.s; draw(); return; }
     if (a === 'toggle') { M.open[b.dataset.k] = !(M.open[b.dataset.k] !== false); draw(); return; }
     if (a === 'favonly') { M.favOnly = !M.favOnly; draw(); return; }
-    if (a === 'clear') { M[b.dataset.k] = ''; draw(); return; }
+    if (a === 'clear') { M[b.dataset.k] = ''; if (b.dataset.k === 'team') M.teamSport = ''; draw(); return; }
     if (a === 'search') { M.tab = 'matches'; M.searching = true; draw(); const i = document.getElementById('m-q'); if (i) i.focus(); return; }
     if (a === 'endsearch') { M.searching = false; M.q = ''; draw(); return; }
     if (a === 'clearq') { M.q = ''; draw(); const i = document.getElementById('m-q'); if (i) i.focus(); return; }
@@ -444,14 +559,23 @@
     if (a === 'remind') { const e = A.data.events.find((x) => x.id === b.dataset.id); if (!e) return; if (A.reminderFor(e)) { A.cancelReminder(e); refreshMatch(e.id); } else A.openReminder(e); return; }
     if (a === 'calsheet') { const e = A.data.events.find((x) => x.id === b.dataset.id); if (e) A.openCalendar(e); return; }
     if (a === 'favcomp') { const c = b.dataset.c; const i = FAV.comps.indexOf(c); i >= 0 ? FAV.comps.splice(i, 1) : FAV.comps.push(c); save(); refreshAfterFav(b); return; }
-    if (a === 'favteam') { const x = b.dataset.t; const i = FAV.teams.indexOf(x); i >= 0 ? FAV.teams.splice(i, 1) : FAV.teams.push(x); save(); refreshAfterFav(b); return; }
+    if (a === 'favteam') { const x = tkey(b.dataset.t, b.dataset.s); const i = FAV.teams.indexOf(x); i >= 0 ? FAV.teams.splice(i, 1) : FAV.teams.push(x); save(); refreshAfterFav(b); return; }
     if (a === 'lgfold') { M.lgOpen = M.lgOpen || {}; M.lgOpen[b.dataset.s] = !M.lgOpen[b.dataset.s]; save(); draw(); return; }
     if (a === 'chfold') { M.chOpen = M.chOpen || {}; const id = b.dataset.p; const was = b.parentNode.classList.contains('open'); M.chOpen[id] = !was; save(); draw(); return; }
     if (a === 'browse') { M.browse = b.dataset.b || 'leagues'; M.tab = 'browse'; closeSheet(); draw(); window.scrollTo(0, 0); return; }
     if (a === 'gocomp') { M.comp = b.dataset.c; M.team = M.channel = ''; M.tab = 'matches'; M.searching = false; M.q = ''; M.day = nextDay((e) => e.comp === M.comp); closeSheet(); draw(); window.scrollTo(0, 0); return; }
-    if (a === 'goteam') { M.team = b.dataset.t; M.comp = M.channel = ''; M.tab = 'matches'; M.searching = false; M.q = ''; M.day = nextDay((e) => [e.home, e.away].indexOf(M.team) >= 0); closeSheet(); draw(); window.scrollTo(0, 0); return; }
+    if (a === 'goteam') { M.team = b.dataset.t; M.teamSport = b.dataset.s || ''; M.comp = M.channel = ''; M.tab = 'matches'; M.searching = false; M.q = ''; M.day = nextDay((e) => [e.home, e.away].indexOf(M.team) >= 0 && (!M.teamSport || e.sport === M.teamSport)); closeSheet(); draw(); window.scrollTo(0, 0); return; }
     if (a === 'gochannel') { M.channel = b.dataset.c; M.comp = M.team = ''; M.tab = 'matches'; M.day = nextDay((e) => e.channels.indexOf(M.channel) >= 0); draw(); window.scrollTo(0, 0); return; }
     if (a === 'theme') { A.setTheme(b.dataset.v); return; }
+    if (a === 'sportsmenu') { sportsMenu(); return; }
+    if (a === 'pick') { if (b.dataset.s && !sportLayer) { layer(); sportLayer = true; } else if (!b.dataset.s && sportLayer) { sportLayer = false; unlayer(); } M.homeSport = b.dataset.s || ''; M.sportTab = 'latest'; M.newsLeague = ''; M.tab = 'home'; closeSheet(); draw(); window.scrollTo(0, 0); return; }
+    if (a === 'sporttab') { M.sportTab = b.dataset.v; draw(); window.scrollTo(0, 0); return; }
+    if (a === 'newsleague') { M.newsLeague = b.dataset.v; draw(); return; }
+    if (a === 'favsport') { FAV.sports = FAV.sports || []; const x = b.dataset.s; const i = FAV.sports.indexOf(x); i >= 0 ? FAV.sports.splice(i, 1) : FAV.sports.push(x); save();
+      const sh = document.getElementById('m-sheet'); if (sh && !sh.hidden && sh.querySelector('#m-flq')) followScreen(sh.querySelector('#m-flq').value); else if (sh && !sh.hidden && sh.querySelector('.m-menu')) sportsMenu(); else draw(); return; }
+    if (a === 'follow') { followScreen(); return; }
+    if (a === 'share') { share(b.dataset.u, b.dataset.t); return; }
+    if (a === 'copylink') { copyLink(b.dataset.u); return; }
     if (a === 'export') { A.openExport(); return; }
     if (a === 'filters') { filtersSheet(); return; }
     if (a === 'settings') { A.openSettings(); return; }
@@ -460,6 +584,7 @@
   }
   function refreshMatch(id) { if (size === 'expanded') drawDetail(); else openMatch(id); }
   function refreshAfterFav(b) {
+    const fq = document.getElementById('m-flq'); if (fq && b.closest('#m-sheet')) { followScreen(fq.value); return; }
     const inSheet = b.closest('#m-sheet'); const inPane = b.closest('#m-detail');
     if (inSheet) { const id = (inSheet.querySelector('[data-act=exportmatch]') || {}).dataset; if (id && id.id) openMatch(id.id); else draw(); }
     else if (inPane) drawDetail(); else draw();
@@ -474,6 +599,7 @@
     const d = [...dlgLayers].pop(); if (d) { d.__byBack = true; d.close(); return; }
     const s = document.getElementById('m-sheet'); if (s && !s.hidden) { closeSheet(true); return; }
     if (M.searching) { M.searching = false; M.q = ''; }
+    if (M.tab === 'home' && M.homeSport) { sportLayer = false; M.homeSport = ''; draw(); window.scrollTo(0, 0); return; }
     if (M.tab !== 'home') { tabLayer = false; M.tab = 'home'; draw(); window.scrollTo(0, 0); }
   });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && isPhone()) { const s = document.getElementById('m-sheet'); if (s && !s.hidden) closeSheet(); else if (M.searching) { M.searching = false; M.q = ''; draw(); } } });

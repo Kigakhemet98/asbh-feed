@@ -1177,7 +1177,7 @@
     {"id": "rugby-dragons-rfc", "name": "Dragons RFC", "comps": ["United Rugby Championship"], "sport": "rugby", "logo": "logos/teams/rugby/rugby-dragons-rfc.png", "aliases": ["dragons", "dragons-rfc"]},
     {"id": "rugby-lions", "name": "Lions", "comps": ["United Rugby Championship"], "sport": "rugby", "logo": "logos/teams/rugby/rugby-lions.png", "aliases": ["10bet-lions", "emirates-lions", "golden-lions", "lions"]},
     {"id": "rugby-leinster-rugby", "name": "Leinster Rugby", "comps": ["United Rugby Championship"], "sport": "rugby", "logo": "logos/teams/rugby/rugby-leinster-rugby.png", "aliases": ["leinster", "leinster-rugby"]},
-    {"id": "rugby-hollywoodbets-sharks", "name": "Hollywoodbets Sharks", "comps": ["United Rugby Championship"], "sport": "rugby", "logo": "logos/teams/rugby/rugby-hollywoodbets-sharks.png", "aliases": ["hollywoodbets-sharks", "sharks"]},
+    {"id": "rugby-hollywoodbets-sharks", "name": "Sharks", "comps": ["United Rugby Championship", "Champions Cup", "EPCR Challenge Cup", "Currie Cup"], "sport": "rugby", "logo": "logos/teams/rugby/rugby-hollywoodbets-sharks.png", "aliases": ["hollywoodbets-sharks", "sharks"]},
     {"id": "rugby-ospreys", "name": "Ospreys", "comps": ["United Rugby Championship"], "sport": "rugby", "logo": "logos/teams/rugby/rugby-ospreys.png", "aliases": ["ospreys"]},
     {"id": "rugby-munster-rugby", "name": "Munster Rugby", "comps": ["United Rugby Championship"], "sport": "rugby", "logo": "logos/teams/rugby/rugby-munster-rugby.png", "aliases": ["munster", "munster-rugby"]},
     {"id": "rugby-glasgow-warriors", "name": "Glasgow Warriors", "comps": ["United Rugby Championship"], "sport": "rugby", "logo": "logos/teams/rugby/rugby-glasgow-warriors.png", "aliases": ["glasgow", "glasgow-warriors"]},
