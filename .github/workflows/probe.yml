@@ -9,6 +9,12 @@ jobs:
     steps:
       - run: |
           curl -sSL -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' -H 'accept-language: en' -o page.html -w '%{http_code}\n' "${{ inputs.url }}" || true
-          ls -la page.html; head -c 400 page.html
+          ls -la page.html
+          python3 - <<'PY'
+          import re
+          h=open('page.html',encoding='utf-8',errors='ignore').read()
+          i=h.find('/match/')
+          print(h[max(0,i-3000):i+9000])
+          PY
       - uses: actions/upload-artifact@v4
         with: { name: page, path: page.html }
