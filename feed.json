@@ -6,77 +6,77 @@
   "notes": "Clubs are no longer matched to the wrong continent (Europa League \"SUN\" is Sunderland, not Mamelodi Sundowns)."
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-09T20:10:41.061Z",
+ "updated": "2026-12-09T20:22:43.592Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
-   "count": 353,
-   "at": "2026-12-09T20:05:10.012Z"
+   "count": 355,
+   "at": "2026-12-09T20:17:00.590Z"
   },
   "bein": {
    "ok": true,
    "count": 125,
-   "at": "2026-12-09T20:05:12.464Z"
+   "at": "2026-12-09T20:17:02.665Z"
   },
   "nws": {
    "ok": true,
    "count": 25,
-   "at": "2026-12-09T20:05:15.326Z"
+   "at": "2026-12-09T20:17:05.220Z"
   },
   "azam": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T20:05:25.662Z"
+   "at": "2026-12-09T20:17:21.536Z"
   },
   "startimes": {
    "ok": true,
    "count": 5,
-   "at": "2026-12-09T20:09:19.736Z"
+   "at": "2026-12-09T20:21:17.485Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-09T20:09:33.481Z"
+   "at": "2026-12-09T20:21:31.256Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-09T20:09:33.565Z"
+   "at": "2026-12-09T20:21:31.334Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-09T20:09:41.445Z"
+   "at": "2026-12-09T20:21:38.172Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T20:09:41.617Z"
+   "at": "2026-12-09T20:21:38.336Z"
   },
   "sport24": {
    "ok": true,
    "count": 66,
-   "at": "2026-12-09T20:10:15.800Z"
+   "at": "2026-12-09T20:22:17.827Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-09T20:10:15.911Z"
+   "at": "2026-12-09T20:22:17.898Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 2,
-   "at": "2026-12-09T20:10:16.423Z"
+   "at": "2026-12-09T20:22:18.333Z"
   },
   "ssMedia": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T20:10:36.333Z"
+   "at": "2026-12-09T20:22:38.325Z"
   }
  },
  "assignments": [
@@ -137,6 +137,20 @@
   }
  ],
  "events": [
+  {
+   "start": "2026-12-09T16:55:00.000Z",
+   "end": "2026-12-09T19:00:00.000Z",
+   "sport": "football",
+   "comp": "FIC",
+   "detail": "Palmeiras v Toluca FC",
+   "channels": [
+    "ss-kickoff"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Palmeiras",
+   "away": "Toluca FC"
+  },
   {
    "start": "2026-12-09T17:25:00.000Z",
    "end": "2026-12-09T19:30:00.000Z",
@@ -226,7 +240,7 @@
   },
   {
    "start": "2026-12-09T19:52:00.000Z",
-   "end": "2026-12-09T22:00:00.000Z",
+   "end": "2026-12-09T21:56:00.000Z",
    "sport": "football",
    "comp": "EFL",
    "detail": "Southampton vs Burnley",
@@ -1344,7 +1358,7 @@
   },
   {
    "start": "2026-12-11T01:15:00.000Z",
-   "end": "2026-12-11T04:20:00.000Z",
+   "end": "2026-12-11T04:15:00.000Z",
    "sport": "nfl",
    "comp": "NFL",
    "detail": "Vikings @ Patriots",
@@ -1618,20 +1632,8 @@
    "away": "New Zealand"
   },
   {
-   "start": "2026-12-11T14:00:00.000Z",
-   "end": "2026-12-11T20:00:00.000Z",
-   "sport": "mma",
-   "comp": "PFL MENA",
-   "detail": "Welterweight Bout: Abdel",
-   "channels": [
-    "ss-maximo-1"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
    "start": "2026-12-11T14:35:00.000Z",
-   "end": "2026-12-11T16:45:00.000Z",
+   "end": "2026-12-11T16:46:00.000Z",
    "sport": "football",
    "comp": "Saudi Pro League",
    "detail": "Al Kholood vs Al Hilal",
@@ -1679,7 +1681,8 @@
    "detail": "Zouad v Diani",
    "channels": [
     "ss-grandstand",
-    "ss-action"
+    "ss-action",
+    "ss-maximo-1"
    ],
    "status": "L",
    "via": "SuperSport guide",
@@ -1768,7 +1771,7 @@
   },
   {
    "start": "2026-12-11T16:56:00.000Z",
-   "end": "2026-12-11T19:00:00.000Z",
+   "end": "2026-12-11T18:56:00.000Z",
    "sport": "football",
    "comp": "TSL",
    "detail": "Çorum vs Amed",
@@ -1797,7 +1800,7 @@
   },
   {
    "start": "2026-12-11T17:15:00.000Z",
-   "end": "2026-12-11T19:25:00.000Z",
+   "end": "2026-12-11T19:26:00.000Z",
    "sport": "football",
    "comp": "Saudi Pro League",
    "detail": "Al Ittihad vs Al Ahli",
@@ -2098,7 +2101,7 @@
   },
   {
    "start": "2026-12-12T02:54:00.000Z",
-   "end": "2026-12-12T04:00:00.000Z",
+   "end": "2026-12-12T05:00:00.000Z",
    "sport": "rugby",
    "comp": "Japan Rugby League One",
    "detail": "Kobe Steelers vs Verblitz",
@@ -2460,7 +2463,6 @@
    "detail": "Ipswich Town v Newcastle United",
    "channels": [
     "ss-action",
-    "ss-maximo-1",
     "bein-5"
    ],
    "status": "L",
@@ -2543,15 +2545,16 @@
    "end": "2026-12-12T18:15:00.000Z",
    "sport": "football",
    "comp": "Ligue 1",
-   "detail": "Paris Saint-Germain v Paris FC",
+   "detail": "Paris Saint-Germain v Paris Saint-Germain",
    "channels": [
     "ss-laliga",
+    "ss-maximo-1",
     "bein-3"
    ],
    "status": "L",
    "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Paris Saint-Germain",
-   "away": "Paris FC"
+   "away": "Paris Saint-Germain"
   },
   {
    "start": "2026-12-12T16:30:00.000Z",
@@ -2660,7 +2663,6 @@
    "channels": [
     "ss-swahili",
     "ss-premier-league",
-    "ss-maximo-1",
     "ss-maximo-2",
     "bein-4k",
     "bein-1",
@@ -4639,6 +4641,20 @@
    "away": "Orlando Pirates"
   },
   {
+   "start": "2026-12-16T15:00:00.000Z",
+   "end": "2026-12-16T19:00:00.000Z",
+   "sport": "boxing",
+   "comp": "Boxing",
+   "detail": "Karriem v Mbambo",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Karriem",
+   "away": "Mbambo"
+  },
+  {
    "start": "2026-12-16T15:50:00.000Z",
    "end": "2026-12-16T18:30:00.000Z",
    "sport": "football",
@@ -5088,7 +5104,7 @@
   },
   {
    "start": "2026-12-18T08:10:00.000Z",
-   "end": "2026-12-18T11:55:00.000Z",
+   "end": "2026-12-18T12:05:00.000Z",
    "sport": "cricket",
    "comp": "Big Bash League",
    "detail": "Melbourne Stars v Adelaide Strikers",
@@ -5195,6 +5211,20 @@
    "note": "In flight · At sea",
    "home": "Ottawa Senators",
    "away": "Chicago Blackhawks"
+  },
+  {
+   "start": "2026-12-18T18:50:00.000Z",
+   "end": "2026-12-18T21:00:00.000Z",
+   "sport": "football",
+   "comp": "CAF Champions League",
+   "detail": "Esperance v Petro",
+   "channels": [
+    "ss-africa"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Esperance",
+   "away": "Petro"
   },
   {
    "start": "2026-12-18T19:00:00.000Z",
@@ -5413,7 +5443,7 @@
   },
   {
    "start": "2026-12-19T12:50:00.000Z",
-   "end": "2026-12-19T15:50:00.000Z",
+   "end": "2026-12-19T15:00:00.000Z",
    "sport": "football",
    "comp": "CAF Confederation Cup",
    "detail": "Arrows v Singida Black Stars",
@@ -8239,7 +8269,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-09T20:10:40.251Z",
+   "checked": "2026-12-09T20:22:42.644Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -8267,7 +8297,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-09T20:10:40.711Z",
+   "checked": "2026-12-09T20:22:43.232Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -8288,7 +8318,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-09T20:10:41.061Z",
+   "checked": "2026-12-09T20:22:43.592Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
