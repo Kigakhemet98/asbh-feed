@@ -1,1 +1,673 @@
-{"teams":[],"comps":[],"misses":{}}
+{
+ "teams": [
+  {
+   "key": "football:fc-arkadag",
+   "id": "auto-football-fc-arkadag",
+   "name": "FC Arkadag",
+   "sport": "football",
+   "aliases": [
+    "fc-arkadag"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-fc-arkadag.png",
+   "source": "https://en.wikipedia.org/wiki/FK_Arkadag",
+   "image": "FK_Arkadag_logo.svg"
+  },
+  {
+   "key": "football:al-jazira-club",
+   "id": "auto-football-al-jazira-club",
+   "name": "Al Jazira Club",
+   "sport": "football",
+   "aliases": [
+    "al-jazira-club"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-al-jazira-club.png",
+   "source": "https://en.wikipedia.org/wiki/Al_Jazira_Club",
+   "image": "Al_Jazira_Club_logo_en_(2021).svg"
+  },
+  {
+   "key": "football:al-khaldiya-sc",
+   "id": "auto-football-al-khaldiya-sc",
+   "name": "Al Khaldiya SC",
+   "sport": "football",
+   "aliases": [
+    "al-khaldiya-sc"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-al-khaldiya-sc.png",
+   "source": "https://en.wikipedia.org/wiki/Al-Khaldiya_SC",
+   "image": "Al-Khaldiya_SC_logo.png"
+  },
+  {
+   "key": "football:kuwait-sc",
+   "id": "auto-football-kuwait-sc",
+   "name": "Kuwait SC",
+   "sport": "football",
+   "aliases": [
+    "kuwait-sc"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-kuwait-sc.png",
+   "source": "https://en.wikipedia.org/wiki/Kuwait_SC",
+   "image": "Kuwait_Sporting_Club_logo.png"
+  },
+  {
+   "key": "football:al-wahda-fc",
+   "id": "auto-football-al-wahda-fc",
+   "name": "Al Wahda FC",
+   "sport": "football",
+   "aliases": [
+    "al-wahda-fc"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-al-wahda-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Al_Wahda_FC",
+   "image": "Al_Wahda_FC_logo.svg"
+  },
+  {
+   "key": "football:palmeiras",
+   "id": "auto-football-palmeiras",
+   "name": "Palmeiras",
+   "sport": "football",
+   "aliases": [
+    "palmeiras"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-palmeiras.png",
+   "source": "https://en.wikipedia.org/wiki/SE_Palmeiras",
+   "image": "Sociedade_Esportiva_Palmeiras_logo_(1_red_star).svg"
+  },
+  {
+   "key": "football:deportivo-toluca",
+   "id": "auto-football-deportivo-toluca",
+   "name": "Deportivo Toluca",
+   "sport": "football",
+   "aliases": [
+    "deportivo-toluca"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-deportivo-toluca.png",
+   "source": "https://en.wikipedia.org/wiki/Toluca_FC",
+   "image": "Club_Toluca_Logo.svg"
+  },
+  {
+   "key": "football:kairat",
+   "id": "auto-football-kairat",
+   "name": "Kairat",
+   "sport": "football",
+   "aliases": [
+    "kairat"
+   ],
+   "comps": [
+    "UEFA Europa League"
+   ],
+   "file": "auto/football-kairat.png",
+   "source": "https://en.wikipedia.org/wiki/FC_Kairat",
+   "image": "FC_Kairat_logo.svg"
+  },
+  {
+   "key": "football:sporting-braga",
+   "id": "auto-football-sporting-braga",
+   "name": "Sporting Braga",
+   "sport": "football",
+   "aliases": [
+    "sporting-braga"
+   ],
+   "comps": [
+    "UEFA Europa League"
+   ],
+   "file": "auto/football-sporting-braga.png",
+   "source": "https://en.wikipedia.org/wiki/S.C._Braga",
+   "image": "S.C._Braga_logo.svg"
+  },
+  {
+   "key": "football:hapoel-be-er-sheva",
+   "id": "auto-football-hapoel-be-er-sheva",
+   "name": "Hapoel Be'er Sheva",
+   "sport": "football",
+   "aliases": [
+    "hapoel-be-er-sheva"
+   ],
+   "comps": [
+    "UEFA Europa League"
+   ],
+   "file": "auto/football-hapoel-be-er-sheva.png",
+   "source": "https://en.wikipedia.org/wiki/Hapoel_Be'er_Sheva_F.C.",
+   "image": "Logo-hapoel-positive.svg"
+  },
+  {
+   "key": "volleyball:saint-nazaire",
+   "id": "auto-volleyball-saint-nazaire",
+   "name": "Saint-Nazaire",
+   "sport": "volleyball",
+   "aliases": [
+    "saint-nazaire"
+   ],
+   "comps": [
+    "Volleyball"
+   ],
+   "file": "auto/volleyball-saint-nazaire.png",
+   "source": "https://en.wikipedia.org/wiki/Paris_Saint-Germain_Volleyball",
+   "image": "Logo_Paris_SG_1992.svg"
+  },
+  {
+   "key": "football:plzen",
+   "id": "auto-football-plzen",
+   "name": "Plzen",
+   "sport": "football",
+   "aliases": [
+    "plzen"
+   ],
+   "comps": [
+    "UEFA Europa League"
+   ],
+   "file": "auto/football-plzen.png",
+   "source": "https://en.wikipedia.org/wiki/FC_Viktoria_Plze%C5%88",
+   "image": "Viktoria_Plzen_logo.svg"
+  },
+  {
+   "key": "football:bayern-leverkusen",
+   "id": "auto-football-bayern-leverkusen",
+   "name": "Bayern Leverkusen",
+   "sport": "football",
+   "aliases": [
+    "bayern-leverkusen"
+   ],
+   "comps": [
+    "UEFA Europa League"
+   ],
+   "file": "auto/football-bayern-leverkusen.png",
+   "source": "https://en.wikipedia.org/wiki/Bayer_04_Leverkusen",
+   "image": "Bayer_04_Leverkusen_logo.svg"
+  },
+  {
+   "key": "football:egnatia-rrogozhine",
+   "id": "auto-football-egnatia-rrogozhine",
+   "name": "Egnatia Rrogozhinë",
+   "sport": "football",
+   "aliases": [
+    "egnatia-rrogozhine"
+   ],
+   "comps": [
+    "UEFA Europa League"
+   ],
+   "file": "auto/football-egnatia-rrogozhine.png",
+   "source": "https://en.wikipedia.org/wiki/KF_Egnatia",
+   "image": "Egnatia_Club_Logo.svg"
+  },
+  {
+   "key": "rugby:kobe-steelers",
+   "id": "auto-rugby-kobe-steelers",
+   "name": "Kobe Steelers",
+   "sport": "rugby",
+   "aliases": [
+    "kobe-steelers"
+   ],
+   "comps": [
+    "JRL"
+   ],
+   "file": "auto/rugby-kobe-steelers.png",
+   "source": "https://en.wikipedia.org/wiki/Kobelco_Kobe_Steelers",
+   "image": "Kobelco_Kobe_Steelers_logo.jpg"
+  },
+  {
+   "key": "rugby:verblitz",
+   "id": "auto-rugby-verblitz",
+   "name": "Verblitz",
+   "sport": "rugby",
+   "aliases": [
+    "verblitz"
+   ],
+   "comps": [
+    "JRL"
+   ],
+   "file": "auto/rugby-verblitz.png",
+   "source": "https://en.wikipedia.org/wiki/Toyota_Verblitz",
+   "image": "Toyota_Verblitz_team_logo.png"
+  },
+  {
+   "key": "cricket:melbourne",
+   "id": "auto-cricket-melbourne",
+   "name": "Melbourne",
+   "sport": "cricket",
+   "aliases": [
+    "melbourne"
+   ],
+   "comps": [
+    "Big Bash League"
+   ],
+   "file": "auto/cricket-melbourne.png",
+   "source": "https://en.wikipedia.org/wiki/Melbourne_Cricket_Club",
+   "image": "Melbourne_Cricket_Club_logo.svg"
+  },
+  {
+   "key": "football:london-lionesses",
+   "id": "auto-football-london-lionesses",
+   "name": "London Lionesses",
+   "sport": "football",
+   "aliases": [
+    "london-lionesses"
+   ],
+   "comps": [
+    "Women's Super League"
+   ],
+   "file": "auto/football-london-lionesses.png",
+   "source": "https://en.wikipedia.org/wiki/London_City_Lionesses",
+   "image": "London_City_Lionesses.svg"
+  },
+  {
+   "key": "football:arrows",
+   "id": "auto-football-arrows",
+   "name": "Arrows",
+   "sport": "football",
+   "aliases": [
+    "arrows"
+   ],
+   "comps": [
+    "CCC"
+   ],
+   "file": "auto/football-arrows.png",
+   "source": "https://en.wikipedia.org/wiki/Lamontville_Golden_Arrows_F.C.",
+   "image": "Lamontville_Golden_Arrows_logo.svg"
+  },
+  {
+   "key": "rugby:spears",
+   "id": "auto-rugby-spears",
+   "name": "Spears",
+   "sport": "rugby",
+   "aliases": [
+    "spears"
+   ],
+   "comps": [
+    "JRL"
+   ],
+   "file": "auto/rugby-spears.png",
+   "source": "https://en.wikipedia.org/wiki/Kubota_Spears",
+   "image": "Kubota_Spears_Funabashi_Tokyo_Bay_logo.jpg"
+  },
+  {
+   "key": "rugby:shizuoka-bluerevs",
+   "id": "auto-rugby-shizuoka-bluerevs",
+   "name": "Shizuoka BlueRevs",
+   "sport": "rugby",
+   "aliases": [
+    "shizuoka-bluerevs"
+   ],
+   "comps": [
+    "JRL"
+   ],
+   "file": "auto/rugby-shizuoka-bluerevs.png",
+   "source": "https://en.wikipedia.org/wiki/Shizuoka_Blue_Revs",
+   "image": "Shizuoka_Blue_Revs_logo.svg"
+  },
+  {
+   "key": "football:al-sadd",
+   "id": "auto-football-al-sadd",
+   "name": "Al Sadd",
+   "sport": "football",
+   "aliases": [
+    "al-sadd"
+   ],
+   "comps": [
+    "Qatar Cup"
+   ],
+   "file": "auto/football-al-sadd.png",
+   "source": "https://en.wikipedia.org/wiki/Al_Sadd_SC",
+   "image": "Al_Sadd_SC_logo.svg"
+  },
+  {
+   "key": "football:al-rayyan",
+   "id": "auto-football-al-rayyan",
+   "name": "Al Rayyan",
+   "sport": "football",
+   "aliases": [
+    "al-rayyan"
+   ],
+   "comps": [
+    "Qatar Cup"
+   ],
+   "file": "auto/football-al-rayyan.png",
+   "source": "https://en.wikipedia.org/wiki/Al-Rayyan_SC",
+   "image": "Al-Rayyan_SC_logo.svg"
+  },
+  {
+   "key": "football:stel-fc",
+   "id": "auto-football-stel-fc",
+   "name": "Stel FC",
+   "sport": "football",
+   "aliases": [
+    "stel-fc"
+   ],
+   "comps": [
+    "Betway Premiership"
+   ],
+   "file": "auto/football-stel-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Stellenbosch_F.C.",
+   "image": "Stellenbosch_FC_logo.png"
+  },
+  {
+   "key": "nfl:tulsa",
+   "id": "auto-nfl-tulsa",
+   "name": "Tulsa",
+   "sport": "nfl",
+   "aliases": [
+    "tulsa"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-tulsa.png",
+   "source": "https://en.wikipedia.org/wiki/Tulsa_Golden_Hurricane_football",
+   "image": "Tulsa_Golden_Hurricane_logo.svg"
+  },
+  {
+   "key": "nfl:kennesaw",
+   "id": "auto-nfl-kennesaw",
+   "name": "Kennesaw",
+   "sport": "nfl",
+   "aliases": [
+    "kennesaw"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-kennesaw.png",
+   "source": "https://en.wikipedia.org/wiki/Kennesaw_State_Owls_football",
+   "image": "Kennesaw_State_Owls_logo.svg"
+  },
+  {
+   "key": "nfl:north-texas",
+   "id": "auto-nfl-north-texas",
+   "name": "North Texas",
+   "sport": "nfl",
+   "aliases": [
+    "north-texas"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-north-texas.png",
+   "source": "https://en.wikipedia.org/wiki/2026_Texas_Longhorns_football_team",
+   "image": "Texas_Longhorns_logo.svg"
+  },
+  {
+   "key": "cricket:sydney",
+   "id": "auto-cricket-sydney",
+   "name": "Sydney",
+   "sport": "cricket",
+   "aliases": [
+    "sydney"
+   ],
+   "comps": [
+    "Big Bash League"
+   ],
+   "file": "auto/cricket-sydney.png",
+   "source": "https://en.wikipedia.org/wiki/Sydney_Thunder",
+   "image": "Sydney_Thunder_logo.svg"
+  },
+  {
+   "key": "football:palace",
+   "id": "auto-football-palace",
+   "name": "Palace",
+   "sport": "football",
+   "aliases": [
+    "palace"
+   ],
+   "comps": [
+    "Carabao QF2"
+   ],
+   "file": "auto/football-palace.png",
+   "source": "https://en.wikipedia.org/wiki/Crystal_Palace_F.C.",
+   "image": "Crystal_Palace_FC_logo_(2022).svg"
+  },
+  {
+   "key": "football:fleetwood",
+   "id": "auto-football-fleetwood",
+   "name": "Fleetwood",
+   "sport": "football",
+   "aliases": [
+    "fleetwood"
+   ],
+   "comps": [
+    "Carabao QF4"
+   ],
+   "file": "auto/football-fleetwood.png",
+   "source": "https://en.wikipedia.org/wiki/Fleetwood_Town_F.C.",
+   "image": "Fleetwood_Town_F.C._logo.svg"
+  },
+  {
+   "key": "nfl:florida-atlantic",
+   "id": "auto-nfl-florida-atlantic",
+   "name": "Florida Atlantic",
+   "sport": "nfl",
+   "aliases": [
+    "florida-atlantic"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-florida-atlantic.png",
+   "source": "https://en.wikipedia.org/wiki/Florida_Atlantic_Owls_football",
+   "image": "Florida_Atlantic_Owls_wordmark.svg"
+  },
+  {
+   "key": "nfl:uconn",
+   "id": "auto-nfl-uconn",
+   "name": "UConn",
+   "sport": "nfl",
+   "aliases": [
+    "uconn"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-uconn.png",
+   "source": "https://en.wikipedia.org/wiki/UConn_Huskies_football",
+   "image": "Connecticut_Huskies_wordmark.svg"
+  },
+  {
+   "key": "football:singida",
+   "id": "auto-football-singida",
+   "name": "Singida",
+   "sport": "football",
+   "aliases": [
+    "singida"
+   ],
+   "comps": [
+    "CCC"
+   ],
+   "file": "auto/football-singida.png",
+   "source": "https://en.wikipedia.org/wiki/Singida_Black_Stars_FC",
+   "image": "Singida_Black_Stars_logo.png"
+  },
+  {
+   "key": "football:sporting-charleroi",
+   "id": "auto-football-sporting-charleroi",
+   "name": "Sporting Charleroi",
+   "sport": "football",
+   "aliases": [
+    "sporting-charleroi"
+   ],
+   "comps": [
+    "Jupiler Pro League"
+   ],
+   "file": "auto/football-sporting-charleroi.png",
+   "source": "https://en.wikipedia.org/wiki/Royal_Charleroi_SC",
+   "image": "Royal_Charleroi_Sporting_Club_logo.svg"
+  },
+  {
+   "key": "football:westerlo",
+   "id": "auto-football-westerlo",
+   "name": "Westerlo",
+   "sport": "football",
+   "aliases": [
+    "westerlo"
+   ],
+   "comps": [
+    "Jupiler Pro League"
+   ],
+   "file": "auto/football-westerlo.png",
+   "source": "https://en.wikipedia.org/wiki/KVC_Westerlo",
+   "image": "KVC_Westerlo_logo.svg"
+  },
+  {
+   "key": "football:al-wahda",
+   "id": "auto-football-al-wahda",
+   "name": "Al Wahda",
+   "sport": "football",
+   "aliases": [
+    "al-wahda"
+   ],
+   "comps": [],
+   "file": "auto/football-al-wahda.png",
+   "source": "https://en.wikipedia.org/wiki/Al_Wahda_FC",
+   "image": "Al_Wahda_FC_logo.svg"
+  },
+  {
+   "key": "basketball:hapoel-maoz-daniel-holon",
+   "id": "auto-basketball-hapoel-maoz-daniel-holon",
+   "name": "Hapoel Maoz Daniel Holon",
+   "sport": "basketball",
+   "aliases": [
+    "hapoel-maoz-daniel-holon"
+   ],
+   "comps": [],
+   "file": "auto/basketball-hapoel-maoz-daniel-holon.png",
+   "source": "https://en.wikipedia.org/wiki/Hapoel_Holon_B.C.",
+   "image": "Hapoel_Holon_logo.png"
+  },
+  {
+   "key": "basketball:spartak-office-shoes",
+   "id": "auto-basketball-spartak-office-shoes",
+   "name": "Spartak Office Shoes",
+   "sport": "basketball",
+   "aliases": [
+    "spartak-office-shoes"
+   ],
+   "comps": [],
+   "file": "auto/basketball-spartak-office-shoes.png",
+   "source": "https://en.wikipedia.org/wiki/KK_Spartak_Subotica",
+   "image": "KKSpartak-logo.png"
+  },
+  {
+   "key": "basketball:itelyum-varese",
+   "id": "auto-basketball-itelyum-varese",
+   "name": "Itelyum Varese",
+   "sport": "basketball",
+   "aliases": [
+    "itelyum-varese"
+   ],
+   "comps": [],
+   "file": "auto/basketball-itelyum-varese.png",
+   "source": "https://en.wikipedia.org/wiki/Pallacanestro_Varese",
+   "image": "Pallacanestro_Varese_logo_2014.png"
+  },
+  {
+   "key": "basketball:bma365-bamberg-baskets",
+   "id": "auto-basketball-bma365-bamberg-baskets",
+   "name": "BMA365 Bamberg Baskets",
+   "sport": "basketball",
+   "aliases": [
+    "bma365-bamberg-baskets"
+   ],
+   "comps": [],
+   "file": "auto/basketball-bma365-bamberg-baskets.png",
+   "source": "https://en.wikipedia.org/wiki/Bamberg_Baskets",
+   "image": "Bamberg-baskets-logo.svg"
+  },
+  {
+   "key": "football:bul",
+   "id": "auto-football-bul",
+   "name": "BUL",
+   "sport": "football",
+   "aliases": [
+    "bul"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-bul.png",
+   "source": "https://en.wikipedia.org/wiki/BUL_Jinja_FC",
+   "image": "BUL_Jinja_FC.svg"
+  },
+  {
+   "key": "football:express",
+   "id": "auto-football-express",
+   "name": "Express",
+   "sport": "football",
+   "aliases": [
+    "express"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-express.png",
+   "source": "https://en.wikipedia.org/wiki/Express_FC",
+   "image": "EXPRESS-FC-LOGO.png"
+  },
+  {
+   "key": "football:police",
+   "id": "auto-football-police",
+   "name": "Police",
+   "sport": "football",
+   "aliases": [
+    "police"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-police.png",
+   "source": "https://en.wikipedia.org/wiki/Police_FC_(Uganda)",
+   "image": "POLICE-FC-LOGO.png"
+  },
+  {
+   "key": "football:maroons",
+   "id": "auto-football-maroons",
+   "name": "Maroons",
+   "sport": "football",
+   "aliases": [
+    "maroons"
+   ],
+   "comps": [
+    "Uganda Premier League"
+   ],
+   "file": "auto/football-maroons.png",
+   "source": "https://en.wikipedia.org/wiki/Maroons_FC",
+   "image": "Maroons-white-logo.png"
+  }
+ ],
+ "comps": [],
+ "misses": {
+  "football:pfc-nasaf": 1796824956289,
+  "football:mashujaa-fc": 1796824956727,
+  "football:come": 1796824958470,
+  "football:olympiakos-piraeus": 1796824960058,
+  "football:jaga": 1796824960992,
+  "football:h-beer-sheva": 1796824961261,
+  "football:fribourg": 1796824961619,
+  "volleyball:nice": 1796824962004,
+  "football:scu-torrense": 1796824963372,
+  "nfl:minnesota-vikins": 1796824964331,
+  "rugby:paloise": 1796824965045,
+  "football:cr-belouizdad": 1796824968091,
+  "football:range": 1796824970235,
+  "football:y-africans": 1796824978530,
+  "football:al-qadisah": 1796824978723,
+  "football:kcca": 1796824983385
+ }
+}

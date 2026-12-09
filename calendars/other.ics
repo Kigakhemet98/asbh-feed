@@ -9,13 +9,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:f9ca01fc9f4f571f9a68@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261211T190000Z
 DTEND:20261211T233000Z
-SUMMARY:Session 1 · World Darts Champs D1
-DESCRIPTION:World Darts Champs D1\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -26,13 +26,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:beaa31112d68f6c1362b@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261212T123000Z
 DTEND:20261212T163000Z
-SUMMARY:Session 1 · World Darts Champs D2
-DESCRIPTION:World Darts Champs D2\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -43,13 +43,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:beaa31112d68f6c1362b@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261212T190000Z
 DTEND:20261212T230000Z
-SUMMARY:Session · World Darts Champs D2
-DESCRIPTION:World Darts Champs D2\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -60,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dd176999992858f7dac9@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261213T060000Z
 DTEND:20261213T080000Z
 SUMMARY:Race Day · Hong Kong Cup
@@ -77,13 +77,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b3b890ec644b7235a7d7@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261213T123000Z
 DTEND:20261213T163000Z
-SUMMARY:Session 1 · World Darts Champs D3
-DESCRIPTION:World Darts Champs D3\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -94,13 +94,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:72d352ab0564e8927d79@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261213T190000Z
 DTEND:20261213T230000Z
-SUMMARY:Session 2 · World Darts Champs D3
-DESCRIPTION:World Darts Champs D3\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 2 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -111,13 +111,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:87f99378942dc0bcee0a@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261213T210000Z
 DTEND:20261213T230000Z
-SUMMARY:Session 2 · World Darts Champs D3
-DESCRIPTION:World Darts Champs D3\nLIVE on: SuperSport Grandstand (DStv 22
+SUMMARY:Session 2 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Grandstand (
  
- 1 · 201)\nSource: SuperSport guide
+ DStv 221 · 201)\nSource: SuperSport guide
 LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:other
 BEGIN:VALARM
@@ -128,13 +128,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7037d670c2b99d67fe26@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261214T190000Z
 DTEND:20261214T230000Z
-SUMMARY:Session 1 · World Darts Champs D4
-DESCRIPTION:World Darts Champs D4\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -145,14 +145,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:174022c0c35812e05ee2@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261215T123000Z
 DTEND:20261215T163000Z
-SUMMARY:Session 1 · World Darts Champs D5
-DESCRIPTION:World Darts Champs D5\nLIVE on: SuperSport Grandstand (DStv 22
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Grandstand (
  
- 1 · 201)\, SuperSport Extra (DStv 230 · 210)\nSource: SuperSport gui
- de
+ DStv 221 · 201)\, SuperSport Extra (DStv 230 · 210)\nSource: SuperSp
+ ort
+  guide
 LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Extra (DStv
  
   230 · 210)
@@ -165,13 +166,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4bbe2f91fc8094865141@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261215T190000Z
 DTEND:20261215T230000Z
-SUMMARY:Session 2 · World Darts Champs D5
-DESCRIPTION:World Darts Champs D5\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 2 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -182,13 +183,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3cb8b352c609871e46d7@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261216T123000Z
 DTEND:20261216T163000Z
-SUMMARY:Session 1 · World Darts Champs D6
-DESCRIPTION:World Darts Champs D6\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -199,14 +200,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c7685e6c840ac546ab90@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261216T190000Z
 DTEND:20261216T195500Z
-SUMMARY:Session 2 · World Darts Champs D6
-DESCRIPTION:World Darts Champs D6\nLIVE on: SuperSport Grandstand (DStv 22
+SUMMARY:Session 2 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Grandstand (
  
- 1 · 201)\, SuperSport Extra (DStv 230 · 210)\nSource: SuperSport gui
- de
+ DStv 221 · 201)\, SuperSport Extra (DStv 230 · 210)\nSource: SuperSp
+ ort
+  guide
 LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Extra (DStv
  
   230 · 210)
@@ -219,13 +221,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:56db830180d7b8dea6aa@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261217T123000Z
 DTEND:20261217T163000Z
-SUMMARY:Session 1 · World Darts Champs D7
-DESCRIPTION:World Darts Champs D7\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -236,13 +238,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fbc5cd9d75ef8a568d35@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261217T190000Z
 DTEND:20261217T230000Z
-SUMMARY:Session 2 · World Darts Champs D7
-DESCRIPTION:World Darts Champs D7\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 2 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -253,13 +255,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0ebd8f562fa5503c6fb4@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261218T123000Z
 DTEND:20261218T163000Z
-SUMMARY:Session 1 · World Darts Champs D8
-DESCRIPTION:World Darts Champs D8\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -270,13 +272,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6de7e1d22556d2af9d18@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261218T190000Z
 DTEND:20261218T230000Z
-SUMMARY:Session 2 · World Darts Champs D8
-DESCRIPTION:World Darts Champs D8\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 2 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
@@ -287,13 +289,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bfae133f1578bed1f47e@asbh
-DTSTAMP:20261209T112338Z
+DTSTAMP:20261209T140305Z
 DTSTART:20261219T123000Z
 DTEND:20261219T163000Z
-SUMMARY:Session 1 · World Darts Champs D9
-DESCRIPTION:World Darts Champs D9\nLIVE on: SuperSport Extra (DStv 230 · 
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- 210)\nSource: SuperSport guide
+ 230 · 210)\nSource: SuperSport guide
 LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
