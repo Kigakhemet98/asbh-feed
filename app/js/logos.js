@@ -201,6 +201,22 @@
     while (parts.length > 1 && STRIP.has(parts[parts.length - 1])) parts.pop();
     return pick(index.get(parts.join('-')), sport);
   };
+  /* ---------- which continent a competition belongs to: a club is only matched to a short code or a guess in
+   * a competition of its own continent (Mamelodi Sundowns never plays the Europa League; "SUN" there is Sunderland) ---------- */
+  const REGION = (c) => { const x = String(c || '').toLowerCase();
+    if (!x || /club world cup|intercontinental|friendl|champions cup 20|world cup|olympic|nations|afcon|copa am[eé]rica|asian cup|gold cup|qualif/.test(x)) return '';
+    if (/\bcaf\b|african|betway|\bpsl\b|nedbank|carling|diski|kenya|uganda|tanzania|nigeria|npfl|ghana|zambia|egypt|botola|morocc|algeria|tunisia|rwanda|ethiopia|cosafa|cecafa|zimbabwe|south africa|ivory|senegal|cameroon|angola|mozambique|malawi/.test(x)) return 'af';
+    if (/\bafc\b|saudi|j1|j\.? league|k league|a-league|qatar|uae|adnoc|india|isl\b|chinese|thai|indonesia|iran|iraq|kuwait|oman|bahrain|jordan/.test(x)) return 'as';
+    if (/\bmls\b|liga mx|concacaf|libertadores|sudamericana|brasileir|argentin|leagues cup|usl\b|nwsl|colombia|chile|peru|uruguay/.test(x)) return 'am';
+    if (/uefa|europa|conference league|champions league|premier league|laliga|la liga|serie [ab]|bundesliga|ligue [12]|eredivisie|primeira|efl|championship|fa cup|carabao|copa del rey|dfb|coppa|s[uü]per lig|scottish|spfl|jupiler|pro league|super league greece|ekstraklasa|allsvenskan|eliteserien|superliga|wsl|women'?s super league|league one|league two|national league\b(?!.*zealand)/.test(x)) return 'eu';
+    return ''; };
+  A.compRegion = REGION;
+  A.teamFitsComp = (t, comp) => {
+    if (!t) return false; const c = String(comp || '').split('·')[0].trim().toLowerCase();
+    if ((t.comps || []).some((x) => x.toLowerCase() === c)) return true;
+    const r = REGION(comp); if (!r) return true;
+    const own = new Set((t.comps || []).map(REGION).filter(Boolean)); return !own.size || own.has(r);
+  };
   /* best guess for a guide spelling the registry does not know: a short code ("LEIN") or a cut-off
      name ("West Bromwich Albio") – only when exactly one team of that sport fits, preferring teams of the competition */
   A.guessTeam = (name, sport, comp) => {
@@ -212,7 +228,7 @@
     const fit = (t) => { const n = A.slug(t.name); const w = n.split('-'); const al = (t.aliases || []).map(A.slug);
       if (code) { const k = s; return w.some((x) => x.length > 2 && x.startsWith(k)) && k.length >= 3 || w.map((x) => x[0]).join('') === k; }
       return n.startsWith(s) || al.some((a) => a.startsWith(s)); };
-    let hits = all.filter(fit);
+    let hits = all.filter(fit).filter((t) => A.teamFitsComp(t, comp));
     const inComp = c ? hits.filter((t) => (t.comps || []).some((x) => x.toLowerCase() === c)) : [];
     if (code) hits = inComp;                     // a code is only trusted inside its own competition ("URA" is not Urawa)
     else if (hits.length > 1 && inComp.length) hits = inComp;

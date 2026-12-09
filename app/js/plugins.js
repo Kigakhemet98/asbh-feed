@@ -68,7 +68,7 @@
     /* guide abbreviations ("HBH v BRH", "SU v SFC") → full club names when the team is known */
     if (ev.home && ev.away && A.findTeam) {
       let ch = false;
-      ['home', 'away'].forEach((k) => { const v = ev[k]; if (/^[A-Z0-9]{2,4}$/.test(v)) { const t = A.findTeam(v, ev.sport); if (t && t.name && !t.flag) { ev[k] = t.name; ch = true; } } });
+      ['home', 'away'].forEach((k) => { const v = ev[k]; if (/^[A-Z0-9]{2,4}$/.test(v)) { const t = A.findTeam(v, ev.sport); if (t && t.name && !t.flag && A.teamFitsComp(t, ev.comp)) { ev[k] = t.name; ch = true; } } });
       /* still unknown: a code or a cut-off name ("West Bromwich Albio") → the one registry team of this sport it can only be */
       if (A.guessTeam) ['home', 'away'].forEach((k) => { const v = ev[k]; if (A.findTeam(v, ev.sport)) return; const t = A.guessTeam(v, ev.sport, ev.comp); if (t) { ev[k] = t.name; ch = true; } });
       if (ch) ev.detail = `${ev.home} v ${ev.away}`;
