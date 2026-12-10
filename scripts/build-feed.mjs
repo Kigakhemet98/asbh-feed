@@ -749,7 +749,7 @@ const OTA_TEAMS = [
   { id: 'ota-hb-caen', name: "Caen Handball", sport: 'handball', aliases: ["caen-handball", "caen"], comps: ["French Handball · Starligue"], logo: RAW + 'teams/hb-caen.png' },
   { id: 'ota-vb-poitiers', name: "Stade Poitevin Volley-Ball", sport: 'volleyball', aliases: ["stade-poitevin-volley-ball", "poitiers"], comps: ["Ligue A"], logos: { light: RAW + 'teams/vb-poitiers.png', dark: RAW + 'teams/vb-poitiers-on-dark.png' } }
 ];
-const APP = { latest: '2.4.2', downloads: 'https://github.com/Kigakhemet98/asbh-feed#download-the-apps', notes: 'Clubs are no longer matched to the wrong continent (Europa League "SUN" is Sunderland, not Mamelodi Sundowns).' };
+const APP = { latest: '2.4.3', downloads: 'https://github.com/Kigakhemet98/asbh-feed#download-the-apps', notes: 'This notice can now be closed' };
 const feed = {
   version: 2,
   app: APP,
