@@ -165,7 +165,7 @@
           if (Array.isArray(j.teams)) teams.push(...j.teams);             // team crests added over the air
           if (j.rules && A.addCleanRules) { A.addCleanRules(j.rules); try { A.store.set('cleanRules', j.rules); } catch (e) { /* full */ } }   // name / code fixes sent over the air
           if (Array.isArray(j.assignments)) assigns.push(...j.assignments);   // over-the-air channel announcements
-          if (url === A.LIVE_FEED) { liveOk = true; if (j.app) A.appUpdate(j.app); }
+          if (url === A.LIVE_FEED) { liveOk = true; if (j.app) A.appUpdate(j.app); if (typeof j.css === 'string') A.applyFeedCss(j.css); }
         } catch (e) { state.errors.push(String(e.message || e)); }
       }
       /* keep the last good copy of the live feed's extras, so they survive being offline and app restarts */
@@ -275,19 +275,37 @@
     if (mins > 0) timer = setInterval(A.refresh, mins * 60000);
   };
 
+  /* ---------- style fixes sent over the air (feed.json "css"): layout problems can be patched without a reinstall ---------- */
+  A.applyFeedCss = (css) => {
+    css = String(css || '').slice(0, 20000);
+    if (/<\/|@import|url\(\s*['"]?\s*(https?:|\/\/|javascript:)|expression\s*\(|behavior\s*:/i.test(css)) return;
+    let st = document.getElementById('asbh-ota-css');
+    if (!st) { st = document.createElement('style'); st.id = 'asbh-ota-css'; (document.head || document.documentElement).appendChild(st); }
+    if (st.textContent !== css) st.textContent = css;
+  };
+
   /* ---------- "new version available": the live feed names the latest app version (over the air) ---------- */
   const newer = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number);
     for (let i = 0; i < Math.max(x.length, y.length); i++) { if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); } return false; };
   A.appUpdate = (info) => {
     if (!info || !info.latest || !newer(info.latest, A.version)) return;
-    const KEY = 'updateSeen'; if (A.store.get(KEY, '') === info.latest + '|' + new Date().toDateString()) return;   // at most once a day
+    const latest = String(info.latest).replace(/[^0-9.]/g, '');
+    if (A.store.get('updateDismissed', '') === latest) return;                                   // closed once: quiet until the next version
+    const KEY = 'updateSeen'; if (A.store.get(KEY, '') === latest + '|' + new Date().toDateString()) return;   // otherwise at most once a day
     const show = () => {
       if (document.getElementById('asbh-update')) return;
+      A.store.set(KEY, latest + '|' + new Date().toDateString());
       const b = document.createElement('div'); b.id = 'asbh-update'; b.className = 'asbh-update'; b.setAttribute('role', 'status');
       const url = info.downloads || 'https://github.com/Kigakhemet98/asbh-feed#download-the-apps';
-      b.innerHTML = `<span>New version <b>${String(info.latest).replace(/[^0-9.]/g, '')}</b> is available${info.notes ? ' – ' + String(info.notes).replace(/[<>&]/g, '') : ''}.</span>`
-        + `<button type="button" data-golink="${url.replace(/"/g, '')}">Download</button><button type="button" class="x" aria-label="Dismiss">✕</button>`;
-      b.querySelector('.x').onclick = () => { A.store.set(KEY, info.latest + '|' + new Date().toDateString()); b.remove(); };
+      const notes = String(info.notes || '').replace(/[<>&]/g, '').trim().replace(/[.\s]+$/, '');
+      b.innerHTML = `<span>New version <b>${latest}</b> is available${notes ? ' – ' + notes : ''}.</span>`
+        + `<button type="button" class="dl" data-golink="${url.replace(/"/g, '')}">Download</button><button type="button" class="x" aria-label="Dismiss" title="Dismiss">✕</button>`;
+      let done = false;
+      const close = (ev) => { if (ev) { ev.preventDefault(); ev.stopPropagation(); } if (done) return; done = true;
+        A.store.set('updateDismissed', latest); b.remove(); };
+      const x = b.querySelector('.x'); x.addEventListener('click', close); x.addEventListener('pointerup', close); x.addEventListener('touchend', close);
+      b.querySelector('.dl').addEventListener('click', () => setTimeout(() => { A.store.set('updateDismissed', latest); b.remove(); }, 300));
+      setTimeout(() => { if (!done) b.remove(); }, 20000);                                         // never stays in the way
       document.body.appendChild(b);
     };
     if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);

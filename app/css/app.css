@@ -306,7 +306,9 @@ a.ico.oop{display:inline-flex;align-items:center;justify-content:center;text-dec
 .prov .day-h .site{margin-left:8px;font-size:12px;padding:4px 10px}
 
 /* "new version available" banner (from the live feed) */
-.asbh-update { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 9999; display: flex; gap: 10px; align-items: center;
-  background: #0f766e; color: #fff; padding: 10px 14px; border-radius: 12px; box-shadow: 0 6px 24px rgba(0,0,0,.35); font-size: 14px; max-width: calc(100vw - 24px); }
-.asbh-update button { background: #fff; color: #0f766e; border: 0; border-radius: 8px; padding: 6px 12px; font-weight: 700; cursor: pointer; }
-.asbh-update button.x { background: transparent; color: #fff; padding: 4px 6px; }
+.asbh-update { position: fixed; left: 12px; right: 12px; bottom: 18px; margin: 0 auto; max-width: 560px; box-sizing: border-box; z-index: 9999;
+  display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; justify-content: flex-end;
+  background: #0f766e; color: #fff; padding: 8px 48px 8px 16px; border-radius: 12px; box-shadow: 0 6px 24px rgba(0,0,0,.35); font-size: 14px; line-height: 1.4; }
+.asbh-update > span { flex: 1 1 200px; min-width: 0; padding: 4px 0; }
+.asbh-update button { background: #fff; color: #0f766e; border: 0; border-radius: 8px; min-height: 40px; padding: 0 14px; font: inherit; font-weight: 700; cursor: pointer; touch-action: manipulation; }
+.asbh-update button.x { background: transparent; color: #fff; position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; min-height: 44px; padding: 0; font-size: 20px; line-height: 44px; border-radius: 50%; }

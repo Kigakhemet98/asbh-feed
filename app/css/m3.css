@@ -327,8 +327,10 @@ html.m3 .rem-chip{background:var(--md-sc-lowest);color:var(--md-on-surface);bord
 html.m3 .rem-toast{background:var(--md-inverse-surface);color:var(--md-inverse-on-surface);border:0;border-radius:var(--md-r-s);bottom:96px}
 html.ws-medium.m3 .rem-toast,html.ws-expanded.m3 .rem-toast{bottom:24px}
 html.m3 .asbh-update{background:var(--md-inverse-surface);color:var(--md-inverse-on-surface);bottom:96px;border-radius:var(--md-r-s);font-family:var(--md-font)}
-html.m3 .asbh-update button{background:none;color:var(--md-primary);color:color-mix(in srgb,var(--md-primary) 60%,#fff)}
+html.m3 .asbh-update button{background:none;color:#3a46a0}
 html.m3.theme-light .asbh-update button{color:#bcc3ff}
+html.m3 .asbh-update button.x{color:inherit}
+html.m3 .asbh-update button:active{background:rgba(127,127,127,.18)}
 html.ws-medium.m3 .asbh-update,html.ws-expanded.m3 .asbh-update{bottom:24px}
 html.m3 .toast{font-family:var(--md-font)}
 
