@@ -6,77 +6,77 @@
   "notes": "This notice can now be closed"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-10T14:46:35.454Z",
+ "updated": "2026-12-10T14:53:03.140Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
    "count": 376,
-   "at": "2026-12-10T14:41:25.358Z"
+   "at": "2026-12-10T14:47:28.438Z"
   },
   "bein": {
    "ok": true,
    "count": 128,
-   "at": "2026-12-10T14:41:26.558Z"
+   "at": "2026-12-10T14:47:30.961Z"
   },
   "nws": {
    "ok": true,
    "count": 28,
-   "at": "2026-12-10T14:41:28.971Z"
+   "at": "2026-12-10T14:47:33.116Z"
   },
   "azam": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-10T14:41:41.267Z"
+   "at": "2026-12-10T14:47:43.199Z"
   },
   "startimes": {
    "ok": true,
-   "count": 47,
-   "at": "2026-12-10T14:45:13.922Z"
+   "count": 14,
+   "at": "2026-12-10T14:51:36.416Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-10T14:45:27.540Z"
+   "at": "2026-12-10T14:51:50.205Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-10T14:45:27.605Z"
+   "at": "2026-12-10T14:51:50.273Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-10T14:45:34.048Z"
+   "at": "2026-12-10T14:51:56.415Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-10T14:45:34.146Z"
+   "at": "2026-12-10T14:51:56.630Z"
   },
   "sport24": {
    "ok": true,
    "count": 70,
-   "at": "2026-12-10T14:46:11.478Z"
+   "at": "2026-12-10T14:52:38.682Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-10T14:46:11.772Z"
+   "at": "2026-12-10T14:52:38.923Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 2,
-   "at": "2026-12-10T14:46:11.910Z"
+   "at": "2026-12-10T14:52:39.136Z"
   },
   "ssMedia": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-10T14:46:29.349Z"
+   "at": "2026-12-10T14:52:58.361Z"
   }
  },
  "assignments": [
@@ -134,30 +134,6 @@
     "cp-sport-4"
    ],
    "source": "CANAL+ Afrique · AFCON 2027 qualifiers, group stage matchday 3"
-  },
-  {
-   "start": "2026-12-11T19:55:00.000Z",
-   "date": "2026-12-11",
-   "teams": [
-    "Elche CF",
-    "Sevilla FC"
-   ],
-   "channels": [
-    "st-sports-premium"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-12T17:00:00.000Z",
-   "date": "2026-12-12",
-   "teams": [
-    "Esperanca",
-    "Samuel"
-   ],
-   "channels": [
-    "st-sports-arena"
-   ],
-   "source": "StarTimes guide (auto)"
   }
  ],
  "events": [
@@ -1562,11 +1538,10 @@
     "ss-football",
     "bein-english-1",
     "bein-1",
-    "nws-3",
-    "st-sports-premium"
+    "nws-3"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t) · StarTimes guide",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Elche CF",
    "away": "Sevilla FC"
   },
@@ -2207,11 +2182,10 @@
    "comp": "PFL Africa",
    "detail": "Esperanca v Samuel",
    "channels": [
-    "ss-action",
-    "st-sports-arena"
+    "ss-action"
    ],
    "status": "L",
-   "via": "SuperSport guide · StarTimes guide",
+   "via": "SuperSport guide",
    "home": "Esperanca",
    "away": "Samuel"
   },
@@ -8723,7 +8697,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-10T14:46:32.298Z",
+   "checked": "2026-12-10T14:53:01.700Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -8751,7 +8725,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-10T14:46:35.077Z",
+   "checked": "2026-12-10T14:53:02.420Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -8772,7 +8746,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-10T14:46:35.454Z",
+   "checked": "2026-12-10T14:53:03.140Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
