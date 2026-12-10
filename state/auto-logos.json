@@ -1023,6 +1023,51 @@
    "file": "auto/football-celta-de-vigo.png",
    "source": "https://en.wikipedia.org/wiki/RC_Celta_de_Vigo",
    "image": "RC_Celta_de_Vigo_logo.svg"
+  },
+  {
+   "key": "rugby:urayasu-d-rocks",
+   "id": "auto-rugby-urayasu-d-rocks",
+   "name": "Urayasu D-Rocks",
+   "sport": "rugby",
+   "aliases": [
+    "urayasu-d-rocks"
+   ],
+   "comps": [
+    "Japan Rugby League One"
+   ],
+   "file": "auto/rugby-urayasu-d-rocks.png",
+   "source": "https://en.wikipedia.org/wiki/Urayasu_D-Rocks",
+   "image": "Logo_for_the_Urayasu_D-Rocks_rugby_union_team.png"
+  },
+  {
+   "key": "rugby:tochigi-heat",
+   "id": "auto-rugby-tochigi-heat",
+   "name": "Tochigi Heat",
+   "sport": "rugby",
+   "aliases": [
+    "tochigi-heat"
+   ],
+   "comps": [
+    "Japan Rugby League One"
+   ],
+   "file": "auto/rugby-tochigi-heat.png",
+   "source": "https://en.wikipedia.org/wiki/Tochigi_Honda_Heat",
+   "image": "Mie_Honda_Heat_logo.jpg"
+  },
+  {
+   "key": "football:colombe-sportive",
+   "id": "auto-football-colombe-sportive",
+   "name": "Colombe Sportive",
+   "sport": "football",
+   "aliases": [
+    "colombe-sportive"
+   ],
+   "comps": [
+    "CAF Champions League"
+   ],
+   "file": "auto/football-colombe-sportive.png",
+   "source": "https://en.wikipedia.org/wiki/Colombe_Sportive",
+   "image": "Colombe_Sportive_logo.png"
   }
  ],
  "comps": [
@@ -1145,6 +1190,14 @@
    "file": "auto/comp-nkosi-cup-indoor-hockey.png",
    "source": "https://en.wikipedia.org/wiki/Namibia_women's_national_indoor_hockey_team",
    "image": "Flag_of_Namibia.svg"
+  },
+  {
+   "key": "comp:saudi-super-cup",
+   "comp": "^Saudi Super Cup$",
+   "name": "Saudi Super Cup",
+   "file": "auto/comp-saudi-super-cup.png",
+   "source": "https://en.wikipedia.org/wiki/Saudi_Super_Cup",
+   "image": "Saudi_Super_Cup_Logo.jpg"
   }
  ],
  "misses": {
@@ -1190,7 +1243,8 @@
   "comp:junior-women-s-incoming-friendly": 1796833342910,
   "comp:uefa-el": 1796833345378,
   "comp:world-darts-championship": 1796833347244,
-  "comp:xaba-boxing-promotions-build-up": 1796833348185
+  "comp:xaba-boxing-promotions-build-up": 1796833348185,
+  "football:al-qadisiyah": 1796913680589
  },
  "block": [
   "cricket:melbourne",
