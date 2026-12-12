@@ -1068,6 +1068,21 @@
    "file": "auto/football-colombe-sportive.png",
    "source": "https://en.wikipedia.org/wiki/Colombe_Sportive",
    "image": "Colombe_Sportive_logo.png"
+  },
+  {
+   "key": "football:stade-bordelais",
+   "id": "auto-football-stade-bordelais",
+   "name": "Stade Bordelais",
+   "sport": "football",
+   "aliases": [
+    "stade-bordelais"
+   ],
+   "comps": [
+    "French Cup"
+   ],
+   "file": "auto/football-stade-bordelais.png",
+   "source": "https://en.wikipedia.org/wiki/Stade_Bordelais_(football)",
+   "image": "Stade_Bordelais_(football)_logo.svg"
   }
  ],
  "comps": [
@@ -1198,6 +1213,14 @@
    "file": "auto/comp-saudi-super-cup.png",
    "source": "https://en.wikipedia.org/wiki/Saudi_Super_Cup",
    "image": "Saudi_Super_Cup_Logo.jpg"
+  },
+  {
+   "key": "comp:french-cup",
+   "comp": "^French Cup$",
+   "name": "French Cup",
+   "file": "auto/comp-french-cup.png",
+   "source": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+   "image": "1998_FIFA_World_Cup.svg"
   }
  ],
  "misses": {
@@ -1244,7 +1267,10 @@
   "comp:uefa-el": 1796833345378,
   "comp:world-darts-championship": 1796833347244,
   "comp:xaba-boxing-promotions-build-up": 1796833348185,
-  "football:al-qadisiyah": 1796914043330
+  "football:al-qadisiyah": 1796914043330,
+  "football:pamba-jiji": 1797042835485,
+  "football:kagera-sugar": 1797042835765,
+  "basketball:rapters": 1797042836618
  },
  "block": [
   "cricket:melbourne",
