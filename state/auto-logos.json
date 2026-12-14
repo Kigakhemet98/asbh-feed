@@ -1083,6 +1083,36 @@
    "file": "auto/football-stade-bordelais.png",
    "source": "https://en.wikipedia.org/wiki/Stade_Bordelais_(football)",
    "image": "Stade_Bordelais_(football)_logo.svg"
+  },
+  {
+   "key": "football:shabana-fc",
+   "id": "auto-football-shabana-fc",
+   "name": "Shabana FC",
+   "sport": "football",
+   "aliases": [
+    "shabana-fc"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-shabana-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Shabana_F.C.",
+   "image": "Shabana_FC_(logo).jpg"
+  },
+  {
+   "key": "football:bandari-fc",
+   "id": "auto-football-bandari-fc",
+   "name": "Bandari FC",
+   "sport": "football",
+   "aliases": [
+    "bandari-fc"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-bandari-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Bandari_F.C._(Kenya)",
+   "image": "Bandari_FC_Kenya_logo.jpg"
   }
  ],
  "comps": [
@@ -1284,7 +1314,8 @@
   "football:mara-sugar": 1797099292733,
   "football:gormahia": 1797099292876,
   "football:monchegladbach": 1797099293038,
-  "comp:psp": 1797099293179
+  "comp:psp": 1797099293179,
+  "football:aps-bomet": 1797209758023
  },
  "block": [
   "cricket:melbourne",
