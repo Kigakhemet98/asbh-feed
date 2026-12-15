@@ -1113,6 +1113,81 @@
    "file": "auto/football-bandari-fc.png",
    "source": "https://en.wikipedia.org/wiki/Bandari_F.C._(Kenya)",
    "image": "Bandari_FC_Kenya_logo.jpg"
+  },
+  {
+   "key": "football:craiova",
+   "id": "auto-football-craiova",
+   "name": "Craiova",
+   "sport": "football",
+   "aliases": [
+    "craiova"
+   ],
+   "comps": [
+    "UEFA CONFERENCE LEAGUE"
+   ],
+   "file": "auto/football-craiova.png",
+   "source": "https://en.wikipedia.org/wiki/CS_Universitatea_Craiova",
+   "image": "CS_Universitatea_Craiova_logo.svg"
+  },
+  {
+   "key": "football:lannion",
+   "id": "auto-football-lannion",
+   "name": "Lannion",
+   "sport": "football",
+   "aliases": [
+    "lannion"
+   ],
+   "comps": [
+    "French Cup"
+   ],
+   "file": "auto/football-lannion.png",
+   "source": "https://en.wikipedia.org/wiki/Lannion_FC",
+   "image": "Lannion_FC_logo.svg"
+  },
+  {
+   "key": "football:stade-rennais-french-cup",
+   "id": "auto-football-stade-rennais-french-cup",
+   "name": "Stade Rennais French Cup",
+   "sport": "football",
+   "aliases": [
+    "stade-rennais-french-cup"
+   ],
+   "comps": [
+    "French Cup"
+   ],
+   "file": "auto/football-stade-rennais-french-cup.png",
+   "source": "https://en.wikipedia.org/wiki/Stade_Rennais_FC",
+   "image": "Stade_Rennais_FC.svg"
+  },
+  {
+   "key": "football:valenciennes",
+   "id": "auto-football-valenciennes",
+   "name": "Valenciennes",
+   "sport": "football",
+   "aliases": [
+    "valenciennes"
+   ],
+   "comps": [
+    "French Cup"
+   ],
+   "file": "auto/football-valenciennes.png",
+   "source": "https://en.wikipedia.org/wiki/Valenciennes_FC",
+   "image": "Valenciennes_FC.svg"
+  },
+  {
+   "key": "football:lack-bulls",
+   "id": "auto-football-lack-bulls",
+   "name": "Lack Bulls",
+   "sport": "football",
+   "aliases": [
+    "lack-bulls"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-lack-bulls.png",
+   "source": "https://en.wikipedia.org/wiki/Newcastle_Red_Bulls",
+   "image": "Newcastle_Red_Bulls_logo.png"
   }
  ],
  "comps": [
@@ -1315,7 +1390,17 @@
   "football:gormahia": 1797099292876,
   "football:monchegladbach": 1797099293038,
   "comp:psp": 1797099293179,
-  "football:aps-bomet": 1797209758023
+  "football:aps-bomet": 1797209758023,
+  "football:copenhague": 1797348382012,
+  "football:belouizdad": 1797348382261,
+  "football:oberlauterbach": 1797348382459,
+  "football:espanyol-de-barcelone": 1797348382771,
+  "football:la-st-pierre-de-milizac": 1797348383706,
+  "football:sable-sur-sarthe": 1797348383949,
+  "football:castanet": 1797348385440,
+  "football:riviera-fc": 1797348386255,
+  "football:reipertswiller": 1797348386449,
+  "football:deportivo-la-corogne": 1797348386697
  },
  "block": [
   "cricket:melbourne",
