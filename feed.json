@@ -6,77 +6,77 @@
   "notes": "This notice can now be closed"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-15T15:29:42.939Z",
+ "updated": "2026-12-16T08:40:11.679Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
-   "count": 66,
-   "at": "2026-12-15T15:26:28.851Z"
+   "count": 97,
+   "at": "2026-12-16T08:35:08.574Z"
   },
   "bein": {
    "ok": true,
    "count": 108,
-   "at": "2026-12-15T15:26:31.877Z"
+   "at": "2026-12-16T08:35:10.506Z"
   },
   "nws": {
    "ok": true,
-   "count": 21,
-   "at": "2026-12-15T15:26:34.312Z"
+   "count": 20,
+   "at": "2026-12-16T08:35:12.790Z"
   },
   "azam": {
    "ok": true,
    "count": 1,
-   "at": "2026-12-15T15:26:47.753Z"
+   "at": "2026-12-16T08:35:24.536Z"
   },
   "startimes": {
    "ok": true,
-   "count": 144,
-   "at": "2026-12-15T15:28:25.319Z"
+   "count": 31,
+   "at": "2026-12-16T08:38:56.377Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-15T15:28:38.978Z"
+   "at": "2026-12-16T08:39:10.334Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-15T15:28:39.027Z"
+   "at": "2026-12-16T08:39:10.508Z"
   },
   "azamtv": {
    "ok": false,
-   "error": "azamtv.com lists 17 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
+   "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-15T15:28:46.392Z"
+   "at": "2026-12-16T08:39:17.463Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-15T15:28:46.563Z"
+   "at": "2026-12-16T08:39:17.636Z"
   },
   "sport24": {
    "ok": true,
-   "count": 60,
-   "at": "2026-12-15T15:29:21.288Z"
+   "count": 57,
+   "at": "2026-12-16T08:39:49.839Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-15T15:29:21.368Z"
+   "at": "2026-12-16T08:39:50.031Z"
   },
   "livesoccertv": {
    "ok": true,
-   "count": 0,
-   "at": "2026-12-15T15:29:21.766Z"
+   "count": 1,
+   "at": "2026-12-16T08:39:50.239Z"
   },
   "ssMedia": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-15T15:29:41.890Z"
+   "at": "2026-12-16T08:40:06.746Z"
   }
  },
  "assignments": [
@@ -136,102 +136,6 @@
    "source": "CANAL+ Afrique · AFCON 2027 qualifiers, group stage matchday 3"
   },
   {
-   "start": "2026-12-15T17:15:00.000Z",
-   "date": "2026-12-15",
-   "teams": [
-    "Al Ahli",
-    "Al Ettifaq"
-   ],
-   "channels": [
-    "st-sports-focus"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-18T19:35:00.000Z",
-   "date": "2026-12-18",
-   "teams": [
-    "Stade Bordelais",
-    "Lorient"
-   ],
-   "channels": [
-    "st-sports-focus"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-19T16:00:00.000Z",
-   "date": "2026-12-19",
-   "teams": [
-    "Al Qadisiyah",
-    "Al Ahli"
-   ],
-   "channels": [
-    "st-sports-focus"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-17T15:45:00.000Z",
-   "date": "2026-12-17",
-   "teams": [
-    "Al Hilal",
-    "Abha"
-   ],
-   "channels": [
-    "st-sports-life"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-18T16:50:00.000Z",
-   "date": "2026-12-18",
-   "teams": [
-    "Nice",
-    "Toulouse"
-   ],
-   "channels": [
-    "st-sports-life"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-18T19:35:00.000Z",
-   "date": "2026-12-18",
-   "teams": [
-    "Oberlauterbach",
-    "Strasbourg"
-   ],
-   "channels": [
-    "st-sports-life"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-19T16:50:00.000Z",
-   "date": "2026-12-19",
-   "teams": [
-    "Lannion",
-    "Le Mans"
-   ],
-   "channels": [
-    "st-sports-life"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
-   "start": "2026-12-15T19:55:00.000Z",
-   "date": "2026-12-15",
-   "teams": [
-    "Manchester City",
-    "Bradford"
-   ],
-   "channels": [
-    "st-world-football"
-   ],
-   "source": "StarTimes guide (auto)"
-  },
-  {
    "start": "2026-12-16T15:45:00.000Z",
    "date": "2026-12-16",
    "teams": [
@@ -269,290 +173,6 @@
   }
  ],
  "events": [
-  {
-   "start": "2026-12-15T12:30:00.000Z",
-   "end": "2026-12-15T16:30:00.000Z",
-   "sport": "other",
-   "comp": "PDC World Darts Championship",
-   "detail": "Session 1",
-   "channels": [
-    "ss-grandstand",
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-15T14:50:00.000Z",
-   "duration": 115,
-   "sport": "football",
-   "comp": "SAUDI PRO LEAGUE",
-   "detail": "Al Hazem v Al Qadsiah",
-   "channels": [
-    "nws-1"
-   ],
-   "status": "L",
-   "via": "New World Sport guide (my.t)",
-   "home": "Al Hazem",
-   "away": "Al Qadsiah"
-  },
-  {
-   "start": "2026-12-15T15:50:00.000Z",
-   "end": "2026-12-15T17:20:00.000Z",
-   "sport": "hockey",
-   "comp": "Nkosi Cup (hockey)",
-   "detail": "Final",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-15T17:15:00.000Z",
-   "end": "2026-12-15T19:30:00.000Z",
-   "sport": "football",
-   "comp": "Saudi Pro League",
-   "detail": "Al Ahli vs Al Ettifaq",
-   "channels": [
-    "espn",
-    "azam-4",
-    "nws-2",
-    "s24-extra",
-    "st-sports-focus"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · Azam TV Max guide · New World Sport guide (my.t) · Sport 24 guide · StarTimes guide",
-   "home": "Al Ahli",
-   "away": "Al Ettifaq"
-  },
-  {
-   "start": "2026-12-15T17:15:00.000Z",
-   "duration": 120,
-   "sport": "basketball",
-   "comp": "Euroleague Basketball",
-   "detail": "Anadolu Efes v Partizan Belgrade",
-   "channels": [
-    "s24"
-   ],
-   "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Anadolu Efes",
-   "away": "Partizan Belgrade"
-  },
-  {
-   "start": "2026-12-15T17:20:00.000Z",
-   "end": "2026-12-15T19:00:00.000Z",
-   "sport": "hockey",
-   "comp": "Nkosi Cup (hockey)",
-   "detail": "Final",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-15T17:25:00.000Z",
-   "end": "2026-12-15T19:30:00.000Z",
-   "sport": "football",
-   "comp": "Betway Premiership",
-   "detail": "Kaizer Chiefs v TS Galaxy",
-   "channels": [
-    "ss-grandstand",
-    "ss-africa"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Kaizer Chiefs",
-   "away": "TS Galaxy"
-  },
-  {
-   "start": "2026-12-15T17:25:00.000Z",
-   "end": "2026-12-15T19:30:00.000Z",
-   "sport": "football",
-   "comp": "Betway Premiership",
-   "detail": "Durban City v Marumo Gallants",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Durban City",
-   "away": "Marumo Gallants"
-  },
-  {
-   "start": "2026-12-15T17:25:00.000Z",
-   "end": "2026-12-15T19:30:00.000Z",
-   "sport": "football",
-   "comp": "Betway Premiership",
-   "detail": "Kruger v Siwelele",
-   "channels": [
-    "ss-laliga"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Kruger",
-   "away": "Siwelele"
-  },
-  {
-   "start": "2026-12-15T17:25:00.000Z",
-   "end": "2026-12-15T19:30:00.000Z",
-   "sport": "football",
-   "comp": "Betway Premiership",
-   "detail": "Stellenbosch v Milford",
-   "channels": [
-    "ss-stream-245"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Stellenbosch",
-   "away": "Milford"
-  },
-  {
-   "start": "2026-12-15T19:00:00.000Z",
-   "end": "2026-12-15T23:00:00.000Z",
-   "sport": "other",
-   "comp": "PDC World Darts Championship",
-   "detail": "Session 2",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-15T19:30:00.000Z",
-   "duration": 120,
-   "sport": "basketball",
-   "comp": "Euroleague Basketball",
-   "detail": "Valencia v Dubai Basketball",
-   "channels": [
-    "s24-extra"
-   ],
-   "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Valencia",
-   "away": "Dubai Basketball"
-  },
-  {
-   "start": "2026-12-15T19:45:00.000Z",
-   "duration": 120,
-   "sport": "basketball",
-   "comp": "Euroleague Basketball",
-   "detail": "Real Madrid v Bayern Munich",
-   "channels": [
-    "s24"
-   ],
-   "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Real Madrid",
-   "away": "Bayern Munich"
-  },
-  {
-   "start": "2026-12-15T19:55:00.000Z",
-   "end": "2026-12-15T22:30:00.000Z",
-   "sport": "football",
-   "comp": "Carabao QF1",
-   "detail": "Manchester City v Bradford",
-   "channels": [
-    "ss-swahili",
-    "ss-grandstand",
-    "ss-premier-league",
-    "ss-maximo-1",
-    "ss-maximo-2",
-    "bein-1",
-    "bein-english-1",
-    "st-world-football"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · StarTimes guide",
-   "home": "Manchester City",
-   "away": "Bradford"
-  },
-  {
-   "start": "2026-12-15T22:30:00.000Z",
-   "end": "2026-12-16T02:00:00.000Z",
-   "sport": "nfl",
-   "comp": "CFB",
-   "detail": "Kennesaw @ Tulsa",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Tulsa",
-   "away": "Kennesaw"
-  },
-  {
-   "start": "2026-12-16T00:55:00.000Z",
-   "end": "2026-12-16T03:40:00.000Z",
-   "sport": "basketball",
-   "comp": "NBA",
-   "detail": "Cleveland Cavaliers v San Antonio Spurs",
-   "channels": [
-    "ss-grandstand",
-    "ss-action",
-    "ss-maximo-1",
-    "bein-english-1",
-    "bein-2",
-    "s24"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
-   "home": "Cleveland Cavaliers",
-   "away": "San Antonio Spurs"
-  },
-  {
-   "start": "2026-12-16T01:00:00.000Z",
-   "end": "2026-12-16T03:30:00.000Z",
-   "sport": "hockey",
-   "comp": "NHL",
-   "detail": "Toronto Maple Leafs @ Minnesota Wild",
-   "channels": [
-    "espn",
-    "s24-extra"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · Sport 24 guide",
-   "home": "Minnesota Wild",
-   "away": "Toronto Maple Leafs"
-  },
-  {
-   "start": "2026-12-16T02:00:00.000Z",
-   "end": "2026-12-16T04:00:00.000Z",
-   "sport": "nfl",
-   "comp": "CFB",
-   "detail": "North Texas @ Buffalo",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Buffalo",
-   "away": "North Texas"
-  },
-  {
-   "start": "2026-12-16T03:55:00.000Z",
-   "end": "2026-12-16T06:40:00.000Z",
-   "sport": "basketball",
-   "comp": "NBA",
-   "detail": "Portland Trail Blazers v Denver Nuggets",
-   "channels": [
-    "ss-grandstand",
-    "ss-action",
-    "ss-maximo-1",
-    "bein-english-1",
-    "bein-8"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide",
-   "home": "Portland Trail Blazers",
-   "away": "Denver Nuggets"
-  },
   {
    "start": "2026-12-16T07:40:00.000Z",
    "end": "2026-12-16T16:00:00.000Z",
@@ -660,6 +280,7 @@
    "comp": "FIC",
    "detail": "Paris Saint-Germain v Mamelodi Sundowns",
    "channels": [
+    "ss-swahili",
     "ss-kickoff",
     "bein-1",
     "bein-english-1"
@@ -696,6 +317,35 @@
    "via": "SuperSport guide",
    "home": "India",
    "away": "Sri Lanka"
+  },
+  {
+   "start": "2026-12-16T17:00:00.000Z",
+   "end": "2026-12-16T18:55:00.000Z",
+   "sport": "football",
+   "comp": "Uganda Premier League",
+   "detail": "Vipers v SC Villa",
+   "home": "Vipers",
+   "away": "SC Villa",
+   "channels": [
+    "st-sanyuka"
+   ],
+   "status": "L",
+   "src": "guide:livesoccertv",
+   "via": "LiveSoccerTV"
+  },
+  {
+   "start": "2026-12-16T17:30:00.000Z",
+   "end": "2026-12-16T19:30:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Al Fahya v Al Nassr",
+   "channels": [
+    "azam-4"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Al Fahya",
+   "away": "Al Nassr"
   },
   {
    "start": "2026-12-16T19:00:00.000Z",
@@ -747,14 +397,14 @@
    "end": "2026-12-16T21:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Champions League",
-   "detail": "OH Leuven v Chelsea",
+   "detail": "Servette v Paris FC",
    "channels": [
-    "bein-xtra-1"
+    "bein-xtra-2"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
-   "home": "OH Leuven",
-   "away": "Chelsea"
+   "home": "Servette",
+   "away": "Paris FC"
   },
   {
    "start": "2026-12-16T19:50:00.000Z",
@@ -786,31 +436,17 @@
   },
   {
    "start": "2026-12-16T19:50:00.000Z",
-   "end": "2026-12-16T21:00:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Champions League",
-   "detail": "Servette v Paris FC",
-   "channels": [
-    "bein-xtra-2"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Servette",
-   "away": "Paris FC"
-  },
-  {
-   "start": "2026-12-16T19:50:00.000Z",
    "end": "2026-12-16T22:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Champions League",
-   "detail": "Roma v Real Madrid",
+   "detail": "Inter v Arsenal",
    "channels": [
-    "bein-6"
+    "bein-7"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
-   "home": "Roma",
-   "away": "Real Madrid"
+   "home": "Inter",
+   "away": "Arsenal"
   },
   {
    "start": "2026-12-16T19:50:00.000Z",
@@ -831,6 +467,20 @@
    "end": "2026-12-16T21:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Champions League",
+   "detail": "OH Leuven v Chelsea",
+   "channels": [
+    "bein-xtra-1"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "OH Leuven",
+   "away": "Chelsea"
+  },
+  {
+   "start": "2026-12-16T19:50:00.000Z",
+   "end": "2026-12-16T21:00:00.000Z",
+   "sport": "football",
+   "comp": "UEFA Champions League",
    "detail": "OL Lyonnes v Hacken",
    "channels": [
     "bein-xtra-3"
@@ -845,14 +495,14 @@
    "end": "2026-12-16T22:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Champions League",
-   "detail": "Inter v Arsenal",
+   "detail": "Roma v Real Madrid",
    "channels": [
-    "bein-7"
+    "bein-6"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
-   "home": "Inter",
-   "away": "Arsenal"
+   "home": "Roma",
+   "away": "Real Madrid"
   },
   {
    "start": "2026-12-16T19:55:00.000Z",
@@ -909,8 +559,8 @@
    "detail": "Washington Wizards @ Boston Celtics",
    "channels": [
     "espn",
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -935,7 +585,7 @@
   },
   {
    "start": "2026-12-17T02:35:00.000Z",
-   "end": "2026-12-17T05:00:00.000Z",
+   "end": "2026-12-17T05:05:00.000Z",
    "sport": "basketball",
    "comp": "NBA",
    "detail": "Los Angeles Lakers @ Minnesota Timberwolves",
@@ -1022,17 +672,16 @@
   },
   {
    "start": "2026-12-17T15:45:00.000Z",
-   "end": "2026-12-17T18:00:00.000Z",
+   "end": "2026-12-17T17:55:00.000Z",
    "sport": "football",
    "comp": "Saudi Pro League",
    "detail": "Al Hilal vs Abha",
    "channels": [
     "espn",
-    "s24",
-    "st-sports-life"
+    "s24"
    ],
    "status": "L",
-   "via": "SuperSport guide · Sport 24 guide · StarTimes guide",
+   "via": "SuperSport guide · Sport 24 guide",
    "home": "Al Hilal",
    "away": "Abha"
   },
@@ -1093,32 +742,46 @@
   },
   {
    "start": "2026-12-17T19:50:00.000Z",
-   "end": "2026-12-17T21:00:00.000Z",
+   "end": "2026-12-17T22:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Europa League",
-   "detail": "Borac Banja Luka v Riga",
+   "detail": "Kauno Žalgiris v Freiburg",
    "channels": [
-    "bein-xtra-4"
+    "bein-8"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
-   "home": "Borac Banja Luka",
-   "away": "Riga"
+   "home": "Kauno Žalgiris",
+   "away": "Freiburg"
   },
   {
    "start": "2026-12-17T19:50:00.000Z",
-   "end": "2026-12-17T21:00:00.000Z",
+   "end": "2026-12-17T22:00:00.000Z",
+   "sport": "football",
+   "comp": "English League - League Two",
+   "detail": "Crewe Alexandra v Salford City",
+   "channels": [
+    "bein-english-2"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Crewe Alexandra",
+   "away": "Salford City"
+  },
+  {
+   "start": "2026-12-17T19:50:00.000Z",
+   "end": "2026-12-17T22:15:00.000Z",
    "sport": "football",
    "comp": "UEFA Europa League",
-   "detail": "Twente v Kairat Almaty",
+   "detail": "Atalanta v Mjällby",
    "channels": [
-    "bein-xtra-8",
-    "nws-6"
+    "bein-5",
+    "nws-4"
    ],
    "status": "L",
    "via": "beIN SPORTS guide · New World Sport guide (my.t)",
-   "home": "Twente",
-   "away": "Kairat Almaty"
+   "home": "Atalanta",
+   "away": "Mjällby"
   },
   {
    "start": "2026-12-17T19:50:00.000Z",
@@ -1133,6 +796,20 @@
    "via": "beIN SPORTS guide",
    "home": "CSKA Sofia",
    "away": "Thun"
+  },
+  {
+   "start": "2026-12-17T19:50:00.000Z",
+   "end": "2026-12-17T21:00:00.000Z",
+   "sport": "football",
+   "comp": "UEFA Europa League",
+   "detail": "Inter Club d'Escaldes v AGF",
+   "channels": [
+    "bein-xtra-6"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Inter Club d'Escaldes",
+   "away": "AGF"
   },
   {
    "start": "2026-12-17T19:50:00.000Z",
@@ -1179,21 +856,6 @@
   },
   {
    "start": "2026-12-17T19:50:00.000Z",
-   "end": "2026-12-17T22:15:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Europa League",
-   "detail": "Atalanta v Mjällby",
-   "channels": [
-    "bein-5",
-    "nws-4"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide · New World Sport guide (my.t)",
-   "home": "Atalanta",
-   "away": "Mjällby"
-  },
-  {
-   "start": "2026-12-17T19:50:00.000Z",
    "end": "2026-12-17T21:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Europa League",
@@ -1211,34 +873,6 @@
    "end": "2026-12-17T21:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Europa League",
-   "detail": "Pafos v Heart of Midlothian",
-   "channels": [
-    "bein-xtra-2"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Pafos",
-   "away": "Heart of Midlothian"
-  },
-  {
-   "start": "2026-12-17T19:50:00.000Z",
-   "end": "2026-12-17T21:00:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Europa League",
-   "detail": "Inter Club d'Escaldes v AGF",
-   "channels": [
-    "bein-xtra-6"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Inter Club d'Escaldes",
-   "away": "AGF"
-  },
-  {
-   "start": "2026-12-17T19:50:00.000Z",
-   "end": "2026-12-17T21:00:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Europa League",
    "detail": "Universitatea Craiova v København",
    "channels": [
     "bein-xtra-1"
@@ -1250,31 +884,46 @@
   },
   {
    "start": "2026-12-17T19:50:00.000Z",
-   "end": "2026-12-17T22:00:00.000Z",
+   "end": "2026-12-17T21:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Europa League",
-   "detail": "Kauno Žalgiris v Freiburg",
+   "detail": "Twente v Kairat Almaty",
    "channels": [
-    "bein-8"
+    "bein-xtra-8",
+    "nws-6"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Kauno Žalgiris",
-   "away": "Freiburg"
+   "via": "beIN SPORTS guide · New World Sport guide (my.t)",
+   "home": "Twente",
+   "away": "Kairat Almaty"
   },
   {
    "start": "2026-12-17T19:50:00.000Z",
-   "end": "2026-12-17T22:00:00.000Z",
+   "end": "2026-12-17T21:00:00.000Z",
    "sport": "football",
-   "comp": "English League - League Two",
-   "detail": "Crewe Alexandra v Salford City",
+   "comp": "UEFA Europa League",
+   "detail": "Borac Banja Luka v Riga",
    "channels": [
-    "bein-english-2"
+    "bein-xtra-4"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
-   "home": "Crewe Alexandra",
-   "away": "Salford City"
+   "home": "Borac Banja Luka",
+   "away": "Riga"
+  },
+  {
+   "start": "2026-12-17T19:50:00.000Z",
+   "end": "2026-12-17T21:00:00.000Z",
+   "sport": "football",
+   "comp": "UEFA Europa League",
+   "detail": "Pafos v Heart of Midlothian",
+   "channels": [
+    "bein-xtra-2"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Pafos",
+   "away": "Heart of Midlothian"
   },
   {
    "start": "2026-12-17T19:55:00.000Z",
@@ -1373,20 +1022,6 @@
   },
   {
    "start": "2026-12-17T23:00:00.000Z",
-   "end": "2026-12-18T00:45:00.000Z",
-   "sport": "football",
-   "comp": "UEFA Europa League",
-   "detail": "Jablonec v Iberia 1999",
-   "channels": [
-    "bein-4"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Jablonec",
-   "away": "Iberia 1999"
-  },
-  {
-   "start": "2026-12-17T23:00:00.000Z",
    "end": "2026-12-18T01:00:00.000Z",
    "sport": "football",
    "comp": "UEFA Europa League",
@@ -1398,6 +1033,20 @@
    "via": "beIN SPORTS guide",
    "home": "Nordsjælland",
    "away": "KuPS"
+  },
+  {
+   "start": "2026-12-17T23:00:00.000Z",
+   "end": "2026-12-18T00:45:00.000Z",
+   "sport": "football",
+   "comp": "UEFA Europa League",
+   "detail": "Jablonec v Iberia 1999",
+   "channels": [
+    "bein-4"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Jablonec",
+   "away": "Iberia 1999"
   },
   {
    "start": "2026-12-18T00:20:00.000Z",
@@ -1449,8 +1098,8 @@
    "comp": "NBA",
    "detail": "Atlanta Hawks v Denver Nuggets",
    "channels": [
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24-extra",
     "s24"
    ],
@@ -1547,11 +1196,10 @@
    "comp": "French Cup",
    "detail": "Nice v Toulouse",
    "channels": [
-    "bein-2",
-    "st-sports-life"
+    "bein-2"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide · StarTimes guide",
+   "via": "beIN SPORTS guide",
    "home": "Nice",
    "away": "Toulouse"
   },
@@ -1613,22 +1261,8 @@
    "away": "Chicago Blackhawks"
   },
   {
-   "start": "2026-12-18T18:30:00.000Z",
-   "end": "2026-12-19T12:00:00.000Z",
-   "sport": "football",
-   "comp": "CAF Champions league",
-   "detail": "Espérance de Tunis v Petro de Luanda",
-   "channels": [
-    "bein-1"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Espérance de Tunis",
-   "away": "Petro de Luanda"
-  },
-  {
    "start": "2026-12-18T18:45:00.000Z",
-   "end": "2026-12-18T21:30:00.000Z",
+   "end": "2026-12-18T21:00:00.000Z",
    "sport": "football",
    "comp": "Football",
    "detail": "Belouizdad v AS Maniema Union",
@@ -1639,6 +1273,33 @@
    "via": "beIN SPORTS guide",
    "home": "Belouizdad",
    "away": "AS Maniema Union"
+  },
+  {
+   "start": "2026-12-18T18:50:00.000Z",
+   "end": "2026-12-18T21:00:00.000Z",
+   "sport": "football",
+   "comp": "CAF Champions League",
+   "detail": "Espérance de Tunis v Petro de Luanda",
+   "channels": [
+    "ss-africa",
+    "bein-1"
+   ],
+   "status": "L",
+   "via": "SuperSport guide · beIN SPORTS guide",
+   "home": "Espérance de Tunis",
+   "away": "Petro de Luanda"
+  },
+  {
+   "start": "2026-12-18T19:00:00.000Z",
+   "end": "2026-12-18T23:00:00.000Z",
+   "sport": "other",
+   "comp": "PDC World Darts Championship",
+   "detail": "Session 2",
+   "channels": [
+    "ss-extra-1"
+   ],
+   "status": "L",
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-18T19:00:00.000Z",
@@ -1656,19 +1317,18 @@
    "away": "Panathinaikos"
   },
   {
-   "start": "2026-12-18T19:35:00.000Z",
-   "end": "2026-12-18T22:00:00.000Z",
-   "sport": "football",
-   "comp": "French Cup",
-   "detail": "Oberlauterbach v Strasbourg",
+   "start": "2026-12-18T19:30:00.000Z",
+   "end": "2026-12-18T23:00:00.000Z",
+   "sport": "nfl",
+   "comp": "CFB",
+   "detail": "Cincinnati @ Alabama",
    "channels": [
-    "bein-3",
-    "st-sports-life"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide · StarTimes guide",
-   "home": "Oberlauterbach",
-   "away": "Strasbourg"
+   "via": "SuperSport guide",
+   "home": "Alabama",
+   "away": "Cincinnati"
   },
   {
    "start": "2026-12-18T19:35:00.000Z",
@@ -1677,26 +1337,73 @@
    "comp": "French Cup",
    "detail": "Stade Bordelais v Lorient",
    "channels": [
-    "bein-2",
-    "st-sports-focus"
+    "bein-2"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide · StarTimes guide",
+   "via": "beIN SPORTS guide",
    "home": "Stade Bordelais",
    "away": "Lorient"
   },
   {
-   "start": "2026-12-18T19:50:00.000Z",
+   "start": "2026-12-18T19:35:00.000Z",
    "end": "2026-12-18T22:00:00.000Z",
    "sport": "football",
-   "comp": "English League - Championship",
-   "detail": "West Bromwich Albion v Sheffield United",
+   "comp": "French Cup",
+   "detail": "Oberlauterbach v Strasbourg",
    "channels": [
-    "bein-4",
-    "bein-english-1"
+    "bein-3"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
+   "home": "Oberlauterbach",
+   "away": "Strasbourg"
+  },
+  {
+   "start": "2026-12-18T19:40:00.000Z",
+   "end": "2026-12-18T21:45:00.000Z",
+   "sport": "football",
+   "comp": "Serie A",
+   "detail": "Lecce v Inter",
+   "channels": [
+    "ss-swahili",
+    "ss-laliga",
+    "ss-maximo-1"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Lecce",
+   "away": "Inter"
+  },
+  {
+   "start": "2026-12-18T19:40:00.000Z",
+   "end": "2026-12-18T21:45:00.000Z",
+   "sport": "rugby",
+   "comp": "United Rugby Championship",
+   "detail": "Munster v Scarlets",
+   "channels": [
+    "ss-grandstand"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Munster",
+   "away": "Scarlets"
+  },
+  {
+   "start": "2026-12-18T19:55:00.000Z",
+   "end": "2026-12-18T22:00:00.000Z",
+   "sport": "football",
+   "comp": "EFL",
+   "detail": "West Bromwich Albion v Sheffield United",
+   "channels": [
+    "ss-premier-league",
+    "ss-kickoff",
+    "espn",
+    "ss-maximo-2",
+    "bein-english-1",
+    "bein-4"
+   ],
+   "status": "L",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "West Bromwich Albion",
    "away": "Sheffield United"
   },
@@ -1714,6 +1421,35 @@
    "note": "In flight · At sea",
    "home": "Philadelphia Flyers",
    "away": "Detroit Red Wings"
+  },
+  {
+   "start": "2026-12-19T00:20:00.000Z",
+   "end": "2026-12-19T07:30:00.000Z",
+   "sport": "cricket",
+   "comp": "International Cricket · 2nd Test Day 3",
+   "detail": "Australia v New Zealand",
+   "channels": [
+    "ss-grandstand",
+    "ss-extra-1"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Australia",
+   "away": "New Zealand"
+  },
+  {
+   "start": "2026-12-19T01:00:00.000Z",
+   "end": "2026-12-19T04:00:00.000Z",
+   "sport": "nfl",
+   "comp": "College Football Playoff",
+   "detail": "Indiana @ BYU",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "BYU",
+   "away": "Indiana"
   },
   {
    "start": "2026-12-19T02:00:00.000Z",
@@ -1743,49 +1479,107 @@
    "away": "New York Islanders"
   },
   {
-   "start": "2026-12-19T08:00:00.000Z",
-   "duration": 210,
+   "start": "2026-12-19T07:50:00.000Z",
+   "end": "2026-12-19T16:00:00.000Z",
+   "sport": "cricket",
+   "comp": "International Cricket · 1st Test Day 3",
+   "detail": "South Africa v England",
+   "channels": [
+    "ss-grandstand"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "South Africa",
+   "away": "England"
+  },
+  {
+   "start": "2026-12-19T08:10:00.000Z",
+   "end": "2026-12-19T12:20:00.000Z",
    "sport": "cricket",
    "comp": "Big Bash League",
    "detail": "Sydney Thunder v Sydney Sixers",
    "channels": [
+    "ss-extra-1",
     "s24"
    ],
    "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
+   "via": "SuperSport guide · Sport 24 guide",
    "home": "Sydney Thunder",
    "away": "Sydney Sixers"
   },
   {
-   "start": "2026-12-19T11:30:00.000Z",
-   "end": "2026-12-19T14:45:00.000Z",
+   "start": "2026-12-19T08:20:00.000Z",
+   "end": "2026-12-19T17:00:00.000Z",
+   "sport": "cricket",
+   "comp": "International Cricket · 3rd ODI",
+   "detail": "India v Sri Lanka",
+   "channels": [
+    "ss-motorsport"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "India",
+   "away": "Sri Lanka"
+  },
+  {
+   "start": "2026-12-19T12:20:00.000Z",
+   "end": "2026-12-19T14:30:00.000Z",
    "sport": "football",
    "comp": "Premier League",
    "detail": "Brentford v Newcastle United",
    "channels": [
+    "ss-swahili",
+    "ss-premier-league",
+    "ss-maximo-1",
+    "ss-maximo-2",
     "bein-english-1",
     "bein-1",
     "s24"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Brentford",
    "away": "Newcastle United"
   },
   {
-   "start": "2026-12-19T12:20:00.000Z",
-   "end": "2026-12-19T14:50:00.000Z",
+   "start": "2026-12-19T12:25:00.000Z",
+   "end": "2026-12-19T14:30:00.000Z",
    "sport": "football",
-   "comp": "English League - Championship",
+   "comp": "EFL",
    "detail": "Birmingham City v West Ham United",
    "channels": [
+    "ss-kickoff",
+    "espn",
     "bein-english-2"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Birmingham City",
    "away": "West Ham United"
+  },
+  {
+   "start": "2026-12-19T12:30:00.000Z",
+   "end": "2026-12-19T14:00:00.000Z",
+   "sport": "cycling",
+   "comp": "Cyclo-Cross WC (W) Elite Antwerp",
+   "detail": "Cyclo-Cross WC 26/27 (W) Elite Antwerp",
+   "channels": [
+    "ss-action"
+   ],
+   "status": "L",
+   "via": "SuperSport guide"
+  },
+  {
+   "start": "2026-12-19T12:30:00.000Z",
+   "end": "2026-12-19T16:30:00.000Z",
+   "sport": "other",
+   "comp": "PDC World Darts Championship",
+   "detail": "Session 1",
+   "channels": [
+    "ss-extra-1"
+   ],
+   "status": "L",
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-19T12:45:00.000Z",
@@ -1804,31 +1598,33 @@
   },
   {
    "start": "2026-12-19T12:50:00.000Z",
-   "end": "2026-12-19T15:15:00.000Z",
+   "end": "2026-12-19T15:00:00.000Z",
+   "sport": "football",
+   "comp": "CAF Confederation Cup",
+   "detail": "Red Arrows FC v Singida Black Stars",
+   "channels": [
+    "ss-africa",
+    "bein-5"
+   ],
+   "status": "L",
+   "via": "SuperSport guide · beIN SPORTS guide",
+   "home": "Red Arrows FC",
+   "away": "Singida Black Stars"
+  },
+  {
+   "start": "2026-12-19T12:55:00.000Z",
+   "end": "2026-12-19T15:00:00.000Z",
    "sport": "football",
    "comp": "LaLiga",
    "detail": "Sevilla v Racing de Santander",
    "channels": [
+    "ss-football",
     "bein-2"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Sevilla",
    "away": "Racing de Santander"
-  },
-  {
-   "start": "2026-12-19T12:50:00.000Z",
-   "end": "2026-12-19T15:15:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Red Arrows FC v Singida Black Stars",
-   "channels": [
-    "bein-5"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Red Arrows FC",
-   "away": "Singida Black Stars"
   },
   {
    "start": "2026-12-19T13:00:00.000Z",
@@ -1845,32 +1641,123 @@
    "away": "Real Racing Club"
   },
   {
-   "start": "2026-12-19T14:45:00.000Z",
-   "end": "2026-12-19T17:15:00.000Z",
+   "start": "2026-12-19T13:22:00.000Z",
+   "end": "2026-12-19T15:30:00.000Z",
+   "sport": "rugby",
+   "comp": "Top14",
+   "detail": "Lyon vs Toulon",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Lyon",
+   "away": "Toulon"
+  },
+  {
+   "start": "2026-12-19T13:25:00.000Z",
+   "end": "2026-12-19T15:30:00.000Z",
+   "sport": "rugby",
+   "comp": "United Rugby Championship",
+   "detail": "Zebre Parma v Benetton",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Zebre Parma",
+   "away": "Benetton"
+  },
+  {
+   "start": "2026-12-19T13:25:00.000Z",
+   "end": "2026-12-19T15:30:00.000Z",
+   "sport": "football",
+   "comp": "Betway Premiership",
+   "detail": "Marumo Gallants v Kaizer Chiefs",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Marumo Gallants",
+   "away": "Kaizer Chiefs"
+  },
+  {
+   "start": "2026-12-19T13:25:00.000Z",
+   "end": "2026-12-19T15:30:00.000Z",
+   "sport": "football",
+   "comp": "Betway Premiership",
+   "detail": "Sekhukhune v Golden Arrows",
+   "channels": [
+    "ss-stream-245"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Sekhukhune",
+   "away": "Golden Arrows"
+  },
+  {
+   "start": "2026-12-19T13:55:00.000Z",
+   "end": "2026-12-19T16:00:00.000Z",
+   "sport": "football",
+   "comp": "Serie A",
+   "detail": "Sassuolo v Parma",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Sassuolo",
+   "away": "Parma"
+  },
+  {
+   "start": "2026-12-19T14:50:00.000Z",
+   "end": "2026-12-19T17:00:00.000Z",
    "sport": "football",
    "comp": "Premier League",
    "detail": "Manchester City v Hull City",
    "channels": [
-    "bein-1",
+    "ss-swahili",
+    "ss-premier-league",
+    "ss-kickoff",
+    "ss-maximo-2",
     "bein-english-1",
+    "bein-1",
     "s24"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Manchester City",
    "away": "Hull City"
   },
   {
    "start": "2026-12-19T14:50:00.000Z",
-   "end": "2026-12-19T17:20:00.000Z",
+   "end": "2026-12-19T17:00:00.000Z",
+   "sport": "football",
+   "comp": "Premier League",
+   "detail": "Bournemouth v Coventry City",
+   "channels": [
+    "ss-football-plus",
+    "ss-maximo-1",
+    "bein-4"
+   ],
+   "status": "L",
+   "via": "SuperSport guide · beIN SPORTS guide",
+   "home": "Bournemouth",
+   "away": "Coventry City"
+  },
+  {
+   "start": "2026-12-19T14:50:00.000Z",
+   "end": "2026-12-19T16:55:00.000Z",
    "sport": "football",
    "comp": "Premier League",
    "detail": "Leeds United v Fulham",
    "channels": [
+    "ss-laliga",
     "bein-3"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Leeds United",
    "away": "Fulham"
   },
@@ -1890,47 +1777,63 @@
    "away": "Blackburn Rovers"
   },
   {
-   "start": "2026-12-19T14:50:00.000Z",
+   "start": "2026-12-19T14:55:00.000Z",
    "end": "2026-12-19T17:00:00.000Z",
-   "sport": "football",
-   "comp": "Premier League",
-   "detail": "Bournemouth v Coventry City",
+   "sport": "rugby",
+   "comp": "United Rugby Championship",
+   "detail": "Cardiff Rugby v Dragons",
    "channels": [
-    "bein-4"
+    "ss-tennis"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Bournemouth",
-   "away": "Coventry City"
+   "via": "SuperSport guide",
+   "home": "Cardiff Rugby",
+   "away": "Dragons"
   },
   {
-   "start": "2026-12-19T15:05:00.000Z",
-   "end": "2026-12-19T17:30:00.000Z",
+   "start": "2026-12-19T15:10:00.000Z",
+   "end": "2026-12-19T17:15:00.000Z",
    "sport": "football",
    "comp": "LaLiga",
    "detail": "Valencia v Espanyol de Barcelone",
    "channels": [
+    "ss-football",
     "bein-9",
     "nws-3"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Valencia",
    "away": "Espanyol de Barcelone"
   },
   {
-   "start": "2026-12-19T15:15:00.000Z",
-   "end": "2026-12-19T18:15:00.000Z",
+   "start": "2026-12-19T15:50:00.000Z",
+   "end": "2026-12-19T18:00:00.000Z",
    "sport": "football",
-   "comp": "CAF Champions league",
+   "comp": "CAF Champions League",
    "detail": "Zamalek v Young Africans",
    "channels": [
+    "ss-africa",
     "bein-2"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Zamalek",
    "away": "Young Africans"
+  },
+  {
+   "start": "2026-12-19T15:50:00.000Z",
+   "end": "2026-12-19T18:00:00.000Z",
+   "sport": "football",
+   "comp": "CAF Champions league",
+   "detail": "Club Africain v MC Alger",
+   "channels": [
+    "bein-5"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Club Africain",
+   "away": "MC Alger"
   },
   {
    "start": "2026-12-19T15:50:00.000Z",
@@ -1961,18 +1864,32 @@
    "away": "ASKO de Kara"
   },
   {
-   "start": "2026-12-19T15:50:00.000Z",
-   "end": "2026-12-19T18:00:00.000Z",
+   "start": "2026-12-19T15:55:00.000Z",
+   "end": "2026-12-19T17:55:00.000Z",
    "sport": "football",
-   "comp": "CAF Champions league",
-   "detail": "Club Africain v MC Alger",
+   "comp": "TSL",
+   "detail": "Galatasaray vs Alanyaspor",
    "channels": [
-    "bein-5"
+    "ss-tbc"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Club Africain",
-   "away": "MC Alger"
+   "via": "SuperSport guide",
+   "home": "Galatasaray",
+   "away": "Alanyaspor"
+  },
+  {
+   "start": "2026-12-19T15:55:00.000Z",
+   "end": "2026-12-19T18:00:00.000Z",
+   "sport": "football",
+   "comp": "Betway Premiership",
+   "detail": "AmaZulu v Kruger",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "AmaZulu",
+   "away": "Kruger"
   },
   {
    "start": "2026-12-19T16:00:00.000Z",
@@ -1995,13 +1912,40 @@
    "comp": "Saudi Super Cup",
    "detail": "Al Qadisiyah v Al Ahli",
    "channels": [
-    "s24-extra",
-    "st-sports-focus"
+    "s24-extra"
    ],
    "status": "L",
-   "via": "Sport 24 guide · StarTimes guide",
+   "via": "Sport 24 guide",
    "note": "In flight · At sea",
    "home": "Al Qadisiyah",
+   "away": "Al Ahli"
+  },
+  {
+   "start": "2026-12-19T16:25:00.000Z",
+   "end": "2026-12-19T18:30:00.000Z",
+   "sport": "rugby",
+   "comp": "United Rugby Championship",
+   "detail": "Sharks v Bulls",
+   "channels": [
+    "ss-grandstand"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Sharks",
+   "away": "Bulls"
+  },
+  {
+   "start": "2026-12-19T16:45:00.000Z",
+   "end": "2026-12-19T18:50:00.000Z",
+   "sport": "football",
+   "comp": "SPL Super Cup",
+   "detail": "Al Qadisah vs Al Ahli",
+   "channels": [
+    "espn"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Al Qadisah",
    "away": "Al Ahli"
   },
   {
@@ -2011,57 +1955,118 @@
    "comp": "French Cup",
    "detail": "Lannion v Le Mans",
    "channels": [
-    "bein-xtra-1",
-    "st-sports-life"
+    "bein-xtra-1"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide · StarTimes guide",
+   "via": "beIN SPORTS guide",
    "home": "Lannion",
    "away": "Le Mans"
+  },
+  {
+   "start": "2026-12-19T16:55:00.000Z",
+   "end": "2026-12-19T19:00:00.000Z",
+   "sport": "football",
+   "comp": "Serie A",
+   "detail": "AC Milan v Como",
+   "channels": [
+    "ss-laliga",
+    "ss-kickoff",
+    "ss-maximo-1"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "AC Milan",
+   "away": "Como"
   },
   {
    "start": "2026-12-19T17:00:00.000Z",
    "end": "2026-12-19T19:00:00.000Z",
    "sport": "football",
    "comp": "Qatar Cup",
-   "detail": "ISL ALL- Star MATCH – Swimming",
+   "detail": "ISL All",
    "channels": [
-    "bein-xtra-2"
+    "bein-sports"
    ],
    "status": "L",
    "via": "beIN SPORTS guide"
   },
   {
-   "start": "2026-12-19T17:15:00.000Z",
-   "end": "2026-12-19T19:45:00.000Z",
+   "start": "2026-12-19T17:20:00.000Z",
+   "end": "2026-12-19T19:30:00.000Z",
    "sport": "football",
    "comp": "Premier League",
    "detail": "Liverpool v Tottenham Hotspur -English Premier League 2026/2027",
    "channels": [
-    "bein-1",
+    "ss-swahili",
+    "ss-premier-league",
+    "ss-maximo-2",
     "bein-english-1",
+    "bein-1",
     "bein-4k",
     "s24"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "Liverpool",
    "away": "Tottenham Hotspur -English Premier League 2026/2027"
   },
   {
-   "start": "2026-12-19T17:20:00.000Z",
+   "start": "2026-12-19T17:25:00.000Z",
+   "end": "2026-12-19T19:30:00.000Z",
+   "sport": "rugby",
+   "comp": "Premiership Rugby",
+   "detail": "Northampton Saints v Exeter Chiefs",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Northampton Saints",
+   "away": "Exeter Chiefs"
+  },
+  {
+   "start": "2026-12-19T17:25:00.000Z",
    "end": "2026-12-19T19:30:00.000Z",
    "sport": "football",
    "comp": "LaLiga",
    "detail": "Osasuna v Villarreal",
    "channels": [
+    "ss-football",
     "bein-3",
     "nws-3"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide · New World Sport guide (my.t)",
+   "via": "SuperSport guide · beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Osasuna",
    "away": "Villarreal"
+  },
+  {
+   "start": "2026-12-19T17:25:00.000Z",
+   "end": "2026-12-19T19:30:00.000Z",
+   "sport": "rugby",
+   "comp": "United Rugby Championship",
+   "detail": "Leinster v Glasgow Warriors",
+   "channels": [
+    "ss-tennis"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Leinster",
+   "away": "Glasgow Warriors"
+  },
+  {
+   "start": "2026-12-19T17:55:00.000Z",
+   "end": "2026-12-19T20:00:00.000Z",
+   "sport": "nfl",
+   "comp": "College Football Playoff",
+   "detail": "Iowa @ Tennessee",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Tennessee",
+   "away": "Iowa"
   },
   {
    "start": "2026-12-19T18:15:00.000Z",
@@ -2092,20 +2097,6 @@
   },
   {
    "start": "2026-12-19T18:50:00.000Z",
-   "end": "2026-12-19T21:15:00.000Z",
-   "sport": "football",
-   "comp": "CAF Champions league",
-   "detail": "MAS Fes v Horoya",
-   "channels": [
-    "bein-5"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "MAS Fes",
-   "away": "Horoya"
-  },
-  {
-   "start": "2026-12-19T18:50:00.000Z",
    "end": "2026-12-19T21:00:00.000Z",
    "sport": "football",
    "comp": "Football",
@@ -2117,6 +2108,20 @@
    "via": "beIN SPORTS guide",
    "home": "AS FAR",
    "away": "Azam FC"
+  },
+  {
+   "start": "2026-12-19T18:50:00.000Z",
+   "end": "2026-12-19T21:15:00.000Z",
+   "sport": "football",
+   "comp": "CAF Champions league",
+   "detail": "MAS Fes v Horoya",
+   "channels": [
+    "bein-5"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "MAS Fes",
+   "away": "Horoya"
   },
   {
    "start": "2026-12-19T19:30:00.000Z",
@@ -2178,13 +2183,13 @@
   },
   {
    "start": "2026-12-19T23:00:00.000Z",
-   "end": "2026-12-20T13:30:00.000Z",
+   "end": "2026-12-20T01:30:00.000Z",
    "sport": "basketball",
    "comp": "NBA",
    "detail": "Portland Trail Blazers v Charlotte Hornets",
    "channels": [
-    "bein-1",
     "bein-english-1",
+    "bein-1",
     "s24"
    ],
    "status": "L",
@@ -2274,8 +2279,8 @@
    "comp": "LaLiga",
    "detail": "Rayo Vallecano v Málaga",
    "channels": [
-    "bein-5",
     "bein-english-2",
+    "bein-5",
     "nws-3"
    ],
    "status": "L",
@@ -2290,56 +2295,14 @@
    "comp": "Premier League",
    "detail": "Brighton & Hove Albion v Ipswich Town",
    "channels": [
-    "bein-1",
     "bein-english-1",
+    "bein-1",
     "s24"
    ],
    "status": "L",
    "via": "beIN SPORTS guide · Sport 24 guide",
    "home": "Brighton & Hove Albion",
    "away": "Ipswich Town"
-  },
-  {
-   "start": "2026-12-20T13:35:00.000Z",
-   "end": "2026-12-20T15:45:00.000Z",
-   "sport": "football",
-   "comp": "French Cup",
-   "detail": "Paris FC v Sochaux",
-   "channels": [
-    "bein-9"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Paris FC",
-   "away": "Sochaux"
-  },
-  {
-   "start": "2026-12-20T13:35:00.000Z",
-   "end": "2026-12-20T18:00:00.000Z",
-   "sport": "football",
-   "comp": "French Cup",
-   "detail": "Sable-sur-Sarthe v Stade Rennais French Cup",
-   "channels": [
-    "bein-xtra-1"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Sable-sur-Sarthe",
-   "away": "Stade Rennais French Cup"
-  },
-  {
-   "start": "2026-12-20T13:35:00.000Z",
-   "end": "2026-12-20T15:45:00.000Z",
-   "sport": "football",
-   "comp": "French Cup",
-   "detail": "OL v Nancy",
-   "channels": [
-    "bein-7"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "OL",
-   "away": "Nancy"
   },
   {
    "start": "2026-12-20T13:35:00.000Z",
@@ -2360,6 +2323,20 @@
    "end": "2026-12-20T15:45:00.000Z",
    "sport": "football",
    "comp": "French Cup",
+   "detail": "OL v Nancy",
+   "channels": [
+    "bein-7"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "OL",
+   "away": "Nancy"
+  },
+  {
+   "start": "2026-12-20T13:35:00.000Z",
+   "end": "2026-12-20T15:45:00.000Z",
+   "sport": "football",
+   "comp": "French Cup",
    "detail": "Valenciennes v Lille",
    "channels": [
     "bein-8"
@@ -2368,6 +2345,48 @@
    "via": "beIN SPORTS guide",
    "home": "Valenciennes",
    "away": "Lille"
+  },
+  {
+   "start": "2026-12-20T13:35:00.000Z",
+   "end": "2026-12-20T18:00:00.000Z",
+   "sport": "football",
+   "comp": "French Cup",
+   "detail": "Sable-sur-Sarthe v Stade Rennais French Cup",
+   "channels": [
+    "bein-xtra-1"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Sable-sur-Sarthe",
+   "away": "Stade Rennais French Cup"
+  },
+  {
+   "start": "2026-12-20T13:35:00.000Z",
+   "end": "2026-12-20T15:45:00.000Z",
+   "sport": "football",
+   "comp": "French Cup",
+   "detail": "Paris FC v Sochaux",
+   "channels": [
+    "bein-9"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Paris FC",
+   "away": "Sochaux"
+  },
+  {
+   "start": "2026-12-20T13:50:00.000Z",
+   "end": "2026-12-20T16:00:00.000Z",
+   "sport": "football",
+   "comp": "Premier League",
+   "detail": "Nottingham Forest v Everton",
+   "channels": [
+    "bein-4"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Nottingham Forest",
+   "away": "Everton"
   },
   {
    "start": "2026-12-20T13:50:00.000Z",
@@ -2384,28 +2403,14 @@
    "away": "Crystal Palace"
   },
   {
-   "start": "2026-12-20T13:50:00.000Z",
-   "end": "2026-12-20T17:20:00.000Z",
-   "sport": "football",
-   "comp": "Premier League",
-   "detail": "Nottingham Forest v Everton",
-   "channels": [
-    "bein-4"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Nottingham Forest",
-   "away": "Everton"
-  },
-  {
    "start": "2026-12-20T15:05:00.000Z",
-   "end": "2026-12-20T17:30:00.000Z",
+   "end": "2026-12-20T17:20:00.000Z",
    "sport": "football",
    "comp": "LaLiga",
    "detail": "Celta de Vigo v Atletico Madrid",
    "channels": [
-    "bein-english-2",
     "bein-5",
+    "bein-english-2",
     "nws-3"
    ],
    "status": "L",
@@ -2431,20 +2436,6 @@
    "start": "2026-12-20T15:50:00.000Z",
    "end": "2026-12-20T18:00:00.000Z",
    "sport": "football",
-   "comp": "CAF Champions league",
-   "detail": "Colombe Sportive v Orlando Pirates",
-   "channels": [
-    "bein-xtra-5"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Colombe Sportive",
-   "away": "Orlando Pirates"
-  },
-  {
-   "start": "2026-12-20T15:50:00.000Z",
-   "end": "2026-12-20T18:00:00.000Z",
-   "sport": "football",
    "comp": "Football",
    "detail": "AS Real Bamako v Lack Bulls",
    "channels": [
@@ -2454,6 +2445,20 @@
    "via": "beIN SPORTS guide",
    "home": "AS Real Bamako",
    "away": "Lack Bulls"
+  },
+  {
+   "start": "2026-12-20T15:50:00.000Z",
+   "end": "2026-12-20T18:00:00.000Z",
+   "sport": "football",
+   "comp": "CAF Champions league",
+   "detail": "Colombe Sportive v Orlando Pirates",
+   "channels": [
+    "bein-xtra-5"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Colombe Sportive",
+   "away": "Orlando Pirates"
   },
   {
    "start": "2026-12-20T15:50:00.000Z",
@@ -2492,8 +2497,8 @@
    "detail": "Arsenal v Manchester United",
    "channels": [
     "bein-1",
-    "bein-english-1",
     "bein-4k",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -2517,6 +2522,21 @@
   },
   {
    "start": "2026-12-20T17:20:00.000Z",
+   "end": "2026-12-20T19:30:00.000Z",
+   "sport": "football",
+   "comp": "LaLiga",
+   "detail": "Getafe v Levante UD",
+   "channels": [
+    "bein-4",
+    "nws-4"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide · New World Sport guide (my.t)",
+   "home": "Getafe",
+   "away": "Levante UD"
+  },
+  {
+   "start": "2026-12-20T17:20:00.000Z",
    "end": "2026-12-20T19:45:00.000Z",
    "sport": "football",
    "comp": "LaLiga",
@@ -2529,21 +2549,6 @@
    "via": "beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Deportivo Alaves",
    "away": "Elche"
-  },
-  {
-   "start": "2026-12-20T17:20:00.000Z",
-   "end": "2026-12-20T21:00:00.000Z",
-   "sport": "football",
-   "comp": "LaLiga",
-   "detail": "Getafe v Levante UD",
-   "channels": [
-    "bein-4",
-    "nws-4"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide · New World Sport guide (my.t)",
-   "home": "Getafe",
-   "away": "Levante UD"
   },
   {
    "start": "2026-12-20T18:00:00.000Z",
@@ -2648,7 +2653,7 @@
   },
   {
    "start": "2026-12-20T20:30:00.000Z",
-   "end": "2026-12-20T20:59:59.000Z",
+   "end": "2026-12-22T19:00:00.000Z",
    "sport": "basketball",
    "comp": "NBA",
    "detail": "Houston Rockets v Toronto Raptors",
@@ -2700,8 +2705,8 @@
    "comp": "NFL- National Football League",
    "detail": "Detroit Lions @ Minnesota Vikings",
    "channels": [
-    "bein-english-2",
     "bein-8",
+    "bein-english-2",
     "s24"
    ],
    "status": "L",
@@ -2762,8 +2767,8 @@
    "detail": "Chelsea v Aston Villa",
    "channels": [
     "bein-1",
-    "bein-english-1",
     "bein-4k",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -2778,11 +2783,12 @@
    "comp": "LaLiga",
    "detail": "Athletic Club v Real Betis",
    "channels": [
+    "bein-2",
     "bein-english-2",
-    "bein-2"
+    "nws-3"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide",
+   "via": "beIN SPORTS guide · New World Sport guide (my.t)",
    "home": "Athletic Club",
    "away": "Real Betis"
   },
@@ -2801,19 +2807,20 @@
   },
   {
    "start": "2026-12-22T00:00:00.000Z",
-   "duration": 150,
+   "end": "2026-12-22T03:00:00.000Z",
    "sport": "basketball",
    "comp": "NBA",
-   "detail": "New York Knicks @ Cleveland Cavaliers",
+   "detail": "New York Knicks v Cleveland Cavaliers",
    "channels": [
+    "bein-8",
+    "bein-english-1",
     "s24-extra",
     "s24"
    ],
    "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight",
-   "home": "Cleveland Cavaliers",
-   "away": "New York Knicks"
+   "via": "beIN SPORTS guide · Sport 24 guide",
+   "home": "New York Knicks",
+   "away": "Cleveland Cavaliers"
   },
   {
    "start": "2026-12-22T01:15:00.000Z",
@@ -2862,6 +2869,20 @@
   },
   {
    "start": "2026-12-22T19:00:00.000Z",
+   "end": "2026-12-22T20:59:59.000Z",
+   "sport": "volleyball",
+   "comp": "Volleyball",
+   "detail": "Tourcoing v Toulouse",
+   "channels": [
+    "bein-7"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Tourcoing",
+   "away": "Toulouse"
+  },
+  {
+   "start": "2026-12-22T19:00:00.000Z",
    "duration": 120,
    "sport": "basketball",
    "comp": "Euroleague Basketball",
@@ -2874,6 +2895,20 @@
    "note": "In flight · At sea",
    "home": "Bayern Munich",
    "away": "Olympiacos"
+  },
+  {
+   "start": "2026-12-22T19:30:00.000Z",
+   "end": "2026-12-22T20:59:59.000Z",
+   "sport": "handball",
+   "comp": "Handball",
+   "detail": "Nantes v Limoges",
+   "channels": [
+    "bein-sports"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Nantes",
+   "away": "Limoges"
   },
   {
    "start": "2026-12-23T00:00:00.000Z",
@@ -2979,6 +3014,51 @@
    "note": "In flight · At sea",
    "home": "Melbourne Renegades",
    "away": "Hobart Hurricanes"
+  },
+  {
+   "start": "2026-12-25T17:00:00.000Z",
+   "duration": 150,
+   "sport": "basketball",
+   "comp": "NBA",
+   "detail": "San Antonio Spurs @ New York Knicks",
+   "channels": [
+    "s24"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea",
+   "home": "New York Knicks",
+   "away": "San Antonio Spurs"
+  },
+  {
+   "start": "2026-12-25T19:30:00.000Z",
+   "duration": 150,
+   "sport": "basketball",
+   "comp": "NBA",
+   "detail": "Miami Heat @ Boston Celtics",
+   "channels": [
+    "s24"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea",
+   "home": "Boston Celtics",
+   "away": "Miami Heat"
+  },
+  {
+   "start": "2026-12-25T22:00:00.000Z",
+   "duration": 150,
+   "sport": "basketball",
+   "comp": "NBA",
+   "detail": "Philadelphia 76ers @ Los Angeles Lakers",
+   "channels": [
+    "s24"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea",
+   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers"
   }
  ],
  "overrides": [],
@@ -5666,7 +5746,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-15T15:29:42.226Z",
+   "checked": "2026-12-16T08:40:07.971Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -5694,7 +5774,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-15T15:29:42.643Z",
+   "checked": "2026-12-16T08:40:11.323Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -5715,7 +5795,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-15T15:29:42.939Z",
+   "checked": "2026-12-16T08:40:11.679Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
