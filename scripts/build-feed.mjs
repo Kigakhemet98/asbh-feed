@@ -184,20 +184,34 @@ async function azam() {
   const H = { platform: 'WEBAPP', language: 'en', local: 'WEBAPP' };
   const out = []; const seen = new Set();
   const eatMidnight = (o) => { const d = new Date(NOW + 3 * 3600e3 + o * 864e5); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) - 3 * 3600e3; };
-  for (let o = 0; o < 7; o++) {
+  /* Azam Sports 1, 2, 3 and 5 (Tanzanian, Zanzibar, Kenyan and Ugandan leagues) tag only some live matches "LIVE": the first
+   * showing of a match between 12:00 and 23:30 EAT counts as live; night and morning repeats and later showings do not. Azam Sports 4
+   * (LaLiga, Serie A, Saudi league) always tags live matches. */
+  const firstSeen = new Map();
+  const pairKey = (t) => t.replace(/\bLIVE\b/ig, '').toLowerCase().split(/\s+vs?\s+/).map((x) => x.replace(/[^a-z0-9]/g, '')).sort().join('|');
+  const localLive = (id, t, start, end) => { if (id === 'azam-4' || !(end - start >= 100 * 60e3)) return false;   // a full match slot (fight-night bouts are short repeats)
+    const h = new Date(start + 3 * 3600e3).getUTCHours(), mi = new Date(start + 3 * 3600e3).getUTCMinutes();
+    return firstSeen.get(pairKey(t)) === start && h >= 12 && (h < 23 || mi <= 30); };
+  const days = [];
+  for (let o = -2; o < 7; o++) {
     let all = []; let off = 0; let cnt = 0;
     try {
       do {
         const j = await get(`https://api.aztv.videoready.tv/content-detail-service/pub/v1/mybox/${eatMidnight(o)}?offset=${off}&limit=100`, { headers: H });
         if (!j.data) break; cnt = j.data.meta.count || 0; all = all.concat(j.data.meta.meta || []); off += 100;
       } while (off < cnt && off < 1000);
-    } catch (e) { if (o === 0) throw e; break; }
+    } catch (e) { if (o === 0) throw e; if (o > 0) break; continue; }
+    days.push(all);
+    for (const ch of all) { if (!/azam sports \d/i.test(ch.title || '')) continue; for (const e of ch.channelDay || []) { if (!/\sVS?\s/i.test(e.title || '')) continue; const k = pairKey(e.title); if (!firstSeen.has(k) || e.eventStartUtc < firstSeen.get(k)) firstSeen.set(k, e.eventStartUtc); } }
+  }
+  for (const all of days) {
     for (const ch of all) {
       const m = /azam sports (\d)/i.exec(ch.title || ''); if (!m) continue; const id = 'azam-' + m[1]; if (!CHAN[id]) continue;
       for (const e of ch.channelDay || []) {
-        const t = e.title || ''; if (!/\bLIVE\b/i.test(t) || !/\sV\s/i.test(t)) continue;
+        const t = e.title || ''; if (!/\sVS?\s/i.test(t)) continue;
+        if (!/\bLIVE\b/i.test(t) && !localLive(id, t, e.eventStartUtc, e.eventEndUtc)) continue;
         const start = e.eventStartUtc; if (!inWindow(start)) continue;
-        const raw = t.replace(/\bLIVE\b/ig, '').replace(/\s+/g, ' ').trim(); const p = raw.split(/\s+V\s+/i);
+        const raw = t.replace(/\bLIVE\b/ig, '').replace(/\s+/g, ' ').trim(); const p = raw.split(/\s+VS?\s+/i);
         const detail = `${titleCase(p[0])} v ${titleCase(p.slice(1).join(' v '))}`.replace(/Guinea Bissau/i, 'Guinea-Bissau');
         const k = start + '|' + detail; if (seen.has(k)) continue; seen.add(k);
         const sport = SPORT((e.boxCoverImage || '') + ' ' + t) === 'other' ? 'football' : SPORT((e.boxCoverImage || '') + ' ' + t);
@@ -220,11 +234,18 @@ async function page(tz = 'Africa/Nairobi') {
 
 /* StarTimes: channel page → date tabs → rows "HH:MM  Competition-Home vs Away" (EAT, browser time zone) */
 const ST_CHANNELS = { 649: 'st-world-football', 302: 'st-sports-premium', 443: 'st-sports-life', 266: 'st-sports-focus', 1031981242: 'st-sports-arena', 150: 'espn', 151: 'espn2' };   // Sanyuka Prime publishes no guide
+const capsTitle = (s) => /[a-z]/.test(s) ? s : s.toLowerCase().replace(/(^|[\s.'-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(Fc|Cf|Ud|Cd|Sc|Afc|Rcd|Ca|Sd|Ac|As|Us|Ssc|Psg|Osc|Rc|Bsc)\b/g, (x) => x.toUpperCase());
+/* "Copa del Rey 2026-27 (Round of 32)-REAL AVILA vs REAL MADRID(Live)": the competition ends at the last "-" after a season,
+ * round, matchday or ")" (team names may contain hyphens); "(Live)" marks the live showing, every other airing is a replay */
 function splitSlot(title) {
-  const t = title.replace(/\s+/g, ' ').trim(); if (!/ vs\.? /i.test(t)) return null;
-  const m = /^(.*?(?:MD ?\d+|\)|\bR\d+|Round \d+|Matchday \d+|\d{4}(?:[-/]\d{2,4})?))\s*-\s*(.+ vs\.? .+)$/i.exec(t);
-  const [comp, teams] = m ? [m[1], m[2]] : (() => { const i = t.lastIndexOf('-', t.search(/ vs\.? /i)); return i > 0 ? [t.slice(0, i), t.slice(i + 1)] : ['', t]; })();
-  const v = / vs\.? /i.exec(teams); return { comp: comp.trim(), home: teams.slice(0, v.index).trim(), away: teams.slice(v.index + v[0].length).trim() };
+  let t = title.replace(/\s+/g, ' ').trim(); const live = /\(\s*live\s*\)/i.test(t); t = t.replace(/\(\s*live\s*\)/ig, '').trim();
+  const v = / vs\.? /i.exec(t); if (!v) return null;
+  const before = t.slice(0, v.index); const after = t.slice(v.index + v[0].length);
+  const m = /^(.*(?:MD ?\d+|\)|\bR\d+|Round \d+|Matchday \d+|\b\d{2,4}[-/]\d{2,4}|\b\d{4}))\s*-\s*(.+)$/i.exec(before);
+  let comp, home;
+  if (m) { comp = m[1]; home = m[2]; } else { const k = before.lastIndexOf('-'); [comp, home] = k > 0 ? [before.slice(0, k), before.slice(k + 1)] : ['', before]; }
+  const compName = comp.replace(/\([^)]*\)/g, ' ').replace(/\b(MD|Matchday|Round|R) ?\d+\b/gi, ' ').replace(/\b\d{2,4}\s*[-/]\s*\d{2,4}\b|\b(19|20)\d{2}\b/g, ' ').replace(/\s+/g, ' ').trim();
+  return { comp: compName, home: capsTitle(home.trim()), away: capsTitle(after.trim()), live };
 }
 async function startimes() {
   const slots = []; const pg = await page();
@@ -233,19 +254,24 @@ async function startimes() {
     try {
       await pg.goto(`https://m.startimestv.com/browser/liveDetail?channelId=${cid}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await pg.waitForSelector('.tv-guide li', { timeout: 30000 });   // ads keep the network busy: wait for the guide itself
-      const tabs = await pg.$$eval('.tv-guide li span', (s) => s.map((x) => x.textContent.trim()));
-      const ti = tabs.indexOf('Today');
+      const tabs = await pg.$$eval('.tv-guide li', (s) => s.map((x) => x.textContent.trim()));
+      const ti = tabs.indexOf('Today'); let days = 0;
       for (let i = Math.max(0, ti); i < tabs.length; i++) {
-        await pg.click(`.tv-guide li:nth-child(${i + 1}) span`); await pg.waitForTimeout(1800);
+        try {
+          await pg.$$eval('.tv-guide li', (s, n) => { s[n].scrollIntoView(); (s[n].querySelector('span') || s[n]).click(); }, i);   // ads cover the tabs: click through the page
+          await pg.waitForTimeout(2200);
+        } catch (e) { log('startimes', cid, tabs[i], e.message); continue; }
         const rows = await pg.$$eval('.epg', (els) => els.map((e) => ({ time: (e.querySelector('.playTime') || {}).textContent || '', title: ((e.querySelector('.playTitle') || {}).childNodes[0] || {}).textContent || '' })));
         const eat = new Date(NOW + 3 * 3600e3); let y = eat.getUTCFullYear(), mo = eat.getUTCMonth(), d = eat.getUTCDate();
         if (tabs[i] !== 'Today') { const [mm, dd] = tabs[i].split('/').map(Number); mo = mm - 1; d = dd; if (mm - 1 < eat.getUTCMonth() - 6) y++; }
+        days++;
         for (const r of rows) {
-          const tm = /(\d{1,2}):(\d{2})/.exec(r.time); if (!tm) continue; const s = splitSlot(r.title); if (!s || SKIP.test(r.title)) continue;
+          const tm = /(\d{1,2}):(\d{2})/.exec(r.time); if (!tm) continue; const sl = splitSlot(r.title); if (!sl || (SKIP.test(r.title) && !sl.live)) continue;
           const start = Date.UTC(y, mo, d, +tm[1] - 3, +tm[2]); if (!inWindow(start)) continue;
-          slots.push({ start: iso(start), teams: [s.home, s.away], comp: s.comp, channels: [ch], source: 'StarTimes guide' });
+          slots.push({ start: iso(start), teams: [sl.home, sl.away], comp: sl.comp, live: sl.live, channels: [ch], source: 'StarTimes guide' });
         }
       }
+      log('startimes', cid, ch, days + ' days');
     } catch (e) { log('startimes', cid, e.message); }
   }
   await pg.context().close();
@@ -541,10 +567,18 @@ async function ssMedia() {
   for (let d = 0; d < 7; d++) {
     const dt = new Date(NOW + 2 * 3600e3 + d * 864e5);   // South African date
     const body = new URLSearchParams({ f_year: String(dt.getUTCFullYear()), f_month: String(dt.getUTCMonth() + 1), f_day: String(dt.getUTCDate()), btn_process: 'Fetch results' });
-    const r = d === 0 ? await fetch('https://wsd.supersport.com/media/ms_schedule.asp', { headers: UA })
-      : await fetch('https://wsd.supersport.com/media/ms_schedule.asp', { method: 'POST', headers: { ...UA, 'content-type': 'application/x-www-form-urlencoded' }, body });
-    if (!r.ok) { if (d === 0) throw new Error(r.status + ' media schedule'); break; }
-    const evs = CLEAN.parseSSMedia(new TextDecoder('latin1').decode(await r.arrayBuffer()));   // the page is ISO-8859-1 if (!evs.length && d > 0) break; events.push(...evs);
+    let html = '', status = 0;
+    for (let a = 0; a < 3 && !/txt_black_10/.test(html); a++) {   // SuperSport's gateway often answers "Bad Response" (502): try again
+      if (a) await new Promise((ok) => setTimeout(ok, 8000));
+      try {
+        const r = d === 0 ? await fetch('https://wsd.supersport.com/media/ms_schedule.asp', { headers: UA, signal: AbortSignal.timeout(60000) })
+          : await fetch('https://wsd.supersport.com/media/ms_schedule.asp', { method: 'POST', headers: { ...UA, 'content-type': 'application/x-www-form-urlencoded' }, body, signal: AbortSignal.timeout(60000) });
+        status = r.status; html = new TextDecoder('latin1').decode(await r.arrayBuffer());   // the page is ISO-8859-1
+      } catch (e) { status = e.name; }
+    }
+    if (!/txt_black_10/.test(html)) { if (d === 0) throw new Error(`SuperSport media schedule unavailable (${status}${/mcafee|bad response/i.test(html) ? ', SuperSport gateway error' : ''})`); break; }
+    const evs = CLEAN.parseSSMedia(html);
+    if (!evs.length && d > 0) break; events.push(...evs);
   }
   return { events };
 }
@@ -613,6 +647,16 @@ const auto = [];
 for (const name of ['startimes', 'canalplus']) for (const s of parts[name].slots || []) {
   const t = +new Date(s.start); const probe = { home: s.teams[0], away: s.teams[1] };
   const real = events.concat(fx).find((x) => Math.abs(+new Date(x.start) - t) <= 30 * 60e3 && sameMatch(x, probe));
+  if (!real && s.live) {   // StarTimes marks its live showings "(Live)": list them even when no other source has the match (Copa del Rey, Coupe de France early rounds)
+    const mm = new Date(t).getUTCMinutes(); const ko = [5, 10].includes(mm % 15) ? t + (15 - (mm % 15)) * 60e3 : t;   // the slot opens 10 min before kick-off
+    let ev = events.find((x) => Math.abs(+new Date(x.start) - ko) <= 45 * 60e3 && sameMatch(x, probe));
+    if (!ev) {
+      const sp = SPORT(`${s.comp} ${s.teams.join(' ')}`); ev = { start: iso(ko), end: iso(ko + 2 * 3600e3), sport: sp === 'other' ? 'football' : sp, comp: s.comp || '', detail: `${s.teams[0]} v ${s.teams[1]}`, home: s.teams[0], away: s.teams[1], channels: [], status: 'L', via: s.source };
+      try { CLEAN.cleanEvent(ev); } catch { /* keep as is */ }
+      events.push(ev);
+    }
+    ev.channels = [...new Set(ev.channels.concat(s.channels))]; continue;
+  }
   if (!real) continue;   // replay, highlights or a match nobody else lists: not added
   auto.push({ start: real.start, date: new Date(+new Date(real.start) + 3 * 3600e3).toISOString().slice(0, 10), teams: sides(real), channels: s.channels, source: s.source + ' (auto)' });
   let ev = events.find((x) => Math.abs(+new Date(x.start) - +new Date(real.start)) <= 30 * 60e3 && sameMatch(x, real));
