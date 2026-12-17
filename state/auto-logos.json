@@ -1347,6 +1347,14 @@
    "file": "auto/comp-english-league-cup.png",
    "source": "https://en.wikipedia.org/wiki/EFL_Cup",
    "image": "EFL_(Carabao)_Cup_Logo.svg"
+  },
+  {
+   "key": "comp:coupe-de-france",
+   "comp": "^Coupe de France$",
+   "name": "Coupe de France",
+   "file": "auto/comp-coupe-de-france.png",
+   "source": "https://en.wikipedia.org/wiki/Coupe_de_France",
+   "image": "Coupe_de_France_logo_(2022).svg"
   }
  ],
  "misses": {
