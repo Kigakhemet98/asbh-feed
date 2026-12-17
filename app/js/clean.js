@@ -22,6 +22,8 @@
 
   /* ---- competition names ---- */
   const COMP_FIX = [
+    [/^(french cup|coupe de france)\b/i, 'Coupe de France'], [/^portuguese cup\b|^ta[cç]a de portugal\b/i, 'Taça de Portugal'], [/^la ?liga$/i, 'LaLiga'],
+    [/^(roshn )?saudi (pro )?league$/i, 'Saudi Pro League'], [/^copa del rey\b/i, 'Copa del Rey'], [/^(carabao|efl) cup\b/i, 'Carabao Cup'],
     [/^LI$/, 'Premier League'], [/^LE$/, 'LaLiga'], [/^LA$/, 'Serie A'], [/^LF$/, 'Ligue 1'], [/^BL$/, 'Bundesliga'],
     [/^Starligue$|^LNH/i, 'French Handball · Starligue'],
     [/^UCL$/, 'UEFA Champions League'], [/^UEL$/, 'UEFA Europa League'], [/^UECL$/, 'UEFA Conference League'], [/^UYL$/, 'UEFA Youth League'], [/^PL$/, 'Premier League'],
