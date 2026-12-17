@@ -1201,6 +1201,126 @@
    "file": "auto/football-pfc-nasaf.png",
    "source": "https://en.wikipedia.org/wiki/FC_Nasaf",
    "image": "FC_Nasaf_logo.svg"
+  },
+  {
+   "key": "football:gor-mahia",
+   "id": "auto-football-gor-mahia",
+   "name": "Gor Mahia",
+   "sport": "football",
+   "aliases": [
+    "gor-mahia"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-gor-mahia.png",
+   "source": "https://en.wikipedia.org/wiki/Gor_Mahia_F.C.",
+   "image": "Gor_Mahia_F.C._logo.svg"
+  },
+  {
+   "key": "football:real-avila",
+   "id": "auto-football-real-avila",
+   "name": "Real Avila",
+   "sport": "football",
+   "aliases": [
+    "real-avila"
+   ],
+   "comps": [
+    "Copa del Rey"
+   ],
+   "file": "auto/football-real-avila.png",
+   "source": "https://en.wikipedia.org/wiki/Real_%C3%81vila_CF",
+   "image": "Real_Ávila_CF_logo.svg"
+  },
+  {
+   "key": "football:benfica-lisbon",
+   "id": "auto-football-benfica-lisbon",
+   "name": "Benfica Lisbon",
+   "sport": "football",
+   "aliases": [
+    "benfica-lisbon"
+   ],
+   "comps": [
+    "Taça de Portugal"
+   ],
+   "file": "auto/football-benfica-lisbon.png",
+   "source": "https://en.wikipedia.org/wiki/S.L._Benfica",
+   "image": "SL_Benfica_logo.svg"
+  },
+  {
+   "key": "football:cd-tondela",
+   "id": "auto-football-cd-tondela",
+   "name": "CD Tondela",
+   "sport": "football",
+   "aliases": [
+    "cd-tondela"
+   ],
+   "comps": [
+    "Taça de Portugal"
+   ],
+   "file": "auto/football-cd-tondela.png",
+   "source": "https://en.wikipedia.org/wiki/C.D._Tondela",
+   "image": "C.D._Tondela_logo.svg"
+  },
+  {
+   "key": "football:r-racing-club",
+   "id": "auto-football-r-racing-club",
+   "name": "R. Racing Club",
+   "sport": "football",
+   "aliases": [
+    "r-racing-club"
+   ],
+   "comps": [
+    "LaLiga"
+   ],
+   "file": "auto/football-r-racing-club.png",
+   "source": "https://en.wikipedia.org/wiki/Racing_Club_de_Avellaneda",
+   "image": "Escudo_de_Racing_Club_(2014).svg"
+  },
+  {
+   "key": "football:rcd-espanyol-de-barcelona",
+   "id": "auto-football-rcd-espanyol-de-barcelona",
+   "name": "RCD Espanyol de Barcelona",
+   "sport": "football",
+   "aliases": [
+    "rcd-espanyol-de-barcelona"
+   ],
+   "comps": [
+    "LaLiga"
+   ],
+   "file": "auto/football-rcd-espanyol-de-barcelona.png",
+   "source": "https://en.wikipedia.org/wiki/RCD_Espanyol",
+   "image": "RCD_Espanyol_crest.svg"
+  },
+  {
+   "key": "football:albacete-bp",
+   "id": "auto-football-albacete-bp",
+   "name": "Albacete BP",
+   "sport": "football",
+   "aliases": [
+    "albacete-bp"
+   ],
+   "comps": [
+    "Liga Hypermotion"
+   ],
+   "file": "auto/football-albacete-bp.png",
+   "source": "https://en.wikipedia.org/wiki/Albacete_Balompi%C3%A9",
+   "image": "Albacete_balompie.svg"
+  },
+  {
+   "key": "football:sport-club-freiburg",
+   "id": "auto-football-sport-club-freiburg",
+   "name": "Sport-Club Freiburg",
+   "sport": "football",
+   "aliases": [
+    "sport-club-freiburg"
+   ],
+   "comps": [
+    "Bundesliga"
+   ],
+   "file": "auto/football-sport-club-freiburg.png",
+   "source": "https://en.wikipedia.org/wiki/SC_Freiburg",
+   "image": "SC_Freiburg_logo.svg"
   }
  ],
  "comps": [
@@ -1355,6 +1475,30 @@
    "file": "auto/comp-coupe-de-france.png",
    "source": "https://en.wikipedia.org/wiki/Coupe_de_France",
    "image": "Coupe_de_France_logo_(2022).svg"
+  },
+  {
+   "key": "comp:taca-de-portugal",
+   "comp": "^Taça de Portugal$",
+   "name": "Taça de Portugal",
+   "file": "auto/comp-taca-de-portugal.png",
+   "source": "https://en.wikipedia.org/wiki/Ta%C3%A7a_de_Portugal",
+   "image": "Taça_de_Portugal_Trophy.svg"
+  },
+  {
+   "key": "comp:one-fight-night-50",
+   "comp": "^ONE Fight Night 50$",
+   "name": "ONE Fight Night 50",
+   "file": "auto/comp-one-fight-night-50.png",
+   "source": "https://en.wikipedia.org/wiki/2026_in_ONE_Championship",
+   "image": "ONE_Championship_company_logo.png"
+  },
+  {
+   "key": "comp:liga-hypermotion",
+   "comp": "^Liga Hypermotion$",
+   "name": "Liga Hypermotion",
+   "file": "auto/comp-liga-hypermotion.png",
+   "source": "https://en.wikipedia.org/wiki/La_Liga",
+   "image": "LaLiga_EA_Sports_2023_Vertical_Logo.svg"
   }
  ],
  "misses": {
@@ -1401,7 +1545,7 @@
   "comp:uefa-el": 1796833345378,
   "comp:world-darts-championship": 1796833347244,
   "comp:xaba-boxing-promotions-build-up": 1796833348185,
-  "football:al-qadisiyah": 1796914043330,
+  "football:al-qadisiyah": 1797530195980,
   "football:pamba-jiji": 1797042835485,
   "football:kagera-sugar": 1797042835765,
   "basketball:rapters": 1797042836618,
@@ -1423,7 +1567,9 @@
   "football:reipertswiller": 1797348386449,
   "football:deportivo-la-corogne": 1797348386697,
   "football:al-fahya": 1797449278104,
-  "volleyball:tourcoing": 1797449278430
+  "volleyball:tourcoing": 1797449278430,
+  "football:aps-bomet-fc": 1797530193122,
+  "football:ud-leira": 1797530193306
  },
  "block": [
   "cricket:melbourne",
