@@ -1,6 +1,6 @@
 name: Probe TV guides (diagnostics)
 on: workflow_dispatch
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   probe:
     runs-on: ubuntu-latest
@@ -13,5 +13,8 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: node scripts/probe-guides.mjs
-      - uses: actions/upload-artifact@v4
-        with: { name: probe, path: probe }
+      - name: Push the output to the probe branch
+        run: |
+          cd probe && git init -q && git checkout -q -b probe && git add -A
+          git -c user.name=asbh-feed-bot -c user.email=asbh-feed-bot@users.noreply.github.com commit -qm "probe $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" probe
