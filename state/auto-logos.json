@@ -1321,6 +1321,36 @@
    "file": "auto/football-sport-club-freiburg.png",
    "source": "https://en.wikipedia.org/wiki/SC_Freiburg",
    "image": "SC_Freiburg_logo.svg"
+  },
+  {
+   "key": "football:ulinzi-stars",
+   "id": "auto-football-ulinzi-stars",
+   "name": "Ulinzi Stars",
+   "sport": "football",
+   "aliases": [
+    "ulinzi-stars"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-ulinzi-stars.png",
+   "source": "https://en.wikipedia.org/wiki/Ulinzi_Stars_F.C.",
+   "image": "Ulinzi_Stars_FC_logo.png"
+  },
+  {
+   "key": "football:al-wasl",
+   "id": "auto-football-al-wasl",
+   "name": "Al Wasl",
+   "sport": "football",
+   "aliases": [
+    "al-wasl"
+   ],
+   "comps": [
+    "AFC Champions League"
+   ],
+   "file": "auto/football-al-wasl.png",
+   "source": "https://en.wikipedia.org/wiki/Al_Wasl_F.C.",
+   "image": "Al_Wasl_FC_Logo.svg"
   }
  ],
  "comps": [
@@ -1569,7 +1599,8 @@
   "football:al-fahya": 1797449278104,
   "volleyball:tourcoing": 1797449278430,
   "football:aps-bomet-fc": 1797530193122,
-  "football:ud-leira": 1797530193306
+  "football:ud-leira": 1797530193306,
+  "football:nairobi-utd": 1797623176600
  },
  "block": [
   "cricket:melbourne",
