@@ -1396,6 +1396,21 @@
    "file": "auto/nfl-western-michigan.png",
    "source": "https://en.wikipedia.org/wiki/2025_Western_Michigan_Broncos_football_team",
    "image": "Western_Michigan_Broncos_(2021)_logo.svg"
+  },
+  {
+   "key": "cricket:new-zealand-2nd-test-day-4",
+   "id": "auto-cricket-new-zealand-2nd-test-day-4",
+   "name": "New Zealand 2nd Test Day 4",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-2nd-test-day-4"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-2nd-test-day-4.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
   }
  ],
  "comps": [
@@ -1574,6 +1589,30 @@
    "file": "auto/comp-liga-hypermotion.png",
    "source": "https://en.wikipedia.org/wiki/La_Liga",
    "image": "LaLiga_EA_Sports_2023_Vertical_Logo.svg"
+  },
+  {
+   "key": "comp:uci-cyclo-cross-world-cup",
+   "comp": "^UCI Cyclo-Cross World Cup$",
+   "name": "UCI Cyclo-Cross World Cup",
+   "file": "auto/comp-uci-cyclo-cross-world-cup.png",
+   "source": "https://en.wikipedia.org/wiki/2026_UCI_Cyclo-cross_World_Championships",
+   "image": "Official_logo_for_2026_UCI_cyclo-cross_world_championships.png"
+  },
+  {
+   "key": "comp:nz-women-s-cricket-odi-series",
+   "comp": "^NZ Women's Cricket - ODI Series$",
+   "name": "NZ Women's Cricket - ODI Series",
+   "file": "auto/comp-nz-women-s-cricket-odi-series.png",
+   "source": "https://en.wikipedia.org/wiki/International_cricket",
+   "image": "ICC_logo_(2026).svg"
+  },
+  {
+   "key": "comp:ind-cricket-t20-international",
+   "comp": "^IND Cricket - T20 International$",
+   "name": "IND Cricket - T20 International",
+   "file": "auto/comp-ind-cricket-t20-international.png",
+   "source": "https://en.wikipedia.org/wiki/International_cricket",
+   "image": "ICC_logo_(2026).svg"
   }
  ],
  "misses": {
@@ -1618,7 +1657,7 @@
   "rugby:union-bordeaux-b-gles": 1796833342514,
   "comp:junior-women-s-incoming-friendly": 1796833342910,
   "comp:uefa-el": 1796833345378,
-  "comp:world-darts-championship": 1796833347244,
+  "comp:world-darts-championship": 1797724375538,
   "comp:xaba-boxing-promotions-build-up": 1796833348185,
   "football:al-qadisiyah": 1797530195980,
   "football:pamba-jiji": 1797042835485,
@@ -1646,7 +1685,11 @@
   "football:aps-bomet-fc": 1797530193122,
   "football:ud-leira": 1797530193306,
   "football:nairobi-utd": 1797623176600,
-  "football:cr-belouidad": 1797671684931
+  "football:cr-belouidad": 1797671684931,
+  "football:asko-kara": 1797724373226,
+  "cricket:england-1st-test-day-4": 1797724374494,
+  "cricket:new-zealand-2nd-test-day-5": 1797724374856,
+  "cricket:england-1st-test-day-5": 1797724375229
  },
  "block": [
   "cricket:melbourne",

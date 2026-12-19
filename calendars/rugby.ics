@@ -8,80 +8,8 @@ X-WR-TIMEZONE:Africa/Nairobi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:509e38ca63fea57b6d18@asbh
-DTSTAMP:20261219T190730Z
-DTSTART:20261219T162500Z
-DTEND:20261219T183000Z
-SUMMARY:Hollywoodbets Sharks v Vodacom Bulls · United Rugby Championship
-DESCRIPTION:United Rugby Championship\nLIVE on: SuperSport Grandstand (DSt
- 
- v 221 · 201)\, SuperSport Rugby (DStv 231 · 211)\nSource: SuperSport
-  gu
- ide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Rugby (DStv
- 
-  231 · 211)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hollywoodbets Sharks v Vodacom Bulls starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1d91d1b2ecd0e15879dc@asbh
-DTSTAMP:20261219T190730Z
-DTSTART:20261219T172500Z
-DTEND:20261219T193000Z
-SUMMARY:Northampton Saints v Exeter Chiefs · Premiership Rugby
-DESCRIPTION:Premiership Rugby\nLIVE on: SuperSport Events (DStv 199)\nSour
- 
- ce: SuperSport guide · SuperSport media schedule
-LOCATION:SuperSport Events (DStv 199)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Northampton Saints v Exeter Chiefs starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:77c89beeded06f38fc62@asbh
-DTSTAMP:20261219T190730Z
-DTSTART:20261219T172500Z
-DTEND:20261219T193000Z
-SUMMARY:Leinster Rugby v Glasgow Warriors · United Rugby Championship
-DESCRIPTION:United Rugby Championship\nLIVE on: SuperSport Tennis (DStv 23
- 
- 4 · 214)\nSource: SuperSport guide · SuperSport media schedule
-LOCATION:SuperSport Tennis (DStv 234 · 214)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Leinster Rugby v Glasgow Warriors starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:cd9a2d1755f815575414@asbh
-DTSTAMP:20261219T190730Z
-DTSTART:20261219T194000Z
-DTEND:20261219T214500Z
-SUMMARY:Connacht Rugby v Edinburgh Rugby · United Rugby Championship
-DESCRIPTION:United Rugby Championship\nLIVE on: SuperSport Rugby (DStv 231
- 
-  · 211)\nSource: SuperSport media schedule
-LOCATION:SuperSport Rugby (DStv 231 · 211)
-CATEGORIES:rugby
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Connacht Rugby v Edinburgh Rugby starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:110b696ac2545754893e@asbh
-DTSTAMP:20261219T190730Z
+DTSTAMP:20261219T235257Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:Stade Francais vs Toulouse · Top14
@@ -98,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:02b0ee0d23636234289b@asbh
-DTSTAMP:20261219T190730Z
+DTSTAMP:20261219T235257Z
 DTSTART:20261220T045900Z
 DTEND:20261220T070600Z
 SUMMARY:Urayasu D-Rocks vs Tochigi Heat · Japan Rugby League One
@@ -117,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9a092fe6603c4820f4c7@asbh
-DTSTAMP:20261219T190730Z
+DTSTAMP:20261219T235257Z
 DTSTART:20261220T145500Z
 DTEND:20261220T170000Z
 SUMMARY:Bristol Bears v Harlequins · Gallagher Premiership Rugby
