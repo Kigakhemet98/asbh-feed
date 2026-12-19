@@ -8,21 +8,19 @@ X-WR-TIMEZONE:Africa/Nairobi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:341ebbb17c052c3b64ae@asbh
-DTSTAMP:20261219T150029Z
-DTSTART:20261219T123000Z
-DTEND:20261219T140000Z
-SUMMARY:Cyclo-Cross WC 26/27 (W) Elite Antwerp · Cyclo-Cross WC (W) Elite
+UID:343fffe27dcff10b3557@asbh
+DTSTAMP:20261219T190730Z
+DTSTART:20261220T123000Z
+DTEND:20261220T140000Z
+SUMMARY:Women Elite Koksijde · UCI Cyclo-Cross World Cup
+DESCRIPTION:UCI Cyclo-Cross World Cup\nLIVE on: SuperSport Extra 2 (DStv 2
  
-  Antwerp
-DESCRIPTION:Cyclo-Cross WC (W) Elite Antwerp\nLIVE on: SuperSport Action (
- 
- DStv 229 · 209)\nSource: SuperSport guide
-LOCATION:SuperSport Action (DStv 229 · 209)
+ 17 (South Africa))\nSource: SuperSport media schedule
+LOCATION:SuperSport Extra 2 (DStv 217 (South Africa))
 CATEGORIES:cycling
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Cyclo-Cross WC 26/27 (W) Elite Antwerp starts in 10 minutes
+DESCRIPTION:Women Elite Koksijde starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
