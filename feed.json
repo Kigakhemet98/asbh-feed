@@ -6,78 +6,79 @@
   "notes": "This notice can now be closed"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-19T00:33:36.218Z",
+ "updated": "2026-12-19T09:17:46.908Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
-   "count": 125,
-   "at": "2026-12-19T00:30:37.948Z"
+   "count": 123,
+   "at": "2026-12-19T09:14:49.138Z"
   },
   "bein": {
-   "ok": true,
-   "count": 82,
-   "at": "2026-12-19T00:30:39.464Z"
+   "ok": false,
+   "error": "403 https://www.beinsports.com/api/opta/tv-channel?region=en-mena",
+   "kept": 81,
+   "at": "2026-12-19T09:14:49.235Z"
   },
   "nws": {
    "ok": true,
    "count": 13,
-   "at": "2026-12-19T00:30:42.881Z"
+   "at": "2026-12-19T09:14:51.492Z"
   },
   "azam": {
    "ok": true,
    "count": 12,
-   "at": "2026-12-19T00:30:55.767Z"
+   "at": "2026-12-19T09:15:02.880Z"
   },
   "startimes": {
    "ok": true,
-   "count": 194,
-   "at": "2026-12-19T00:32:21.446Z"
+   "count": 177,
+   "at": "2026-12-19T09:16:30.934Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-19T00:32:35.194Z"
+   "at": "2026-12-19T09:16:44.714Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-19T00:32:35.303Z"
+   "at": "2026-12-19T09:16:44.798Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-19T00:32:41.910Z"
+   "at": "2026-12-19T09:16:52.406Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-19T00:32:42.110Z"
+   "at": "2026-12-19T09:16:52.585Z"
   },
   "sport24": {
    "ok": true,
-   "count": 66,
-   "at": "2026-12-19T00:33:14.955Z"
+   "count": 64,
+   "at": "2026-12-19T09:17:25.644Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-19T00:33:15.126Z"
+   "at": "2026-12-19T09:17:25.718Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 2,
-   "at": "2026-12-19T00:33:15.403Z"
+   "at": "2026-12-19T09:17:26.155Z"
   },
   "ssMedia": {
    "ok": false,
    "error": "SuperSport media schedule unavailable (503)",
    "kept": 0,
-   "at": "2026-12-19T00:33:33.971Z"
+   "at": "2026-12-19T09:17:45.006Z"
   }
  },
  "assignments": [
@@ -390,103 +391,6 @@
   }
  ],
  "events": [
-  {
-   "start": "2026-12-18T21:45:00.000Z",
-   "end": "2026-12-18T23:00:00.000Z",
-   "sport": "other",
-   "comp": "PDC World Darts Championship",
-   "detail": "Session 2",
-   "channels": [
-    "ss-grandstand"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-19T00:00:00.000Z",
-   "duration": 180,
-   "sport": "hockey",
-   "comp": "NHL",
-   "detail": "Detroit Red Wings @ Philadelphia Flyers",
-   "channels": [
-    "s24"
-   ],
-   "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Philadelphia Flyers",
-   "away": "Detroit Red Wings"
-  },
-  {
-   "start": "2026-12-19T00:20:00.000Z",
-   "end": "2026-12-19T07:30:00.000Z",
-   "sport": "cricket",
-   "comp": "International Cricket · 2nd Test Day 3",
-   "detail": "Australia v New Zealand",
-   "channels": [
-    "ss-grandstand",
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Australia",
-   "away": "New Zealand"
-  },
-  {
-   "start": "2026-12-19T01:00:00.000Z",
-   "end": "2026-12-19T04:40:00.000Z",
-   "sport": "nfl",
-   "comp": "College Football Playoff",
-   "detail": "Indiana @ BYU",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "BYU",
-   "away": "Indiana"
-  },
-  {
-   "start": "2026-12-19T02:00:00.000Z",
-   "end": "2026-12-19T06:00:00.000Z",
-   "sport": "mma",
-   "comp": "Boxing",
-   "detail": "ONE Fight Night",
-   "channels": [
-    "bein-english-1"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide"
-  },
-  {
-   "start": "2026-12-19T02:00:00.000Z",
-   "end": "2026-12-19T04:00:00.000Z",
-   "sport": "mma",
-   "comp": "ONE Fight Night 50",
-   "detail": "Ricardo Bravo v Bampara Kouyate",
-   "home": "Ricardo Bravo",
-   "away": "Bampara Kouyate",
-   "channels": [
-    "st-sports-arena"
-   ],
-   "status": "L",
-   "via": "StarTimes guide"
-  },
-  {
-   "start": "2026-12-19T03:00:00.000Z",
-   "duration": 180,
-   "sport": "hockey",
-   "comp": "NHL",
-   "detail": "New York Islanders @ Vegas Golden Knights",
-   "channels": [
-    "s24"
-   ],
-   "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Vegas Golden Knights",
-   "away": "New York Islanders"
-  },
   {
    "start": "2026-12-19T07:50:00.000Z",
    "end": "2026-12-19T16:00:00.000Z",
@@ -6158,6 +6062,54 @@
    "source": "https://en.wikipedia.org/wiki/Al_Wasl_F.C.",
    "image": "Al_Wasl_FC_Logo.svg",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-al-wasl.png"
+  },
+  {
+   "key": "football:dodoma-jiji",
+   "id": "auto-football-dodoma-jiji",
+   "name": "Dodoma Jiji",
+   "sport": "football",
+   "aliases": [
+    "dodoma-jiji"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-dodoma-jiji.png",
+   "source": "https://en.wikipedia.org/wiki/Dodoma_Jiji_FC",
+   "image": "Dodoma_Jiji_FC_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-dodoma-jiji.png"
+  },
+  {
+   "key": "nfl:texas-state",
+   "id": "auto-nfl-texas-state",
+   "name": "Texas State",
+   "sport": "nfl",
+   "aliases": [
+    "texas-state"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-texas-state.png",
+   "source": "https://en.wikipedia.org/wiki/2026_Texas_Longhorns_football_team",
+   "image": "Texas_Longhorns_logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-texas-state.png"
+  },
+  {
+   "key": "nfl:western-michigan",
+   "id": "auto-nfl-western-michigan",
+   "name": "Western Michigan",
+   "sport": "nfl",
+   "aliases": [
+    "western-michigan"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-western-michigan.png",
+   "source": "https://en.wikipedia.org/wiki/2025_Western_Michigan_Broncos_football_team",
+   "image": "Western_Michigan_Broncos_(2021)_logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-western-michigan.png"
   }
  ],
  "rules": {
@@ -6204,7 +6156,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-19T00:33:35.342Z",
+   "checked": "2026-12-19T09:17:45.978Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -6232,7 +6184,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-19T00:33:35.863Z",
+   "checked": "2026-12-19T09:17:46.350Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -6253,7 +6205,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-19T00:33:36.218Z",
+   "checked": "2026-12-19T09:17:46.908Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }

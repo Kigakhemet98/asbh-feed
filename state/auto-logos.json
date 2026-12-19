@@ -1351,6 +1351,51 @@
    "file": "auto/football-al-wasl.png",
    "source": "https://en.wikipedia.org/wiki/Al_Wasl_F.C.",
    "image": "Al_Wasl_FC_Logo.svg"
+  },
+  {
+   "key": "football:dodoma-jiji",
+   "id": "auto-football-dodoma-jiji",
+   "name": "Dodoma Jiji",
+   "sport": "football",
+   "aliases": [
+    "dodoma-jiji"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-dodoma-jiji.png",
+   "source": "https://en.wikipedia.org/wiki/Dodoma_Jiji_FC",
+   "image": "Dodoma_Jiji_FC_logo.png"
+  },
+  {
+   "key": "nfl:texas-state",
+   "id": "auto-nfl-texas-state",
+   "name": "Texas State",
+   "sport": "nfl",
+   "aliases": [
+    "texas-state"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-texas-state.png",
+   "source": "https://en.wikipedia.org/wiki/2026_Texas_Longhorns_football_team",
+   "image": "Texas_Longhorns_logo.svg"
+  },
+  {
+   "key": "nfl:western-michigan",
+   "id": "auto-nfl-western-michigan",
+   "name": "Western Michigan",
+   "sport": "nfl",
+   "aliases": [
+    "western-michigan"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-western-michigan.png",
+   "source": "https://en.wikipedia.org/wiki/2025_Western_Michigan_Broncos_football_team",
+   "image": "Western_Michigan_Broncos_(2021)_logo.svg"
   }
  ],
  "comps": [
@@ -1600,7 +1645,8 @@
   "volleyball:tourcoing": 1797449278430,
   "football:aps-bomet-fc": 1797530193122,
   "football:ud-leira": 1797530193306,
-  "football:nairobi-utd": 1797623176600
+  "football:nairobi-utd": 1797623176600,
+  "football:cr-belouidad": 1797671684931
  },
  "block": [
   "cricket:melbourne",
