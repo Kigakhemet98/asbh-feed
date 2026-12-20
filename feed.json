@@ -6,77 +6,77 @@
   "notes": "This notice can now be closed"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-20T05:05:24.924Z",
+ "updated": "2026-12-20T12:21:07.699Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
-   "count": 88,
-   "at": "2026-12-20T05:01:57.144Z"
+   "count": 85,
+   "at": "2026-12-20T12:18:07.528Z"
   },
   "bein": {
    "ok": true,
-   "count": 61,
-   "at": "2026-12-20T05:01:58.656Z"
+   "count": 62,
+   "at": "2026-12-20T12:18:09.398Z"
   },
   "nws": {
    "ok": true,
    "count": 8,
-   "at": "2026-12-20T05:02:01.239Z"
+   "at": "2026-12-20T12:18:12.164Z"
   },
   "azam": {
    "ok": true,
-   "count": 13,
-   "at": "2026-12-20T05:02:14.701Z"
+   "count": 14,
+   "at": "2026-12-20T12:18:24.982Z"
   },
   "startimes": {
    "ok": true,
-   "count": 183,
-   "at": "2026-12-20T05:03:38.361Z"
+   "count": 169,
+   "at": "2026-12-20T12:19:48.448Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-20T05:03:52.010Z"
+   "at": "2026-12-20T12:20:02.114Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-20T05:03:52.069Z"
+   "at": "2026-12-20T12:20:02.175Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-20T05:03:57.968Z"
+   "at": "2026-12-20T12:20:08.403Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-20T05:03:58.092Z"
+   "at": "2026-12-20T12:20:08.592Z"
   },
   "sport24": {
    "ok": true,
-   "count": 63,
-   "at": "2026-12-20T05:04:45.906Z"
+   "count": 61,
+   "at": "2026-12-20T12:20:27.463Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-20T05:04:45.982Z"
+   "at": "2026-12-20T12:20:27.538Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 1,
-   "at": "2026-12-20T05:04:46.185Z"
+   "at": "2026-12-20T12:20:27.736Z"
   },
   "ssMedia": {
    "ok": true,
    "count": 80,
-   "at": "2026-12-20T05:05:23.097Z"
+   "at": "2026-12-20T12:21:05.640Z"
   }
  },
  "assignments": [
@@ -330,65 +330,6 @@
  ],
  "events": [
   {
-   "start": "2026-12-20T03:00:00.000Z",
-   "duration": 180,
-   "sport": "hockey",
-   "comp": "NHL",
-   "detail": "San Jose Sharks @ Vancouver Canucks",
-   "channels": [
-    "s24"
-   ],
-   "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Vancouver Canucks",
-   "away": "San Jose Sharks"
-  },
-  {
-   "start": "2026-12-20T04:59:00.000Z",
-   "end": "2026-12-20T07:06:00.000Z",
-   "sport": "rugby",
-   "comp": "Japan Rugby League One",
-   "detail": "Urayasu D-Rocks vs Tochigi Heat",
-   "channels": [
-    "espn"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Urayasu D-Rocks",
-   "away": "Tochigi Heat"
-  },
-  {
-   "start": "2026-12-20T07:50:00.000Z",
-   "end": "2026-12-20T16:00:00.000Z",
-   "sport": "cricket",
-   "comp": "International Cricket · 1st Test Day 4",
-   "detail": "South Africa v England 1st Test Day 4",
-   "channels": [
-    "ss-grandstand",
-    "ss-cricket"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "South Africa",
-   "away": "England 1st Test Day 4"
-  },
-  {
-   "start": "2026-12-20T08:10:00.000Z",
-   "end": "2026-12-20T12:20:00.000Z",
-   "sport": "cricket",
-   "comp": "Big Bash League",
-   "detail": "Perth Scorchers v Hobart Hurricanes",
-   "channels": [
-    "ss-extra-1",
-    "s24"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · Sport 24 guide",
-   "home": "Perth Scorchers",
-   "away": "Hobart Hurricanes"
-  },
-  {
    "start": "2026-12-20T08:55:00.000Z",
    "end": "2026-12-20T11:00:00.000Z",
    "sport": "football",
@@ -429,6 +370,20 @@
    "via": "Azam TV Max guide",
    "home": "Durban City",
    "away": "Al Ahli Tripoli"
+  },
+  {
+   "start": "2026-12-20T11:00:00.000Z",
+   "end": "2026-12-20T13:00:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Nairobi United FC v Kakamega Homeboys FC",
+   "channels": [
+    "azam-5"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Nairobi United FC",
+   "away": "Kakamega Homeboys FC"
   },
   {
    "start": "2026-12-20T11:10:00.000Z",
@@ -485,7 +440,7 @@
    "detail": "Manchester City v Everton",
    "channels": [
     "ss-football-plus",
-    "azam-4",
+    "azam-1",
     "s24-extra"
    ],
    "status": "L",
@@ -642,6 +597,20 @@
    "end": "2026-12-20T15:45:00.000Z",
    "sport": "football",
    "comp": "Coupe de France",
+   "detail": "Valenciennes v Lille",
+   "channels": [
+    "bein-8"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Valenciennes",
+   "away": "Lille"
+  },
+  {
+   "start": "2026-12-20T13:35:00.000Z",
+   "end": "2026-12-20T15:45:00.000Z",
+   "sport": "football",
+   "comp": "Coupe de France",
    "detail": "Paris FC v Sochaux",
    "channels": [
     "bein-9",
@@ -654,17 +623,17 @@
   },
   {
    "start": "2026-12-20T13:35:00.000Z",
-   "end": "2026-12-20T15:45:00.000Z",
+   "end": "2026-12-20T16:00:00.000Z",
    "sport": "football",
    "comp": "Coupe de France",
-   "detail": "Valenciennes v Lille",
+   "detail": "Sable-sur-Sarthe v Stade Rennais French Cup",
    "channels": [
-    "bein-8"
+    "bein-xtra-1"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
-   "home": "Valenciennes",
-   "away": "Lille"
+   "home": "Sable-sur-Sarthe",
+   "away": "Stade Rennais French Cup"
   },
   {
    "start": "2026-12-20T13:35:00.000Z",
@@ -680,20 +649,6 @@
    "via": "beIN SPORTS guide · StarTimes guide",
    "home": "Castanet",
    "away": "OM"
-  },
-  {
-   "start": "2026-12-20T13:35:00.000Z",
-   "end": "2026-12-20T16:00:00.000Z",
-   "sport": "football",
-   "comp": "Coupe de France",
-   "detail": "Sable-sur-Sarthe v Stade Rennais French Cup",
-   "channels": [
-    "bein-xtra-1"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Sable-sur-Sarthe",
-   "away": "Stade Rennais French Cup"
   },
   {
    "start": "2026-12-20T13:37:00.000Z",
@@ -872,8 +827,8 @@
     "ss-football",
     "ss-laliga",
     "ss-maximo-1",
-    "bein-5",
     "bein-english-2",
+    "bein-5",
     "nws-3",
     "st-sports-life"
    ],
@@ -976,8 +931,8 @@
     "ss-premier-league",
     "ss-kickoff",
     "ss-maximo-2",
-    "bein-4k",
     "bein-english-1",
+    "bein-4k",
     "bein-1",
     "s24"
    ],
@@ -1195,21 +1150,6 @@
   },
   {
    "start": "2026-12-20T19:50:00.000Z",
-   "end": "2026-12-20T22:00:00.000Z",
-   "sport": "football",
-   "comp": "LaLiga 2",
-   "detail": "CD Castellon v Granada",
-   "channels": [
-    "bein-4",
-    "nws-4"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide · New World Sport guide (my.t)",
-   "home": "CD Castellon",
-   "away": "Granada"
-  },
-  {
-   "start": "2026-12-20T19:50:00.000Z",
    "end": "2026-12-20T22:15:00.000Z",
    "sport": "football",
    "comp": "Coupe de France",
@@ -1222,6 +1162,21 @@
    "via": "beIN SPORTS guide · StarTimes guide",
    "home": "Lens",
    "away": "Reipertswiller"
+  },
+  {
+   "start": "2026-12-20T19:50:00.000Z",
+   "end": "2026-12-20T22:00:00.000Z",
+   "sport": "football",
+   "comp": "LaLiga 2",
+   "detail": "CD Castellon v Granada",
+   "channels": [
+    "bein-4",
+    "nws-4"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide · New World Sport guide (my.t)",
+   "home": "CD Castellon",
+   "away": "Granada"
   },
   {
    "start": "2026-12-20T19:55:00.000Z",
@@ -1328,8 +1283,8 @@
    "comp": "NBA",
    "detail": "Sacramento Kings v Miami Heat",
    "channels": [
-    "bein-1",
-    "bein-english-1"
+    "bein-english-1",
+    "bein-1"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
@@ -1370,8 +1325,8 @@
    "detail": "Minnesota Vikings v Detroit Lions",
    "channels": [
     "espn",
-    "bein-english-2",
     "bein-8",
+    "bein-english-2",
     "s24"
    ],
    "status": "L",
@@ -1571,8 +1526,8 @@
     "ss-premier-league",
     "ss-maximo-1",
     "ss-maximo-2",
-    "bein-1",
     "bein-english-1",
+    "bein-1",
     "bein-4k",
     "s24"
    ],
@@ -1626,8 +1581,8 @@
     "ss-grandstand",
     "ss-action",
     "ss-maximo-1",
-    "bein-8",
     "bein-english-1",
+    "bein-8",
     "s24-extra",
     "s24"
    ],
@@ -1912,8 +1867,8 @@
    "channels": [
     "ss-action",
     "ss-maximo-1",
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -1944,8 +1899,8 @@
    "channels": [
     "ss-action",
     "ss-maximo-1",
-    "bein-english-1",
-    "bein-8"
+    "bein-8",
+    "bein-english-1"
    ],
    "status": "L",
    "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
@@ -2168,8 +2123,8 @@
    "comp": "NBA",
    "detail": "Miami Heat v Boston Celtics",
    "channels": [
-    "bein-8",
     "bein-english-1",
+    "bein-8",
     "s24"
    ],
    "status": "L",
@@ -2184,8 +2139,8 @@
    "comp": "NBA",
    "detail": "Philadelphia 76ers v Los Angeles Lakers",
    "channels": [
-    "bein-8",
     "bein-english-1",
+    "bein-8",
     "s24"
    ],
    "status": "L",
@@ -2195,13 +2150,13 @@
   },
   {
    "start": "2026-12-26T01:00:00.000Z",
-   "end": "2026-12-26T03:30:00.000Z",
+   "end": "2026-12-26T12:00:00.000Z",
    "sport": "basketball",
    "comp": "NBA",
    "detail": "Oklahoma City Thunder v Minnesota Timberwolves",
    "channels": [
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -2216,8 +2171,8 @@
    "comp": "NBA",
    "detail": "Denver Nuggets v Golden State Warriors",
    "channels": [
-    "bein-english-1",
     "bein-8",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -2293,57 +2248,14 @@
    "comp": "Premier League",
    "detail": "Tottenham Hotspur v Bournemouth",
    "channels": [
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
    "via": "beIN SPORTS guide · Sport 24 guide",
    "home": "Tottenham Hotspur",
    "away": "Bournemouth"
-  },
-  {
-   "start": "2026-12-26T14:50:00.000Z",
-   "end": "2026-12-26T17:00:00.000Z",
-   "sport": "football",
-   "comp": "English League - League One",
-   "detail": "Peterborough United v Wycombe Wanderers",
-   "channels": [
-    "bein-english-2"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Peterborough United",
-   "away": "Wycombe Wanderers"
-  },
-  {
-   "start": "2026-12-26T14:50:00.000Z",
-   "end": "2026-12-26T20:59:59.000Z",
-   "sport": "football",
-   "comp": "Premier League",
-   "detail": "Fulham v Brighton & Hove Albion",
-   "channels": [
-    "bein-2",
-    "s24-extra"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide · Sport 24 guide",
-   "home": "Fulham",
-   "away": "Brighton & Hove Albion"
-  },
-  {
-   "start": "2026-12-26T14:50:00.000Z",
-   "end": "2026-12-26T17:00:00.000Z",
-   "sport": "football",
-   "comp": "English League - Championship",
-   "detail": "Blackburn Rovers v Birmingham City",
-   "channels": [
-    "bein-5"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Blackburn Rovers",
-   "away": "Birmingham City"
   },
   {
    "start": "2026-12-26T14:50:00.000Z",
@@ -2361,6 +2273,34 @@
   },
   {
    "start": "2026-12-26T14:50:00.000Z",
+   "end": "2026-12-26T17:00:00.000Z",
+   "sport": "football",
+   "comp": "English League - League One",
+   "detail": "Peterborough United v Wycombe Wanderers",
+   "channels": [
+    "bein-english-2"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Peterborough United",
+   "away": "Wycombe Wanderers"
+  },
+  {
+   "start": "2026-12-26T14:50:00.000Z",
+   "end": "2026-12-26T17:00:00.000Z",
+   "sport": "football",
+   "comp": "English League - Championship",
+   "detail": "Blackburn Rovers v Birmingham City",
+   "channels": [
+    "bein-5"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Blackburn Rovers",
+   "away": "Birmingham City"
+  },
+  {
+   "start": "2026-12-26T14:50:00.000Z",
    "end": "2026-12-26T20:59:59.000Z",
    "sport": "football",
    "comp": "Premier League",
@@ -2372,6 +2312,21 @@
    "via": "beIN SPORTS guide",
    "home": "Ipswich Town",
    "away": "Brentford"
+  },
+  {
+   "start": "2026-12-26T14:50:00.000Z",
+   "end": "2026-12-26T20:59:59.000Z",
+   "sport": "football",
+   "comp": "Premier League",
+   "detail": "Fulham v Brighton & Hove Albion",
+   "channels": [
+    "bein-2",
+    "s24-extra"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide · Sport 24 guide",
+   "home": "Fulham",
+   "away": "Brighton & Hove Albion"
   },
   {
    "start": "2026-12-26T17:15:00.000Z",
@@ -2392,13 +2347,13 @@
   },
   {
    "start": "2026-12-26T19:45:00.000Z",
-   "end": "2026-12-26T22:30:00.000Z",
+   "end": "2026-12-26T20:59:59.000Z",
    "sport": "football",
    "comp": "Premier League",
    "detail": "Newcastle United v Manchester City",
    "channels": [
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -2408,13 +2363,13 @@
   },
   {
    "start": "2026-12-26T20:30:00.000Z",
-   "end": "2026-12-26T20:59:59.000Z",
+   "end": "2026-12-26T23:00:00.000Z",
    "sport": "basketball",
    "comp": "NBA",
    "detail": "Charlotte Hornets v Atlanta Hawks",
    "channels": [
-    "bein-8",
     "bein-english-2",
+    "bein-8",
     "s24-extra"
    ],
    "status": "L",
@@ -2542,13 +2497,13 @@
   },
   {
    "start": "2026-12-27T18:45:00.000Z",
-   "end": "2026-12-27T21:30:00.000Z",
+   "end": "2026-12-27T21:35:00.000Z",
    "sport": "football",
    "comp": "Premier League",
    "detail": "Crystal Palace v Arsenal",
    "channels": [
-    "bein-english-1",
     "bein-4k",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -5614,6 +5569,54 @@
    "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
    "image": "World_Test_Championship_Logo.svg",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-new-zealand-2nd-test-day-4.png"
+  },
+  {
+   "key": "nfl:delaware",
+   "id": "auto-nfl-delaware",
+   "name": "Delaware",
+   "sport": "nfl",
+   "aliases": [
+    "delaware"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-delaware.png",
+   "source": "https://en.wikipedia.org/wiki/Delaware_State_Hornets_football",
+   "image": "Delaware_State_Hornets_wordmark.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-delaware.png"
+  },
+  {
+   "key": "nfl:georgia-southern",
+   "id": "auto-nfl-georgia-southern",
+   "name": "Georgia Southern",
+   "sport": "nfl",
+   "aliases": [
+    "georgia-southern"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-georgia-southern.png",
+   "source": "https://en.wikipedia.org/wiki/Georgia_Southern_Eagles_football",
+   "image": "Georgia_Southern_Eagles_wordmark.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-georgia-southern.png"
+  },
+  {
+   "key": "nfl:toledo",
+   "id": "auto-nfl-toledo",
+   "name": "Toledo",
+   "sport": "nfl",
+   "aliases": [
+    "toledo"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-toledo.png",
+   "source": "https://en.wikipedia.org/wiki/Toledo_Rockets_football",
+   "image": "Toledo_Rockets_wordmark.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-toledo.png"
   }
  ],
  "rules": {
@@ -5660,7 +5663,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-20T05:05:24.060Z",
+   "checked": "2026-12-20T12:21:06.835Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -5688,7 +5691,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-20T05:05:24.541Z",
+   "checked": "2026-12-20T12:21:07.294Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -5709,7 +5712,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-20T05:05:24.924Z",
+   "checked": "2026-12-20T12:21:07.698Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }

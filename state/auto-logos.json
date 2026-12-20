@@ -1411,6 +1411,51 @@
    "file": "auto/cricket-new-zealand-2nd-test-day-4.png",
    "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
    "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "nfl:delaware",
+   "id": "auto-nfl-delaware",
+   "name": "Delaware",
+   "sport": "nfl",
+   "aliases": [
+    "delaware"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-delaware.png",
+   "source": "https://en.wikipedia.org/wiki/Delaware_State_Hornets_football",
+   "image": "Delaware_State_Hornets_wordmark.svg"
+  },
+  {
+   "key": "nfl:georgia-southern",
+   "id": "auto-nfl-georgia-southern",
+   "name": "Georgia Southern",
+   "sport": "nfl",
+   "aliases": [
+    "georgia-southern"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-georgia-southern.png",
+   "source": "https://en.wikipedia.org/wiki/Georgia_Southern_Eagles_football",
+   "image": "Georgia_Southern_Eagles_wordmark.svg"
+  },
+  {
+   "key": "nfl:toledo",
+   "id": "auto-nfl-toledo",
+   "name": "Toledo",
+   "sport": "nfl",
+   "aliases": [
+    "toledo"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-toledo.png",
+   "source": "https://en.wikipedia.org/wiki/Toledo_Rockets_football",
+   "image": "Toledo_Rockets_wordmark.svg"
   }
  ],
  "comps": [
