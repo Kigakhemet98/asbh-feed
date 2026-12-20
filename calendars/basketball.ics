@@ -8,31 +8,8 @@ X-WR-TIMEZONE:Africa/Nairobi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:0d31eec977cb8cc60977@asbh
-DTSTAMP:20261219T235257Z
-DTSTART:20261219T230000Z
-DTEND:20261220T013000Z
-SUMMARY:Portland Trail Blazers v Charlotte Hornets · NBA
-DESCRIPTION:NBA\nLIVE on: beIN SPORTS English 1 (beIN 21)\, beIN SPORTS 1 
- 
- (beIN 1)\, Sport 24 (In flight · At sea)\nSource: beIN SPORTS guide 
- · S
- port 24 guide
-LOCATION:beIN SPORTS English 1 (beIN 21) · beIN SPORTS 1 (beIN 1) · Spor
- 
- t 24 (In flight · At sea)
-CATEGORIES:basketball
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Portland Trail Blazers v Charlotte Hornets starts in 10 minute
- 
- s
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:978cd9e7e76bb9027150@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261220T203000Z
 DTEND:20261220T230200Z
 SUMMARY:Houston Rockets @ Toronto Raptors · NBA
@@ -53,14 +30,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:410775cd808495cc8bcb@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261220T230000Z
 DTEND:20261221T013000Z
 SUMMARY:Sacramento Kings v Miami Heat · NBA
-DESCRIPTION:NBA\nLIVE on: beIN SPORTS English 1 (beIN 21)\, beIN SPORTS 1 
+DESCRIPTION:NBA\nLIVE on: beIN SPORTS 1 (beIN 1)\, beIN SPORTS English 1 (
  
- (beIN 1)\nSource: beIN SPORTS guide
-LOCATION:beIN SPORTS English 1 (beIN 21) · beIN SPORTS 1 (beIN 1)
+ beIN 21)\nSource: beIN SPORTS guide
+LOCATION:beIN SPORTS 1 (beIN 1) · beIN SPORTS English 1 (beIN 21)
 CATEGORIES:basketball
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -70,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44af8dc4947a529f63f8@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261221T235500Z
 DTEND:20261222T024000Z
 SUMMARY:Cleveland Cavaliers v New York Knicks · NBA
@@ -78,7 +55,7 @@ DESCRIPTION:NBA\nLIVE on: SuperSport Grandstand (DStv 221 · 201)\, SuperS
  
  port Action (DStv 229 · 209)\, SuperSport Máximo 1 (DStv 241 · Ango
  la/
- Moz 601)\, beIN SPORTS English 1 (beIN 21)\, beIN SPORTS 8 (beIN 8)
+ Moz 601)\, beIN SPORTS 8 (beIN 8)\, beIN SPORTS English 1 (beIN 21)
  \, Spo
  rt 24 Extra (In flight · At sea)\, Sport 24 (In flight · At se
  a)\nSourc
@@ -89,7 +66,7 @@ LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Action (DSt
  
  v 229 · 209) · SuperSport Máximo 1 (DStv 241 · Angola/Moz 601) · 
  beI
- N SPORTS English 1 (beIN 21) · beIN SPORTS 8 (beIN 8) · Sport 24 
+ N SPORTS 8 (beIN 8) · beIN SPORTS English 1 (beIN 21) · Sport 24 
  Extra 
  (In flight · At sea) · Sport 24 (In flight · At sea)
 CATEGORIES:basketball
@@ -101,7 +78,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:de4334b82eb729449067@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
 SUMMARY:Besiktas v Fenerbahce · Euroleague Basketball
@@ -118,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c61b635c8023deeacca1@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261222T190000Z
 DTEND:20261222T210000Z
 SUMMARY:Bayern Munich v Olympiacos · Euroleague Basketball
@@ -135,7 +112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:253b757bb62378d309bf@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261223T005500Z
 DTEND:20261223T032500Z
 SUMMARY:Oklahoma City Thunder v Detroit Pistons · NBA
@@ -145,7 +122,9 @@ DESCRIPTION:NBA\nLIVE on: SuperSport Action (DStv 229 · 209)\, SuperSport
  21)
  \, beIN SPORTS 1 (beIN 1)\, Sport 24 (In flight · At sea)\nSource:
   Super
- Sport media schedule · beIN SPORTS guide · Sport 24 guide
+ Sport guide · SuperSport media schedule · beIN SPORTS guide ·
+  Sport 24
+  guide
 LOCATION:SuperSport Action (DStv 229 · 209) · SuperSport Máximo 1 (DStv
  
   241 · Angola/Moz 601) · beIN SPORTS English 1 (beIN 21) · beIN SPO
@@ -160,22 +139,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feead7f6b1f8c5947d89@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261223T032500Z
 DTEND:20261223T061000Z
 SUMMARY:Golden State Warriors v Dallas Mavericks · NBA
 DESCRIPTION:NBA\nLIVE on: SuperSport Action (DStv 229 · 209)\, SuperSport
  
-  Máximo 1 (DStv 241 · Angola/Moz 601)\, beIN SPORTS 8 (beIN 8)\, beI
- N S
- PORTS English 1 (beIN 21)\nSource: SuperSport media schedule · beI
- N SPOR
- TS guide
+  Máximo 1 (DStv 241 · Angola/Moz 601)\, beIN SPORTS English 1 (beIN 
+ 21)
+ \, beIN SPORTS 8 (beIN 8)\nSource: SuperSport guide · SuperSport m
+ edia s
+ chedule · beIN SPORTS guide
 LOCATION:SuperSport Action (DStv 229 · 209) · SuperSport Máximo 1 (DStv
  
-  241 · Angola/Moz 601) · beIN SPORTS 8 (beIN 8) · beIN SPORTS Engli
- sh 
- 1 (beIN 21)
+  241 · Angola/Moz 601) · beIN SPORTS English 1 (beIN 21) · beIN SPO
+ RTS
+  8 (beIN 8)
 CATEGORIES:basketball
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -185,7 +164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:25427e3a00c200a66f87@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261223T160000Z
 DTEND:20261223T180000Z
 SUMMARY:Dubai Basketball v Panathinaikos · Euroleague Basketball
@@ -202,7 +181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:071565476c2701cec2d1@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
 SUMMARY:Maccabi Tel Aviv v Anadolu Efes · Euroleague Basketball
@@ -219,16 +198,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4067d107eb45e8e8155e@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261225T170000Z
 DTEND:20261225T193000Z
 SUMMARY:San Antonio Spurs v New York Knicks · NBA
-DESCRIPTION:NBA\nLIVE on: beIN SPORTS English 1 (beIN 21)\, beIN SPORTS 8 
+DESCRIPTION:NBA\nLIVE on: beIN SPORTS 8 (beIN 8)\, beIN SPORTS English 1 (
  
- (beIN 8)\, Sport 24 (In flight · At sea)\nSource: beIN SPORTS guide 
+ beIN 21)\, Sport 24 (In flight · At sea)\nSource: beIN SPORTS guide 
  · S
  port 24 guide
-LOCATION:beIN SPORTS English 1 (beIN 21) · beIN SPORTS 8 (beIN 8) · Spor
+LOCATION:beIN SPORTS 8 (beIN 8) · beIN SPORTS English 1 (beIN 21) · Spor
  
  t 24 (In flight · At sea)
 CATEGORIES:basketball
@@ -240,9 +219,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eb3f8d07386d688c8a49@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261225T193000Z
-DTEND:20261225T205959Z
+DTEND:20261225T220000Z
 SUMMARY:Miami Heat v Boston Celtics · NBA
 DESCRIPTION:NBA\nLIVE on: beIN SPORTS 8 (beIN 8)\, beIN SPORTS English 1 (
  
@@ -261,14 +240,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9a388fbc33b560089d1a@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261225T220000Z
 DTEND:20261226T003000Z
 SUMMARY:Philadelphia 76ers v Los Angeles Lakers · NBA
-DESCRIPTION:NBA\nLIVE on: beIN SPORTS English 1 (beIN 21)\, Sport 24 (In f
+DESCRIPTION:NBA\nLIVE on: beIN SPORTS 8 (beIN 8)\, beIN SPORTS English 1 (
  
- light · At sea)\nSource: beIN SPORTS guide · Sport 24 guide
-LOCATION:beIN SPORTS English 1 (beIN 21) · Sport 24 (In flight · At sea)
+ beIN 21)\, Sport 24 (In flight · At sea)\nSource: beIN SPORTS guide 
+ · S
+ port 24 guide
+LOCATION:beIN SPORTS 8 (beIN 8) · beIN SPORTS English 1 (beIN 21) · Spor
+ 
+ t 24 (In flight · At sea)
 CATEGORIES:basketball
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -278,14 +261,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3fc9b001e8c635b3a745@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261226T010000Z
 DTEND:20261226T033000Z
 SUMMARY:Oklahoma City Thunder v Minnesota Timberwolves · NBA
-DESCRIPTION:NBA\nLIVE on: beIN SPORTS English 1 (beIN 21)\, Sport 24 (In f
+DESCRIPTION:NBA\nLIVE on: beIN SPORTS English 1 (beIN 21)\, beIN SPORTS 1 
  
- light · At sea)\nSource: beIN SPORTS guide · Sport 24 guide
-LOCATION:beIN SPORTS English 1 (beIN 21) · Sport 24 (In flight · At sea)
+ (beIN 1)\, Sport 24 (In flight · At sea)\nSource: beIN SPORTS guide 
+ · S
+ port 24 guide
+LOCATION:beIN SPORTS English 1 (beIN 21) · beIN SPORTS 1 (beIN 1) · Spor
+ 
+ t 24 (In flight · At sea)
 CATEGORIES:basketball
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -297,14 +284,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20da2a44288dcda70e57@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261226T033000Z
 DTEND:20261226T060000Z
 SUMMARY:Denver Nuggets v Golden State Warriors · NBA
-DESCRIPTION:NBA\nLIVE on: beIN SPORTS English 1 (beIN 21)\, Sport 24 (In f
+DESCRIPTION:NBA\nLIVE on: beIN SPORTS English 1 (beIN 21)\, beIN SPORTS 8 
  
- light · At sea)\nSource: beIN SPORTS guide · Sport 24 guide
-LOCATION:beIN SPORTS English 1 (beIN 21) · Sport 24 (In flight · At sea)
+ (beIN 8)\, Sport 24 (In flight · At sea)\nSource: beIN SPORTS guide 
+ · S
+ port 24 guide
+LOCATION:beIN SPORTS English 1 (beIN 21) · beIN SPORTS 8 (beIN 8) · Spor
+ 
+ t 24 (In flight · At sea)
 CATEGORIES:basketball
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -314,16 +305,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:196c38727544f3da881b@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261226T203000Z
-DTEND:20261226T230000Z
+DTEND:20261226T205959Z
 SUMMARY:Charlotte Hornets v Atlanta Hawks · NBA
-DESCRIPTION:NBA\nLIVE on: beIN SPORTS English 2 (beIN 22)\, Sport 24 Extra
+DESCRIPTION:NBA\nLIVE on: beIN SPORTS 8 (beIN 8)\, beIN SPORTS English 2 (
  
-  (In flight · At sea)\nSource: beIN SPORTS guide · Sport 24 guide
-LOCATION:beIN SPORTS English 2 (beIN 22) · Sport 24 Extra (In flight · A
+ beIN 22)\, Sport 24 Extra (In flight · At sea)\nSource: beIN SPORTS g
+ uid
+ e · Sport 24 guide
+LOCATION:beIN SPORTS 8 (beIN 8) · beIN SPORTS English 2 (beIN 22) · Spor
  
- t sea)
+ t 24 Extra (In flight · At sea)
 CATEGORIES:basketball
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -333,7 +326,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f13097ccc74524cd9914@asbh
-DTSTAMP:20261219T235257Z
+DTSTAMP:20261220T050155Z
 DTSTART:20261227T230000Z
 DTEND:20261228T013000Z
 SUMMARY:Charlotte Hornets @ Miami Heat · NBA
@@ -347,6 +340,25 @@ CATEGORIES:basketball
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Charlotte Hornets @ Miami Heat starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:32aa9931b6faf9a458fa@asbh
+DTSTAMP:20261220T050155Z
+DTSTART:20261229T010000Z
+DTEND:20261229T033000Z
+SUMMARY:Cleveland Cavaliers @ Boston Celtics · NBA
+DESCRIPTION:NBA\nLIVE on: Sport 24 Extra (In flight · At sea)\, Sport 24 
+ 
+ (In flight · At sea)\nSource: Sport 24 guide
+LOCATION:Sport 24 Extra (In flight · At sea) · Sport 24 (In flight · At
+ 
+  sea)
+CATEGORIES:basketball
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Cleveland Cavaliers @ Boston Celtics starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
