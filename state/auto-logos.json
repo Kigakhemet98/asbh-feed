@@ -1456,6 +1456,66 @@
    "file": "auto/nfl-toledo.png",
    "source": "https://en.wikipedia.org/wiki/Toledo_Rockets_football",
    "image": "Toledo_Rockets_wordmark.svg"
+  },
+  {
+   "key": "nfl:jacksonville-state",
+   "id": "auto-nfl-jacksonville-state",
+   "name": "Jacksonville State",
+   "sport": "nfl",
+   "aliases": [
+    "jacksonville-state"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-jacksonville-state.png",
+   "source": "https://en.wikipedia.org/wiki/Jacksonville_State_Gamecocks_football",
+   "image": "Jacksonville_State_Gamecocks_wordmark.svg"
+  },
+  {
+   "key": "nfl:air-force",
+   "id": "auto-nfl-air-force",
+   "name": "Air Force",
+   "sport": "nfl",
+   "aliases": [
+    "air-force"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-air-force.png",
+   "source": "https://en.wikipedia.org/wiki/Air_Force_Falcons_football",
+   "image": "Air_Force_Falcons_logo.svg"
+  },
+  {
+   "key": "nfl:new-mexico",
+   "id": "auto-nfl-new-mexico",
+   "name": "New Mexico",
+   "sport": "nfl",
+   "aliases": [
+    "new-mexico"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-new-mexico.png",
+   "source": "https://en.wikipedia.org/wiki/Mexico_national_football_team",
+   "image": "Mexico_national_football_team_crest.svg"
+  },
+  {
+   "key": "nfl:liberty",
+   "id": "auto-nfl-liberty",
+   "name": "Liberty",
+   "sport": "nfl",
+   "aliases": [
+    "liberty"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-liberty.png",
+   "source": "https://en.wikipedia.org/wiki/2026_Liberty_Flames_football_team",
+   "image": "Liberty_Flames_wordmark.svg"
   }
  ],
  "comps": [
@@ -1738,7 +1798,9 @@
   "football:rb-berkane": 1797742915748,
   "football:nairobi-united-fc": 1797794450514,
   "football:kakamega-homeboys-fc": 1797794450750,
-  "football:atletico-petroleous": 1797812686065
+  "football:atletico-petroleous": 1797812686065,
+  "volleyball:morogoro": 1797849373811,
+  "volleyball:songwe": 1797849374001
  },
  "block": [
   "cricket:melbourne",

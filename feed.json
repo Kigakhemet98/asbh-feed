@@ -6,77 +6,78 @@
   "notes": "This notice can now be closed"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-21T00:28:02.518Z",
+ "updated": "2026-12-21T10:39:29.830Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
-   "count": 53,
-   "at": "2026-12-21T00:24:47.556Z"
+   "count": 49,
+   "at": "2026-12-21T10:36:18.221Z"
   },
   "bein": {
-   "ok": true,
-   "count": 37,
-   "at": "2026-12-21T00:24:48.727Z"
+   "ok": false,
+   "error": "403 https://www.beinsports.com/api/opta/tv-channel?region=en-mena",
+   "kept": 34,
+   "at": "2026-12-21T10:36:18.257Z"
   },
   "nws": {
    "ok": true,
    "count": 1,
-   "at": "2026-12-21T00:24:50.421Z"
+   "at": "2026-12-21T10:36:20.781Z"
   },
   "azam": {
    "ok": true,
-   "count": 14,
-   "at": "2026-12-21T00:25:01.954Z"
+   "count": 11,
+   "at": "2026-12-21T10:36:33.034Z"
   },
   "startimes": {
    "ok": true,
-   "count": 189,
-   "at": "2026-12-21T00:26:26.325Z"
+   "count": 174,
+   "at": "2026-12-21T10:37:56.297Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-21T00:26:40.018Z"
+   "at": "2026-12-21T10:38:09.958Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-21T00:26:40.035Z"
+   "at": "2026-12-21T10:38:10.001Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 20 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-21T00:26:45.881Z"
+   "at": "2026-12-21T10:38:16.552Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-21T00:26:45.982Z"
+   "at": "2026-12-21T10:38:16.720Z"
   },
   "sport24": {
    "ok": true,
-   "count": 61,
-   "at": "2026-12-21T00:27:29.059Z"
+   "count": 60,
+   "at": "2026-12-21T10:38:56.186Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-21T00:27:29.108Z"
+   "at": "2026-12-21T10:38:56.284Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-21T00:27:29.268Z"
+   "at": "2026-12-21T10:38:56.485Z"
   },
   "ssMedia": {
    "ok": true,
-   "count": 35,
-   "at": "2026-12-21T00:28:00.602Z"
+   "count": 36,
+   "at": "2026-12-21T10:39:27.622Z"
   }
  },
  "assignments": [
@@ -182,152 +183,21 @@
     "st-world-football"
    ],
    "source": "StarTimes guide (auto)"
+  },
+  {
+   "start": "2026-12-23T16:00:00.000Z",
+   "date": "2026-12-23",
+   "teams": [
+    "Final -Al Ahli",
+    "Al Nassr"
+   ],
+   "channels": [
+    "st-world-football"
+   ],
+   "source": "StarTimes guide (auto)"
   }
  ],
  "events": [
-  {
-   "start": "2026-12-20T21:00:00.000Z",
-   "end": "2026-12-20T22:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Castellon v Granada",
-   "channels": [
-    "azam-5"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Castellon",
-   "away": "Granada"
-  },
-  {
-   "start": "2026-12-20T21:00:00.000Z",
-   "end": "2026-12-20T22:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Deportivo v Real Madrid",
-   "channels": [
-    "azam-4"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Deportivo",
-   "away": "Real Madrid"
-  },
-  {
-   "start": "2026-12-20T21:00:00.000Z",
-   "end": "2026-12-20T21:45:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Atalanta v Napoli",
-   "channels": [
-    "azam-3"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Atalanta",
-   "away": "Napoli"
-  },
-  {
-   "start": "2026-12-20T21:21:00.000Z",
-   "end": "2026-12-21T00:30:00.000Z",
-   "sport": "nfl",
-   "comp": "NFL",
-   "detail": "Cowboys @ Rams",
-   "channels": [
-    "espn"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Rams",
-   "away": "Cowboys"
-  },
-  {
-   "start": "2026-12-20T21:25:00.000Z",
-   "end": "2026-12-21T00:30:00.000Z",
-   "sport": "nfl",
-   "comp": "NFL- National Football League",
-   "detail": "Denver Broncos @ Las Vegas Raiders",
-   "channels": [
-    "bein-8",
-    "bein-english-2"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Las Vegas Raiders",
-   "away": "Denver Broncos"
-  },
-  {
-   "start": "2026-12-20T21:50:00.000Z",
-   "end": "2026-12-21T06:40:00.000Z",
-   "sport": "cricket",
-   "comp": "International Cricket · 2nd ODI",
-   "detail": "New Zealand v Bangladesh",
-   "channels": [
-    "ss-grandstand"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "New Zealand",
-   "away": "Bangladesh"
-  },
-  {
-   "start": "2026-12-20T23:00:00.000Z",
-   "end": "2026-12-21T01:30:00.000Z",
-   "sport": "basketball",
-   "comp": "NBA",
-   "detail": "Sacramento Kings v Miami Heat",
-   "channels": [
-    "bein-english-1",
-    "bein-1"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Sacramento Kings",
-   "away": "Miami Heat"
-  },
-  {
-   "start": "2026-12-21T00:20:00.000Z",
-   "end": "2026-12-21T08:10:00.000Z",
-   "sport": "cricket",
-   "comp": "International Cricket · 2nd Test Day 5",
-   "detail": "Australia v New Zealand 2nd Test Day 5",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "Australia",
-   "away": "New Zealand 2nd Test Day 5"
-  },
-  {
-   "start": "2026-12-21T00:30:00.000Z",
-   "end": "2026-12-21T01:20:00.000Z",
-   "sport": "nfl",
-   "comp": "NFL Blitz",
-   "detail": "NFL Blitz",
-   "channels": [
-    "espn"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-21T01:20:00.000Z",
-   "end": "2026-12-21T04:20:00.000Z",
-   "sport": "nfl",
-   "comp": "NFL",
-   "detail": "Minnesota Vikings v Detroit Lions",
-   "channels": [
-    "espn",
-    "bein-english-2",
-    "bein-8",
-    "s24"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
-   "home": "Minnesota Vikings",
-   "away": "Detroit Lions"
-  },
   {
    "start": "2026-12-21T08:10:00.000Z",
    "end": "2026-12-21T12:20:00.000Z",
@@ -1106,16 +976,17 @@
    "start": "2026-12-23T16:00:00.000Z",
    "duration": 150,
    "sport": "football",
-   "comp": "Saudi Super Cup · Final",
-   "detail": "Team v Team",
+   "comp": "Saudi Super Cup",
+   "detail": "Final -Al Ahli v Al Nassr",
    "channels": [
-    "s24-extra"
+    "s24-extra",
+    "st-world-football"
    ],
    "status": "L",
-   "via": "Sport 24 guide",
+   "via": "Sport 24 guide · StarTimes guide",
    "note": "In flight · At sea",
-   "home": "Team",
-   "away": "Team"
+   "home": "Final -Al Ahli",
+   "away": "Al Nassr"
   },
   {
    "start": "2026-12-23T17:25:00.000Z",
@@ -4937,6 +4808,70 @@
    "source": "https://en.wikipedia.org/wiki/Toledo_Rockets_football",
    "image": "Toledo_Rockets_wordmark.svg",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-toledo.png"
+  },
+  {
+   "key": "nfl:jacksonville-state",
+   "id": "auto-nfl-jacksonville-state",
+   "name": "Jacksonville State",
+   "sport": "nfl",
+   "aliases": [
+    "jacksonville-state"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-jacksonville-state.png",
+   "source": "https://en.wikipedia.org/wiki/Jacksonville_State_Gamecocks_football",
+   "image": "Jacksonville_State_Gamecocks_wordmark.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-jacksonville-state.png"
+  },
+  {
+   "key": "nfl:air-force",
+   "id": "auto-nfl-air-force",
+   "name": "Air Force",
+   "sport": "nfl",
+   "aliases": [
+    "air-force"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-air-force.png",
+   "source": "https://en.wikipedia.org/wiki/Air_Force_Falcons_football",
+   "image": "Air_Force_Falcons_logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-air-force.png"
+  },
+  {
+   "key": "nfl:new-mexico",
+   "id": "auto-nfl-new-mexico",
+   "name": "New Mexico",
+   "sport": "nfl",
+   "aliases": [
+    "new-mexico"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-new-mexico.png",
+   "source": "https://en.wikipedia.org/wiki/Mexico_national_football_team",
+   "image": "Mexico_national_football_team_crest.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-new-mexico.png"
+  },
+  {
+   "key": "nfl:liberty",
+   "id": "auto-nfl-liberty",
+   "name": "Liberty",
+   "sport": "nfl",
+   "aliases": [
+    "liberty"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-liberty.png",
+   "source": "https://en.wikipedia.org/wiki/2026_Liberty_Flames_football_team",
+   "image": "Liberty_Flames_wordmark.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-liberty.png"
   }
  ],
  "rules": {
@@ -4983,7 +4918,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-21T00:28:01.673Z",
+   "checked": "2026-12-21T10:39:28.787Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -5011,7 +4946,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-21T00:28:02.081Z",
+   "checked": "2026-12-21T10:39:29.362Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -5032,7 +4967,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-21T00:28:02.518Z",
+   "checked": "2026-12-21T10:39:29.830Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
