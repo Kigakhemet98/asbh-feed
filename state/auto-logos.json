@@ -1516,6 +1516,66 @@
    "file": "auto/nfl-liberty.png",
    "source": "https://en.wikipedia.org/wiki/2026_Liberty_Flames_football_team",
    "image": "Liberty_Flames_wordmark.svg"
+  },
+  {
+   "key": "nfl:wyoming",
+   "id": "auto-nfl-wyoming",
+   "name": "Wyoming",
+   "sport": "nfl",
+   "aliases": [
+    "wyoming"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-wyoming.png",
+   "source": "https://en.wikipedia.org/wiki/Wyoming_Cowboys_football",
+   "image": "Wyoming_Athletics_logo.svg"
+  },
+  {
+   "key": "nfl:tulane",
+   "id": "auto-nfl-tulane",
+   "name": "Tulane",
+   "sport": "nfl",
+   "aliases": [
+    "tulane"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-tulane.png",
+   "source": "https://en.wikipedia.org/wiki/Tulane_Green_Wave_football",
+   "image": "Tulane_Green_Wave_wordmark.svg"
+  },
+  {
+   "key": "nfl:san-diego-state",
+   "id": "auto-nfl-san-diego-state",
+   "name": "San Diego State",
+   "sport": "nfl",
+   "aliases": [
+    "san-diego-state"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-san-diego-state.png",
+   "source": "https://en.wikipedia.org/wiki/2026_San_Diego_State_Aztecs_football_team",
+   "image": "San_Diego_State_Aztecs_logo.svg"
+  },
+  {
+   "key": "nfl:eagles-christmas",
+   "id": "auto-nfl-eagles-christmas",
+   "name": "Eagles (Christmas)",
+   "sport": "nfl",
+   "aliases": [
+    "eagles-christmas"
+   ],
+   "comps": [
+    "NFL"
+   ],
+   "file": "auto/nfl-eagles-christmas.png",
+   "source": "https://en.wikipedia.org/wiki/Philadelphia_Eagles",
+   "image": "Philadelphia_Eagles_logo.svg"
   }
  ],
  "comps": [
@@ -1800,7 +1860,12 @@
   "football:kakamega-homeboys-fc": 1797794450750,
   "football:atletico-petroleous": 1797812686065,
   "volleyball:morogoro": 1797849373811,
-  "volleyball:songwe": 1797849374001
+  "volleyball:songwe": 1797849374001,
+  "football:gormahia-fc": 1797934507353,
+  "football:dar-city": 1797934507684,
+  "football:miembeni-pacers": 1797934507784,
+  "football:bandari-vc-m": 1797934507999,
+  "football:tanzania-prisons-m": 1797934508274
  },
  "block": [
   "cricket:melbourne",
