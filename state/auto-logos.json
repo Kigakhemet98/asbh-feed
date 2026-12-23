@@ -1576,6 +1576,90 @@
    "file": "auto/nfl-eagles-christmas.png",
    "source": "https://en.wikipedia.org/wiki/Philadelphia_Eagles",
    "image": "Philadelphia_Eagles_logo.svg"
+  },
+  {
+   "key": "basketball:reel-dream",
+   "id": "auto-basketball-reel-dream",
+   "name": "Reel Dream",
+   "sport": "basketball",
+   "aliases": [
+    "reel-dream"
+   ],
+   "comps": [],
+   "file": "auto/basketball-reel-dream.png",
+   "source": "https://en.wikipedia.org/wiki/Atlanta_Dream",
+   "image": "Atlanta_Dream_logo.svg"
+  },
+  {
+   "key": "football:alliance-girls",
+   "id": "auto-football-alliance-girls",
+   "name": "Alliance Girls",
+   "sport": "football",
+   "aliases": [
+    "alliance-girls"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-alliance-girls.png",
+   "source": "https://en.wikipedia.org/wiki/Strathcona_Baptist_Girls_Grammar_School",
+   "image": "Strathcona_logo.jpg"
+  },
+  {
+   "key": "basketball:dar-city",
+   "id": "auto-basketball-dar-city",
+   "name": "Dar City",
+   "sport": "basketball",
+   "aliases": [
+    "dar-city"
+   ],
+   "comps": [],
+   "file": "auto/basketball-dar-city.png",
+   "source": "https://en.wikipedia.org/wiki/Dar_City_BC",
+   "image": "Dar_City_BC_logo.png"
+  },
+  {
+   "key": "basketball:stein-warriors",
+   "id": "auto-basketball-stein-warriors",
+   "name": "Stein Warriors",
+   "sport": "basketball",
+   "aliases": [
+    "stein-warriors"
+   ],
+   "comps": [],
+   "file": "auto/basketball-stein-warriors.png",
+   "source": "https://en.wikipedia.org/wiki/Golden_State_Warriors",
+   "image": "Golden_State_Warriors_logo.svg"
+  },
+  {
+   "key": "rugby:saitama-wild-knights",
+   "id": "auto-rugby-saitama-wild-knights",
+   "name": "Saitama Wild Knights",
+   "sport": "rugby",
+   "aliases": [
+    "saitama-wild-knights"
+   ],
+   "comps": [
+    "Japan Rugby League One"
+   ],
+   "file": "auto/rugby-saitama-wild-knights.png",
+   "source": "https://en.wikipedia.org/wiki/Saitama_Wild_Knights",
+   "image": "Panasonic_Wild_Knights_logo.gif"
+  },
+  {
+   "key": "football:m-brough",
+   "id": "auto-football-m-brough",
+   "name": "M'brough",
+   "sport": "football",
+   "aliases": [
+    "m-brough"
+   ],
+   "comps": [
+    "EFL Championship"
+   ],
+   "file": "auto/football-m-brough.png",
+   "source": "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
+   "image": "Middlesbrough_FC_crest.svg"
   }
  ],
  "comps": [
@@ -1778,6 +1862,14 @@
    "file": "auto/comp-ind-cricket-t20-international.png",
    "source": "https://en.wikipedia.org/wiki/International_cricket",
    "image": "ICC_logo_(2026).svg"
+  },
+  {
+   "key": "comp:united-cup",
+   "comp": "^United Cup$",
+   "name": "United Cup",
+   "file": "auto/comp-united-cup.png",
+   "source": "https://en.wikipedia.org/wiki/United_Cup",
+   "image": "United_Cup_logo.jpg"
   }
  ],
  "misses": {
@@ -1865,7 +1957,11 @@
   "football:dar-city": 1797934507684,
   "football:miembeni-pacers": 1797934507784,
   "football:bandari-vc-m": 1797934507999,
-  "football:tanzania-prisons-m": 1797934508274
+  "football:tanzania-prisons-m": 1797934508274,
+  "basketball:tausi-royals": 1798020045445,
+  "football:jkt-queens": 1798020045624,
+  "nfl:seahawks-christmas": 1798020047448,
+  "comp:cyclo-cross-wc-w-elite-gavere": 1798020048456
  },
  "block": [
   "cricket:melbourne",
