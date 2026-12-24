@@ -8,44 +8,19 @@ X-WR-TIMEZONE:Africa/Nairobi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:1dc8acd0efdc13b33e83@asbh
-DTSTAMP:20261223T190038Z
-DTSTART:20261223T190000Z
-DTEND:20261223T230000Z
-SUMMARY:Session 2 · PDC World Darts Championship
-DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Grandstand (
+UID:98e62a9df7740f8d4bd4@asbh
+DTSTAMP:20261224T012924Z
+DTSTART:20261227T123000Z
+DTEND:20261227T163000Z
+SUMMARY:Session 1 · PDC World Darts Championship
+DESCRIPTION:PDC World Darts Championship\nLIVE on: SuperSport Extra (DStv 
  
- DStv 221 · 201)\, SuperSport Extra (DStv 230 · 210)\nSource: SuperSp
- ort
-  guide
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Extra (DStv
- 
-  230 · 210)
+ 230 · 210)\nSource: SuperSport guide
+LOCATION:SuperSport Extra (DStv 230 · 210)
 CATEGORIES:other
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Session 2 starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:607e37a67414be353870@asbh
-DTSTAMP:20261223T190038Z
-DTSTART:20261223T190000Z
-DTEND:20261223T230000Z
-SUMMARY:Day 13: Session 2 · World Darts Championship
-DESCRIPTION:World Darts Championship\nLIVE on: SuperSport Extra (DStv 230 
- 
- · 210)\, SuperSport Grandstand (DStv 221 · 201)\nSource: SuperSport 
- med
- ia schedule
-LOCATION:SuperSport Extra (DStv 230 · 210) · SuperSport Grandstand (DStv
- 
-  221 · 201)
-CATEGORIES:other
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Day 13: Session 2 starts in 10 minutes
+DESCRIPTION:Session 1 starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
