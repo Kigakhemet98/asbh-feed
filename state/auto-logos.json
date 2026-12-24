@@ -1660,6 +1660,36 @@
    "file": "auto/football-m-brough.png",
    "source": "https://en.wikipedia.org/wiki/Middlesbrough_F.C.",
    "image": "Middlesbrough_FC_crest.svg"
+  },
+  {
+   "key": "football:posta-rangers",
+   "id": "auto-football-posta-rangers",
+   "name": "Posta Rangers",
+   "sport": "football",
+   "aliases": [
+    "posta-rangers"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-posta-rangers.png",
+   "source": "https://en.wikipedia.org/wiki/Posta_Rangers_F.C.",
+   "image": "Posta_Rangers_F.C._logo.png"
+  },
+  {
+   "key": "rugby:sagamihara-dynaboars",
+   "id": "auto-rugby-sagamihara-dynaboars",
+   "name": "Sagamihara Dynaboars",
+   "sport": "rugby",
+   "aliases": [
+    "sagamihara-dynaboars"
+   ],
+   "comps": [
+    "Japan Rugby League One"
+   ],
+   "file": "auto/rugby-sagamihara-dynaboars.png",
+   "source": "https://en.wikipedia.org/wiki/Mitsubishi_Sagamihara_DynaBoars",
+   "image": "Mitsubishi_Sagamihara_DynaBoars_logo.jpg"
   }
  ],
  "comps": [
@@ -1870,6 +1900,22 @@
    "file": "auto/comp-united-cup.png",
    "source": "https://en.wikipedia.org/wiki/United_Cup",
    "image": "United_Cup_logo.jpg"
+  },
+  {
+   "key": "comp:super-smash-w",
+   "comp": "^Super Smash \\(W\\)$",
+   "name": "Super Smash (W)",
+   "file": "auto/comp-super-smash-w.png",
+   "source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Super_Smash_(men's_cricket)",
+   "image": "Super-smash-kfc-logo.png"
+  },
+  {
+   "key": "comp:super-smash",
+   "comp": "^Super Smash$",
+   "name": "Super Smash",
+   "file": "auto/comp-super-smash.png",
+   "source": "https://en.wikipedia.org/wiki/Super_Smash_(men's_cricket)",
+   "image": "Super_Smash_cricket_logo.svg"
   }
  ],
  "misses": {
@@ -1899,7 +1945,7 @@
   "comp:motsepe-champs": 1796825915780,
   "comp:sorteio-da-copa-feminina-da-fifa": 1796825916748,
   "comp:pdc-world-darts-championship": 1798075764385,
-  "comp:japan-rugby-league-one": 1797501108333,
+  "comp:japan-rugby-league-one": 1798107897426,
   "comp:fic": 1797449280886,
   "comp:cyclo-cross-wc-w-elite-glasgow": 1796825919063,
   "comp:pnc-championship": 1797449281095,
@@ -1961,7 +2007,11 @@
   "basketball:tausi-royals": 1798020045445,
   "football:jkt-queens": 1798020045624,
   "nfl:seahawks-christmas": 1798020047448,
-  "comp:cyclo-cross-wc-w-elite-gavere": 1798020048456
+  "comp:cyclo-cross-wc-w-elite-gavere": 1798020048456,
+  "football:mara": 1798107895746,
+  "football:kagera": 1798107895904,
+  "rugby:brave-lup": 1798107897168,
+  "comp:cyclo-cross-wc-w-elite-namur": 1798107898716
  },
  "block": [
   "cricket:melbourne",
