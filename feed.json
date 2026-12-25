@@ -6,77 +6,77 @@
   "notes": "This notice can now be closed"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-25T01:24:44.858Z",
+ "updated": "2026-12-25T10:38:40.953Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
-   "count": 78,
-   "at": "2026-12-25T01:21:18.588Z"
+   "count": 75,
+   "at": "2026-12-25T10:35:04.475Z"
   },
   "bein": {
    "ok": true,
-   "count": 46,
-   "at": "2026-12-25T01:21:20.287Z"
+   "count": 49,
+   "at": "2026-12-25T10:35:07.421Z"
   },
   "nws": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T01:21:22.619Z"
+   "at": "2026-12-25T10:35:09.633Z"
   },
   "azam": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-25T01:21:34.309Z"
+   "at": "2026-12-25T10:35:23.031Z"
   },
   "startimes": {
    "ok": true,
-   "count": 196,
-   "at": "2026-12-25T01:22:58.152Z"
+   "count": 170,
+   "at": "2026-12-25T10:36:50.809Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-25T01:23:11.879Z"
+   "at": "2026-12-25T10:37:04.495Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-25T01:23:11.924Z"
+   "at": "2026-12-25T10:37:04.589Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 18 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-25T01:23:18.582Z"
+   "at": "2026-12-25T10:37:11.514Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T01:23:18.707Z"
+   "at": "2026-12-25T10:37:11.717Z"
   },
   "sport24": {
    "ok": true,
-   "count": 75,
-   "at": "2026-12-25T01:23:59.033Z"
+   "count": 74,
+   "at": "2026-12-25T10:37:49.283Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-25T01:23:59.130Z"
+   "at": "2026-12-25T10:37:49.356Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T01:23:59.309Z"
+   "at": "2026-12-25T10:37:49.817Z"
   },
   "ssMedia": {
    "ok": true,
    "count": 114,
-   "at": "2026-12-25T01:24:43.154Z"
+   "at": "2026-12-25T10:38:38.666Z"
   }
  },
  "assignments": [
@@ -137,62 +137,6 @@
   }
  ],
  "events": [
-  {
-   "start": "2026-12-25T00:00:00.000Z",
-   "end": "2026-12-25T03:31:00.000Z",
-   "sport": "nfl",
-   "comp": "CFB",
-   "detail": "San Diego State @ UNLV",
-   "channels": [
-    "ss-tbc"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "UNLV",
-   "away": "San Diego State"
-  },
-  {
-   "start": "2026-12-25T00:30:00.000Z",
-   "end": "2026-12-25T01:15:00.000Z",
-   "sport": "nfl",
-   "comp": "NFL Blitz",
-   "detail": "NFL Blitz",
-   "channels": [
-    "espn"
-   ],
-   "status": "L",
-   "via": "SuperSport guide"
-  },
-  {
-   "start": "2026-12-25T01:10:00.000Z",
-   "end": "2026-12-25T04:15:00.000Z",
-   "sport": "nfl",
-   "comp": "NFL- National Football League",
-   "detail": "Houston Texans @ Philadelphia Eagles",
-   "channels": [
-    "bein-1",
-    "bein-english-2",
-    "s24"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide · Sport 24 guide",
-   "home": "Philadelphia Eagles",
-   "away": "Houston Texans"
-  },
-  {
-   "start": "2026-12-25T01:15:00.000Z",
-   "end": "2026-12-25T04:15:00.000Z",
-   "sport": "nfl",
-   "comp": "NFL",
-   "detail": "Texans @ Eagles (Christmas)",
-   "channels": [
-    "espn"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Eagles (Christmas)",
-   "away": "Texans"
-  },
   {
    "start": "2026-12-25T09:00:00.000Z",
    "end": "2026-12-25T11:00:00.000Z",
@@ -358,8 +302,8 @@
    "detail": "Miami Heat @ Boston Celtics",
    "channels": [
     "espn",
-    "bein-3",
     "bein-english-1",
+    "bein-3",
     "s24"
    ],
    "status": "L",
@@ -438,8 +382,8 @@
    "detail": "Denver Nuggets @ Golden State Warriors",
    "channels": [
     "espn",
-    "bein-8",
     "bein-english-1",
+    "bein-8",
     "s24"
    ],
    "status": "L",
@@ -536,8 +480,8 @@
     "espn",
     "ss-kickoff",
     "ss-maximo-1",
-    "bein-english-2",
-    "bein-2"
+    "bein-2",
+    "bein-english-2"
    ],
    "status": "L",
    "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
@@ -593,8 +537,8 @@
     "ss-swahili",
     "ss-premier-league",
     "ss-maximo-2",
-    "bein-1",
     "bein-english-1",
+    "bein-1",
     "s24"
    ],
    "status": "L",
@@ -740,9 +684,9 @@
     "ss-premier-league",
     "ss-maximo-1",
     "ss-maximo-2",
-    "bein-1",
-    "bein-4k",
     "bein-english-1",
+    "bein-4k",
+    "bein-1",
     "s24"
    ],
    "status": "L",
@@ -804,8 +748,8 @@
     "ss-premier-league",
     "ss-maximo-1",
     "ss-maximo-2",
-    "bein-1",
     "bein-english-1",
+    "bein-1",
     "s24"
    ],
    "status": "L",
@@ -834,8 +778,8 @@
    "comp": "NBA",
    "detail": "Charlotte Hornets v Atlanta Hawks",
    "channels": [
-    "bein-8",
     "bein-english-2",
+    "bein-8",
     "s24-extra"
    ],
    "status": "L",
@@ -1320,8 +1264,8 @@
     "ss-premier-league",
     "ss-maximo-1",
     "ss-maximo-2",
-    "bein-1",
     "bein-english-1",
+    "bein-1",
     "bein-4k",
     "s24"
    ],
@@ -1658,8 +1602,8 @@
    "channels": [
     "ss-action",
     "ss-maximo-1",
-    "bein-8",
-    "bein-english-1"
+    "bein-english-1",
+    "bein-8"
    ],
    "status": "L",
    "src": "guide:supersport",
@@ -1748,8 +1692,8 @@
    "comp": "English League - Championship",
    "detail": "Wrexham v Blackburn Rovers",
    "channels": [
-    "bein-5",
-    "bein-english-2"
+    "bein-english-2",
+    "bein-5"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
@@ -1816,9 +1760,9 @@
    "channels": [
     "ss-football-plus",
     "ss-maximo-1",
+    "bein-english-1",
     "bein-1",
     "bein-4k",
-    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -1873,7 +1817,7 @@
   },
   {
    "start": "2026-12-30T00:00:00.000Z",
-   "end": "2026-12-30T03:00:00.000Z",
+   "end": "2026-12-30T03:30:00.000Z",
    "sport": "volleyball",
    "comp": "Volleyball",
    "detail": "Tours v Poitiers",
@@ -1894,8 +1838,8 @@
    "channels": [
     "ss-action",
     "ss-maximo-1",
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -1943,8 +1887,8 @@
    "channels": [
     "ss-action",
     "ss-maximo-1",
-    "bein-8",
     "bein-english-1",
+    "bein-8",
     "s24"
    ],
    "status": "L",
@@ -2140,8 +2084,8 @@
     "ss-football",
     "ss-kickoff",
     "ss-maximo-1",
-    "bein-english-2",
     "bein-3",
+    "bein-english-2",
     "s24-extra"
    ],
    "status": "L",
@@ -2200,18 +2144,19 @@
   },
   {
    "start": "2026-12-31T02:00:00.000Z",
-   "duration": 150,
+   "end": "2026-12-31T04:30:00.000Z",
    "sport": "basketball",
    "comp": "NBA",
-   "detail": "Philadelphia 76ers @ Phoenix Suns",
+   "detail": "Philadelphia 76ers v Phoenix Suns",
    "channels": [
+    "bein-1",
+    "bein-english-1",
     "s24-extra"
    ],
    "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Phoenix Suns",
-   "away": "Philadelphia 76ers"
+   "via": "beIN SPORTS guide · Sport 24 guide",
+   "home": "Philadelphia 76ers",
+   "away": "Phoenix Suns"
   },
   {
    "start": "2026-12-31T08:10:00.000Z",
@@ -3742,6 +3687,22 @@
   {
    "comp": "^Super Smash$",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-super-smash.png"
+  },
+  {
+   "comp": "^NZ Cricket - Women's Super Smash$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-nz-cricket-women-s-super-smash.png"
+  },
+  {
+   "comp": "^NZ Cricket - Super Smash$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-nz-cricket-super-smash.png"
+  },
+  {
+   "comp": "^SA Women's Cricket - T20 International$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-sa-women-s-cricket-t20-international.png"
+  },
+  {
+   "comp": "^Skiing$",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/comp-skiing.png"
   }
  ],
  "teams": [
@@ -5859,6 +5820,182 @@
    "source": "https://en.wikipedia.org/wiki/Mitsubishi_Sagamihara_DynaBoars",
    "image": "Mitsubishi_Sagamihara_DynaBoars_logo.jpg",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/rugby-sagamihara-dynaboars.png"
+  },
+  {
+   "key": "football:tra-united",
+   "id": "auto-football-tra-united",
+   "name": "Tra United",
+   "sport": "football",
+   "aliases": [
+    "tra-united"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-tra-united.png",
+   "source": "https://en.wikipedia.org/wiki/TRA_United",
+   "image": "TRA_United_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/football-tra-united.png"
+  },
+  {
+   "key": "cricket:new-zealand-3rd-test-day-1",
+   "id": "auto-cricket-new-zealand-3rd-test-day-1",
+   "name": "New Zealand 3rd Test Day 1",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-3rd-test-day-1"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-3rd-test-day-1.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-new-zealand-3rd-test-day-1.png"
+  },
+  {
+   "key": "cricket:new-zealand-3rd-test-day-2",
+   "id": "auto-cricket-new-zealand-3rd-test-day-2",
+   "name": "New Zealand 3rd Test Day 2",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-3rd-test-day-2"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-3rd-test-day-2.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-new-zealand-3rd-test-day-2.png"
+  },
+  {
+   "key": "cricket:auckland-hearts",
+   "id": "auto-cricket-auckland-hearts",
+   "name": "Auckland Hearts",
+   "sport": "cricket",
+   "aliases": [
+    "auckland-hearts"
+   ],
+   "comps": [
+    "NZ Cricket - Women's Super Smash"
+   ],
+   "file": "auto/cricket-auckland-hearts.png",
+   "source": "https://en.wikipedia.org/wiki/Auckland_Hearts",
+   "image": "Auckland_Hearts_Women's_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-auckland-hearts.png"
+  },
+  {
+   "key": "cricket:northern-brave-women",
+   "id": "auto-cricket-northern-brave-women",
+   "name": "Northern Brave Women",
+   "sport": "cricket",
+   "aliases": [
+    "northern-brave-women"
+   ],
+   "comps": [
+    "NZ Cricket - Women's Super Smash"
+   ],
+   "file": "auto/cricket-northern-brave-women.png",
+   "source": "https://en.wikipedia.org/wiki/Northern_Districts_women's_cricket_team",
+   "image": "Northern_Brave_women's_cricket_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-northern-brave-women.png"
+  },
+  {
+   "key": "cricket:auckland-aces",
+   "id": "auto-cricket-auckland-aces",
+   "name": "Auckland Aces",
+   "sport": "cricket",
+   "aliases": [
+    "auckland-aces"
+   ],
+   "comps": [
+    "NZ Cricket - Super Smash"
+   ],
+   "file": "auto/cricket-auckland-aces.png",
+   "source": "https://en.wikipedia.org/wiki/Auckland_cricket_team",
+   "image": "Auckland_cricket_team_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-auckland-aces.png"
+  },
+  {
+   "key": "cricket:northern-brave-men",
+   "id": "auto-cricket-northern-brave-men",
+   "name": "Northern Brave Men",
+   "sport": "cricket",
+   "aliases": [
+    "northern-brave-men"
+   ],
+   "comps": [
+    "NZ Cricket - Super Smash"
+   ],
+   "file": "auto/cricket-northern-brave-men.png",
+   "source": "https://en.wikipedia.org/wiki/Southern_Brave",
+   "image": "Southern_Brave_logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-northern-brave-men.png"
+  },
+  {
+   "key": "cricket:new-zealand-3rd-test-day-3",
+   "id": "auto-cricket-new-zealand-3rd-test-day-3",
+   "name": "New Zealand 3rd Test Day 3",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-3rd-test-day-3"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-3rd-test-day-3.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-new-zealand-3rd-test-day-3.png"
+  },
+  {
+   "key": "cricket:new-zealand-3rd-test-day-4",
+   "id": "auto-cricket-new-zealand-3rd-test-day-4",
+   "name": "New Zealand 3rd Test Day 4",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-3rd-test-day-4"
+   ],
+   "comps": [
+    "Aus Cricket - Test Series"
+   ],
+   "file": "auto/cricket-new-zealand-3rd-test-day-4.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-new-zealand-3rd-test-day-4.png"
+  },
+  {
+   "key": "cricket:central-hinds",
+   "id": "auto-cricket-central-hinds",
+   "name": "Central Hinds",
+   "sport": "cricket",
+   "aliases": [
+    "central-hinds"
+   ],
+   "comps": [
+    "NZ Cricket - Women's Super Smash"
+   ],
+   "file": "auto/cricket-central-hinds.png",
+   "source": "https://en.wikipedia.org/wiki/Central_Hinds",
+   "image": "Central_Districts_Hinds_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-central-hinds.png"
+  },
+  {
+   "key": "cricket:central-stags",
+   "id": "auto-cricket-central-stags",
+   "name": "Central Stags",
+   "sport": "cricket",
+   "aliases": [
+    "central-stags"
+   ],
+   "comps": [
+    "NZ Cricket - Super Smash"
+   ],
+   "file": "auto/cricket-central-stags.png",
+   "source": "https://en.wikipedia.org/wiki/Central_Districts_cricket_team",
+   "image": "Central_Stags_logo_transparent.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-central-stags.png"
   }
  ],
  "rules": {
@@ -5905,7 +6042,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-25T01:24:44.081Z",
+   "checked": "2026-12-25T10:38:40.152Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -5933,7 +6070,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-25T01:24:44.507Z",
+   "checked": "2026-12-25T10:38:40.647Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -5954,7 +6091,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-25T01:24:44.858Z",
+   "checked": "2026-12-25T10:38:40.953Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }

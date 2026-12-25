@@ -1690,6 +1690,171 @@
    "file": "auto/rugby-sagamihara-dynaboars.png",
    "source": "https://en.wikipedia.org/wiki/Mitsubishi_Sagamihara_DynaBoars",
    "image": "Mitsubishi_Sagamihara_DynaBoars_logo.jpg"
+  },
+  {
+   "key": "football:tra-united",
+   "id": "auto-football-tra-united",
+   "name": "Tra United",
+   "sport": "football",
+   "aliases": [
+    "tra-united"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-tra-united.png",
+   "source": "https://en.wikipedia.org/wiki/TRA_United",
+   "image": "TRA_United_logo.png"
+  },
+  {
+   "key": "cricket:new-zealand-3rd-test-day-1",
+   "id": "auto-cricket-new-zealand-3rd-test-day-1",
+   "name": "New Zealand 3rd Test Day 1",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-3rd-test-day-1"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-3rd-test-day-1.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "cricket:new-zealand-3rd-test-day-2",
+   "id": "auto-cricket-new-zealand-3rd-test-day-2",
+   "name": "New Zealand 3rd Test Day 2",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-3rd-test-day-2"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-3rd-test-day-2.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "cricket:auckland-hearts",
+   "id": "auto-cricket-auckland-hearts",
+   "name": "Auckland Hearts",
+   "sport": "cricket",
+   "aliases": [
+    "auckland-hearts"
+   ],
+   "comps": [
+    "NZ Cricket - Women's Super Smash"
+   ],
+   "file": "auto/cricket-auckland-hearts.png",
+   "source": "https://en.wikipedia.org/wiki/Auckland_Hearts",
+   "image": "Auckland_Hearts_Women's_logo.png"
+  },
+  {
+   "key": "cricket:northern-brave-women",
+   "id": "auto-cricket-northern-brave-women",
+   "name": "Northern Brave Women",
+   "sport": "cricket",
+   "aliases": [
+    "northern-brave-women"
+   ],
+   "comps": [
+    "NZ Cricket - Women's Super Smash"
+   ],
+   "file": "auto/cricket-northern-brave-women.png",
+   "source": "https://en.wikipedia.org/wiki/Northern_Districts_women's_cricket_team",
+   "image": "Northern_Brave_women's_cricket_logo.png"
+  },
+  {
+   "key": "cricket:auckland-aces",
+   "id": "auto-cricket-auckland-aces",
+   "name": "Auckland Aces",
+   "sport": "cricket",
+   "aliases": [
+    "auckland-aces"
+   ],
+   "comps": [
+    "NZ Cricket - Super Smash"
+   ],
+   "file": "auto/cricket-auckland-aces.png",
+   "source": "https://en.wikipedia.org/wiki/Auckland_cricket_team",
+   "image": "Auckland_cricket_team_logo.png"
+  },
+  {
+   "key": "cricket:northern-brave-men",
+   "id": "auto-cricket-northern-brave-men",
+   "name": "Northern Brave Men",
+   "sport": "cricket",
+   "aliases": [
+    "northern-brave-men"
+   ],
+   "comps": [
+    "NZ Cricket - Super Smash"
+   ],
+   "file": "auto/cricket-northern-brave-men.png",
+   "source": "https://en.wikipedia.org/wiki/Southern_Brave",
+   "image": "Southern_Brave_logo.svg"
+  },
+  {
+   "key": "cricket:new-zealand-3rd-test-day-3",
+   "id": "auto-cricket-new-zealand-3rd-test-day-3",
+   "name": "New Zealand 3rd Test Day 3",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-3rd-test-day-3"
+   ],
+   "comps": [
+    "International Cricket"
+   ],
+   "file": "auto/cricket-new-zealand-3rd-test-day-3.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "cricket:new-zealand-3rd-test-day-4",
+   "id": "auto-cricket-new-zealand-3rd-test-day-4",
+   "name": "New Zealand 3rd Test Day 4",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-3rd-test-day-4"
+   ],
+   "comps": [
+    "Aus Cricket - Test Series"
+   ],
+   "file": "auto/cricket-new-zealand-3rd-test-day-4.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "cricket:central-hinds",
+   "id": "auto-cricket-central-hinds",
+   "name": "Central Hinds",
+   "sport": "cricket",
+   "aliases": [
+    "central-hinds"
+   ],
+   "comps": [
+    "NZ Cricket - Women's Super Smash"
+   ],
+   "file": "auto/cricket-central-hinds.png",
+   "source": "https://en.wikipedia.org/wiki/Central_Hinds",
+   "image": "Central_Districts_Hinds_logo.png"
+  },
+  {
+   "key": "cricket:central-stags",
+   "id": "auto-cricket-central-stags",
+   "name": "Central Stags",
+   "sport": "cricket",
+   "aliases": [
+    "central-stags"
+   ],
+   "comps": [
+    "NZ Cricket - Super Smash"
+   ],
+   "file": "auto/cricket-central-stags.png",
+   "source": "https://en.wikipedia.org/wiki/Central_Districts_cricket_team",
+   "image": "Central_Stags_logo_transparent.png"
   }
  ],
  "comps": [
@@ -1916,6 +2081,38 @@
    "file": "auto/comp-super-smash.png",
    "source": "https://en.wikipedia.org/wiki/Super_Smash_(men's_cricket)",
    "image": "Super_Smash_cricket_logo.svg"
+  },
+  {
+   "key": "comp:nz-cricket-women-s-super-smash",
+   "comp": "^NZ Cricket - Women's Super Smash$",
+   "name": "NZ Cricket - Women's Super Smash",
+   "file": "auto/comp-nz-cricket-women-s-super-smash.png",
+   "source": "https://en.wikipedia.org/wiki/2025_Women's_Cricket_World_Cup",
+   "image": "2025_Women's_Cricket_World_Cup_logo.svg"
+  },
+  {
+   "key": "comp:nz-cricket-super-smash",
+   "comp": "^NZ Cricket - Super Smash$",
+   "name": "NZ Cricket - Super Smash",
+   "file": "auto/comp-nz-cricket-super-smash.png",
+   "source": "https://en.wikipedia.org/wiki/Central_Districts_cricket_team",
+   "image": "Central_Stags_logo_transparent.png"
+  },
+  {
+   "key": "comp:sa-women-s-cricket-t20-international",
+   "comp": "^SA Women's Cricket - T20 International$",
+   "name": "SA Women's Cricket - T20 International",
+   "file": "auto/comp-sa-women-s-cricket-t20-international.png",
+   "source": "https://en.wikipedia.org/wiki/2026_Women's_T20_World_Cup",
+   "image": "2026_ICC_Women's_T20_World_Cup_Logo.svg"
+  },
+  {
+   "key": "comp:skiing",
+   "comp": "^Skiing$",
+   "name": "Skiing",
+   "file": "auto/comp-skiing.png",
+   "source": "https://en.wikipedia.org/wiki/Alpine_skiing",
+   "image": "Alpine_skiing_pictogram.svg"
   }
  ],
  "misses": {
@@ -2013,7 +2210,16 @@
   "rugby:brave-lup": 1798107897168,
   "comp:cyclo-cross-wc-w-elite-namur": 1798107898716,
   "football:yanga-princess": 1798137913219,
-  "volleyball:tours": 1798137913476
+  "volleyball:tours": 1798137913476,
+  "football:williete-fc": 1798194887665,
+  "cricket:england-2nd-test-day-1": 1798194889025,
+  "cricket:england-2nd-test-day-2": 1798194893319,
+  "cricket:england-2nd-test-day-3": 1798194894622,
+  "cricket:england-2nd-test-day-4": 1798194895953,
+  "cricket:new-zealand-3rd-test-day-5": 1798194896407,
+  "cricket:england-2nd-test-day-5": 1798194898431,
+  "comp:aus-cricket-test-series": 1798194900218,
+  "comp:sa-cricket-test-series-build-up": 1798194900657
  },
  "block": [
   "cricket:melbourne",
