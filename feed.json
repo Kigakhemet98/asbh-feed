@@ -6,77 +6,77 @@
   "notes": "This notice can now be closed"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-25T10:38:40.953Z",
+ "updated": "2026-12-25T18:47:40.619Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
    "count": 75,
-   "at": "2026-12-25T10:35:04.475Z"
+   "at": "2026-12-25T18:44:13.281Z"
   },
   "bein": {
    "ok": true,
    "count": 49,
-   "at": "2026-12-25T10:35:07.421Z"
+   "at": "2026-12-25T18:44:15.995Z"
   },
   "nws": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T10:35:09.633Z"
+   "at": "2026-12-25T18:44:18.708Z"
   },
   "azam": {
    "ok": true,
-   "count": 10,
-   "at": "2026-12-25T10:35:23.031Z"
+   "count": 5,
+   "at": "2026-12-25T18:44:31.003Z"
   },
   "startimes": {
    "ok": true,
-   "count": 170,
-   "at": "2026-12-25T10:36:50.809Z"
+   "count": 158,
+   "at": "2026-12-25T18:45:57.226Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-25T10:37:04.495Z"
+   "at": "2026-12-25T18:46:10.992Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-25T10:37:04.589Z"
+   "at": "2026-12-25T18:46:11.093Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 18 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-25T10:37:11.514Z"
+   "at": "2026-12-25T18:46:18.934Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T10:37:11.717Z"
+   "at": "2026-12-25T18:46:19.154Z"
   },
   "sport24": {
    "ok": true,
    "count": 74,
-   "at": "2026-12-25T10:37:49.283Z"
+   "at": "2026-12-25T18:46:50.421Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-25T10:37:49.356Z"
+   "at": "2026-12-25T18:46:50.553Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T10:37:49.817Z"
+   "at": "2026-12-25T18:46:50.898Z"
   },
   "ssMedia": {
    "ok": true,
    "count": 114,
-   "at": "2026-12-25T10:38:38.666Z"
+   "at": "2026-12-25T18:47:37.548Z"
   }
  },
  "assignments": [
@@ -138,90 +138,6 @@
  ],
  "events": [
   {
-   "start": "2026-12-25T09:00:00.000Z",
-   "end": "2026-12-25T11:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Dodoma Jiji v Young Africans",
-   "channels": [
-    "azam-1"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Dodoma Jiji",
-   "away": "Young Africans"
-  },
-  {
-   "start": "2026-12-25T10:00:00.000Z",
-   "end": "2026-12-25T12:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Al Ahli v Al Nassr",
-   "channels": [
-    "azam-2"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Al Ahli",
-   "away": "Al Nassr"
-  },
-  {
-   "start": "2026-12-25T12:00:00.000Z",
-   "end": "2026-12-25T14:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Club Africain v Mc Alger",
-   "channels": [
-    "azam-2"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Club Africain",
-   "away": "Mc Alger"
-  },
-  {
-   "start": "2026-12-25T13:00:00.000Z",
-   "end": "2026-12-25T15:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "AFC Leopards v Tusker FC",
-   "channels": [
-    "azam-3"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "AFC Leopards",
-   "away": "Tusker FC"
-  },
-  {
-   "start": "2026-12-25T13:00:00.000Z",
-   "end": "2026-12-25T15:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Singida Black Stars v Tra United",
-   "channels": [
-    "azam-1"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Singida Black Stars",
-   "away": "Tra United"
-  },
-  {
-   "start": "2026-12-25T14:00:00.000Z",
-   "end": "2026-12-25T16:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Williete FC v FC Nouadhibou",
-   "channels": [
-    "azam-2"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Williete FC",
-   "away": "FC Nouadhibou"
-  },
-  {
    "start": "2026-12-25T16:00:00.000Z",
    "end": "2026-12-25T18:00:00.000Z",
    "sport": "football",
@@ -271,14 +187,28 @@
    "detail": "San Antonio Spurs @ New York Knicks",
    "channels": [
     "espn",
-    "bein-english-1",
     "bein-2",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
    "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
    "home": "New York Knicks",
    "away": "San Antonio Spurs"
+  },
+  {
+   "start": "2026-12-25T18:00:00.000Z",
+   "end": "2026-12-25T20:00:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Rs Berkane v Simba SC",
+   "channels": [
+    "azam-2"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Rs Berkane",
+   "away": "Simba SC"
   },
   {
    "start": "2026-12-25T18:00:00.000Z",
@@ -302,8 +232,8 @@
    "detail": "Miami Heat @ Boston Celtics",
    "channels": [
     "espn",
-    "bein-english-1",
     "bein-3",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -480,8 +410,8 @@
     "espn",
     "ss-kickoff",
     "ss-maximo-1",
-    "bein-2",
-    "bein-english-2"
+    "bein-english-2",
+    "bein-2"
    ],
    "status": "L",
    "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
@@ -778,8 +708,8 @@
    "comp": "NBA",
    "detail": "Charlotte Hornets v Atlanta Hawks",
    "channels": [
-    "bein-english-2",
     "bein-8",
+    "bein-english-2",
     "s24-extra"
    ],
    "status": "L",
@@ -1093,8 +1023,8 @@
     "ss-premier-league",
     "ss-maximo-1",
     "ss-maximo-2",
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -1172,8 +1102,8 @@
     "ss-kickoff",
     "ss-maximo-1",
     "ss-maximo-2",
-    "bein-4k",
     "bein-english-1",
+    "bein-4k",
     "bein-1",
     "s24"
    ],
@@ -1265,8 +1195,8 @@
     "ss-maximo-1",
     "ss-maximo-2",
     "bein-english-1",
-    "bein-1",
     "bein-4k",
+    "bein-1",
     "s24"
    ],
    "status": "L",
@@ -1602,8 +1532,8 @@
    "channels": [
     "ss-action",
     "ss-maximo-1",
-    "bein-english-1",
-    "bein-8"
+    "bein-8",
+    "bein-english-1"
    ],
    "status": "L",
    "src": "guide:supersport",
@@ -1692,8 +1622,8 @@
    "comp": "English League - Championship",
    "detail": "Wrexham v Blackburn Rovers",
    "channels": [
-    "bein-english-2",
-    "bein-5"
+    "bein-5",
+    "bein-english-2"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
@@ -1760,8 +1690,8 @@
    "channels": [
     "ss-football-plus",
     "ss-maximo-1",
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "bein-4k",
     "s24"
    ],
@@ -2047,8 +1977,8 @@
    "channels": [
     "ss-football",
     "ss-maximo-1",
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -2149,8 +2079,8 @@
    "comp": "NBA",
    "detail": "Philadelphia 76ers v Phoenix Suns",
    "channels": [
-    "bein-1",
     "bein-english-1",
+    "bein-1",
     "s24-extra"
    ],
    "status": "L",
@@ -6042,7 +5972,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-25T10:38:40.152Z",
+   "checked": "2026-12-25T18:47:39.367Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -6070,7 +6000,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-25T10:38:40.647Z",
+   "checked": "2026-12-25T18:47:39.993Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -6091,7 +6021,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-25T10:38:40.953Z",
+   "checked": "2026-12-25T18:47:40.619Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
