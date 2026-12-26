@@ -2113,6 +2113,14 @@
    "file": "auto/comp-skiing.png",
    "source": "https://en.wikipedia.org/wiki/Alpine_skiing",
    "image": "Alpine_skiing_pictogram.svg"
+  },
+  {
+   "key": "comp:skybet-english-football-league-championship",
+   "comp": "^SkyBet English Football League Championship$",
+   "name": "SkyBet English Football League Championship",
+   "file": "auto/comp-skybet-english-football-league-championship.png",
+   "source": "https://en.wikipedia.org/wiki/EFL_Championship",
+   "image": "EFL_Championship_Logo.svg"
   }
  ],
  "misses": {
@@ -2219,7 +2227,12 @@
   "cricket:new-zealand-3rd-test-day-5": 1798194896407,
   "cricket:england-2nd-test-day-5": 1798194898431,
   "comp:aus-cricket-test-series": 1798194900218,
-  "comp:sa-cricket-test-series-build-up": 1798194900657
+  "comp:sa-cricket-test-series-build-up": 1798194900657,
+  "football:buhare-fc": 1798279197505,
+  "volleyball:genesis-m": 1798279197698,
+  "volleyball:nyika-vc-m": 1798279197855,
+  "nfl:virigina-tech": 1798279198011,
+  "comp:cyclo-cross-wc-w-elite-besancon": 1798279198217
  },
  "block": [
   "cricket:melbourne",
