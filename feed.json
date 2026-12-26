@@ -6,77 +6,78 @@
   "notes": "This notice can now be closed"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-25T18:47:40.619Z",
+ "updated": "2026-12-26T01:15:43.171Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
-   "count": 75,
-   "at": "2026-12-25T18:44:13.281Z"
+   "count": 88,
+   "at": "2026-12-26T01:12:24.743Z"
   },
   "bein": {
-   "ok": true,
-   "count": 49,
-   "at": "2026-12-25T18:44:15.995Z"
+   "ok": false,
+   "error": "fetch failed",
+   "kept": 47,
+   "at": "2026-12-26T01:12:25.041Z"
   },
   "nws": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T18:44:18.708Z"
+   "at": "2026-12-26T01:12:27.419Z"
   },
   "azam": {
    "ok": true,
-   "count": 5,
-   "at": "2026-12-25T18:44:31.003Z"
+   "count": 9,
+   "at": "2026-12-26T01:12:39.128Z"
   },
   "startimes": {
    "ok": true,
-   "count": 158,
-   "at": "2026-12-25T18:45:57.226Z"
+   "count": 190,
+   "at": "2026-12-26T01:14:03.210Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-25T18:46:10.992Z"
+   "at": "2026-12-26T01:14:16.857Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-25T18:46:11.093Z"
+   "at": "2026-12-26T01:14:16.883Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 18 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-25T18:46:18.934Z"
+   "at": "2026-12-26T01:14:23.237Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T18:46:19.154Z"
+   "at": "2026-12-26T01:14:23.364Z"
   },
   "sport24": {
    "ok": true,
-   "count": 74,
-   "at": "2026-12-25T18:46:50.421Z"
+   "count": 76,
+   "at": "2026-12-26T01:14:57.523Z"
   },
   "nbaIntl": {
    "ok": false,
    "error": "403 https://cdn.nba.com/static/json/staticData/scheduleLeagueV2_24.json",
    "kept": 0,
-   "at": "2026-12-25T18:46:50.553Z"
+   "at": "2026-12-26T01:14:57.584Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T18:46:50.898Z"
+   "at": "2026-12-26T01:14:57.760Z"
   },
   "ssMedia": {
    "ok": true,
-   "count": 114,
-   "at": "2026-12-25T18:47:37.548Z"
+   "count": 126,
+   "at": "2026-12-26T01:15:41.449Z"
   }
  },
  "assignments": [
@@ -138,110 +139,6 @@
  ],
  "events": [
   {
-   "start": "2026-12-25T16:00:00.000Z",
-   "end": "2026-12-25T18:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "As Far v Azam FC",
-   "channels": [
-    "azam-2"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "As Far",
-   "away": "Azam FC"
-  },
-  {
-   "start": "2026-12-25T16:00:00.000Z",
-   "end": "2026-12-25T18:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Gor Mahia v AFC Leopards",
-   "channels": [
-    "azam-3"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Gor Mahia",
-   "away": "AFC Leopards"
-  },
-  {
-   "start": "2026-12-25T16:00:00.000Z",
-   "end": "2026-12-25T18:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Zamalek SC v Young Africans",
-   "channels": [
-    "azam-1"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Zamalek SC",
-   "away": "Young Africans"
-  },
-  {
-   "start": "2026-12-25T17:00:00.000Z",
-   "end": "2026-12-25T19:30:00.000Z",
-   "sport": "basketball",
-   "comp": "NBA",
-   "detail": "San Antonio Spurs @ New York Knicks",
-   "channels": [
-    "espn",
-    "bein-2",
-    "bein-english-1",
-    "s24"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
-   "home": "New York Knicks",
-   "away": "San Antonio Spurs"
-  },
-  {
-   "start": "2026-12-25T18:00:00.000Z",
-   "end": "2026-12-25T20:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Rs Berkane v Simba SC",
-   "channels": [
-    "azam-2"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Rs Berkane",
-   "away": "Simba SC"
-  },
-  {
-   "start": "2026-12-25T18:00:00.000Z",
-   "end": "2026-12-25T20:00:00.000Z",
-   "sport": "basketball",
-   "comp": "",
-   "detail": "Dar City v Stein Warriors",
-   "channels": [
-    "azam-5"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Dar City",
-   "away": "Stein Warriors"
-  },
-  {
-   "start": "2026-12-25T19:30:00.000Z",
-   "end": "2026-12-25T22:00:00.000Z",
-   "sport": "basketball",
-   "comp": "NBA",
-   "detail": "Miami Heat @ Boston Celtics",
-   "channels": [
-    "espn",
-    "bein-3",
-    "bein-english-1",
-    "s24"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
-   "home": "Boston Celtics",
-   "away": "Miami Heat"
-  },
-  {
    "start": "2026-12-25T22:00:00.000Z",
    "end": "2026-12-26T00:30:00.000Z",
    "sport": "basketball",
@@ -250,11 +147,10 @@
    "channels": [
     "espn",
     "bein-8",
-    "bein-english-1",
-    "s24"
+    "bein-english-1"
    ],
    "status": "L",
-   "via": "SuperSport guide · beIN SPORTS guide · Sport 24 guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Los Angeles Lakers",
    "away": "Philadelphia 76ers"
   },
@@ -366,6 +262,34 @@
    "away": "England 2nd Test Day 1"
   },
   {
+   "start": "2026-12-26T10:00:00.000Z",
+   "end": "2026-12-26T12:00:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Liverpool v AFC Bournemouth",
+   "channels": [
+    "azam-2"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Liverpool",
+   "away": "AFC Bournemouth"
+  },
+  {
+   "start": "2026-12-26T10:00:00.000Z",
+   "end": "2026-12-26T12:00:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Dodoma Jiji v Young Africans",
+   "channels": [
+    "azam-1"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Dodoma Jiji",
+   "away": "Young Africans"
+  },
+  {
    "start": "2026-12-26T10:10:00.000Z",
    "end": "2026-12-26T14:15:00.000Z",
    "sport": "cricket",
@@ -456,6 +380,48 @@
    "status": "L",
    "src": "guide:supersport",
    "via": "SuperSport media schedule"
+  },
+  {
+   "start": "2026-12-26T13:00:00.000Z",
+   "end": "2026-12-26T15:00:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Rb Leipzig v Dortmund",
+   "channels": [
+    "azam-2"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Rb Leipzig",
+   "away": "Dortmund"
+  },
+  {
+   "start": "2026-12-26T13:00:00.000Z",
+   "end": "2026-12-26T15:00:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Rb Berkane v Simba SC",
+   "channels": [
+    "azam-1"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Rb Berkane",
+   "away": "Simba SC"
+  },
+  {
+   "start": "2026-12-26T14:00:00.000Z",
+   "end": "2026-12-26T16:00:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Senegal v Morocco",
+   "channels": [
+    "azam-5"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Senegal",
+   "away": "Morocco"
   },
   {
    "start": "2026-12-26T14:50:00.000Z",
@@ -575,6 +541,20 @@
    "away": "Cardiff Rugby"
   },
   {
+   "start": "2026-12-26T15:00:00.000Z",
+   "end": "2026-12-26T17:00:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Al Ahli v Al Nassr",
+   "channels": [
+    "azam-2"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Al Ahli",
+   "away": "Al Nassr"
+  },
+  {
    "start": "2026-12-26T15:40:00.000Z",
    "end": "2026-12-26T20:00:00.000Z",
    "sport": "cricket",
@@ -588,6 +568,34 @@
    "via": "SuperSport guide · SuperSport media schedule",
    "home": "South Africa",
    "away": "India"
+  },
+  {
+   "start": "2026-12-26T16:00:00.000Z",
+   "end": "2026-12-26T18:00:00.000Z",
+   "sport": "basketball",
+   "comp": "",
+   "detail": "Dar City v Stein Warriors",
+   "channels": [
+    "azam-5"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Dar City",
+   "away": "Stein Warriors"
+  },
+  {
+   "start": "2026-12-26T16:00:00.000Z",
+   "end": "2026-12-26T18:00:00.000Z",
+   "sport": "football",
+   "comp": "Football",
+   "detail": "Azam FC v Buhare FC",
+   "channels": [
+    "azam-1"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Azam FC",
+   "away": "Buhare FC"
   },
   {
    "start": "2026-12-26T17:00:00.000Z",
@@ -666,6 +674,20 @@
    "via": "SuperSport guide",
    "home": "Kilmarnock",
    "away": "Rangers"
+  },
+  {
+   "start": "2026-12-26T18:00:00.000Z",
+   "end": "2026-12-26T20:00:00.000Z",
+   "sport": "volleyball",
+   "comp": "",
+   "detail": "Genesis M v Nyika Vc M",
+   "channels": [
+    "azam-5"
+   ],
+   "status": "L",
+   "via": "Azam TV Max guide",
+   "home": "Genesis M",
+   "away": "Nyika Vc M"
   },
   {
    "start": "2026-12-26T19:50:00.000Z",
@@ -1117,14 +1139,14 @@
    "end": "2026-12-27T19:06:00.000Z",
    "sport": "rugby",
    "comp": "Top14",
-   "detail": "Toulouse vs Toulon",
+   "detail": "Racing 92 vs Stade Francais",
    "channels": [
     "ss-tbc"
    ],
    "status": "L",
    "via": "SuperSport guide",
-   "home": "Toulouse",
-   "away": "Toulon"
+   "home": "Racing 92",
+   "away": "Stade Francais"
   },
   {
    "start": "2026-12-27T17:25:00.000Z",
@@ -1447,6 +1469,46 @@
   },
   {
    "start": "2026-12-28T19:00:00.000Z",
+   "end": "2026-12-28T22:31:00.000Z",
+   "sport": "nfl",
+   "comp": "CFB",
+   "detail": "Army @ Virigina Tech",
+   "channels": [
+    "ss-tbc"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Virigina Tech",
+   "away": "Army"
+  },
+  {
+   "start": "2026-12-28T19:00:00.000Z",
+   "end": "2026-12-28T23:00:00.000Z",
+   "sport": "other",
+   "comp": "PDC World Darts Championship",
+   "detail": "Session 2",
+   "channels": [
+    "ss-grandstand"
+   ],
+   "status": "L",
+   "via": "SuperSport guide"
+  },
+  {
+   "start": "2026-12-28T19:00:00.000Z",
+   "end": "2026-12-28T21:47:00.000Z",
+   "sport": "hockey",
+   "comp": "NHL",
+   "detail": "Vegas Golden Knights @ Minnesota Wild",
+   "channels": [
+    "espn"
+   ],
+   "status": "L",
+   "via": "SuperSport guide",
+   "home": "Minnesota Wild",
+   "away": "Vegas Golden Knights"
+  },
+  {
+   "start": "2026-12-28T19:00:00.000Z",
    "end": "2026-12-28T23:00:00.000Z",
    "sport": "other",
    "comp": "World Darts Championship",
@@ -1463,15 +1525,14 @@
    "start": "2026-12-28T23:20:00.000Z",
    "end": "2026-12-29T07:30:00.000Z",
    "sport": "cricket",
-   "comp": "Aus Cricket - Test Series",
+   "comp": "International Cricket · 3rd Test Day 4",
    "detail": "Australia v New Zealand 3rd Test Day 4",
    "channels": [
-    "ss-cricket",
-    "ss-grandstand"
+    "ss-grandstand",
+    "ss-cricket"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
+   "via": "SuperSport guide · SuperSport media schedule",
    "home": "Australia",
    "away": "New Zealand 3rd Test Day 4"
   },
@@ -1503,23 +1564,34 @@
     "s24"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule · Sport 24 guide",
+   "via": "SuperSport guide · SuperSport media schedule · Sport 24 guide",
    "home": "Boston Celtics",
    "away": "Cleveland Cavaliers"
   },
   {
+   "start": "2026-12-29T01:00:00.000Z",
+   "end": "2026-12-29T01:15:00.000Z",
+   "sport": "nfl",
+   "comp": "Monday Night Kickoff",
+   "detail": "Monday Night Kickoff",
+   "channels": [
+    "espn"
+   ],
+   "status": "L",
+   "via": "SuperSport guide"
+  },
+  {
    "start": "2026-12-29T01:15:00.000Z",
-   "duration": 225,
+   "end": "2026-12-29T04:15:00.000Z",
    "sport": "nfl",
    "comp": "NFL",
    "detail": "Giants @ Lions",
    "channels": [
+    "espn",
     "s24"
    ],
    "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight",
+   "via": "SuperSport guide · Sport 24 guide",
    "home": "Lions",
    "away": "Giants"
   },
@@ -1536,24 +1608,22 @@
     "bein-english-1"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule · beIN SPORTS guide",
+   "via": "SuperSport guide · SuperSport media schedule · beIN SPORTS guide",
    "home": "Denver Nuggets",
    "away": "Minnesota Timberwolves"
   },
   {
-   "start": "2026-12-29T07:30:00.000Z",
-   "end": "2026-12-29T07:50:00.000Z",
+   "start": "2026-12-29T07:50:00.000Z",
+   "end": "2026-12-29T15:40:00.000Z",
    "sport": "cricket",
-   "comp": "SA Cricket - Test Series Build Up",
+   "comp": "International Cricket · 2nd Test Day 4",
    "detail": "South Africa v England 2nd Test Day 4",
    "channels": [
-    "ss-cricket",
-    "ss-grandstand"
+    "ss-grandstand",
+    "ss-cricket"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
+   "via": "SuperSport guide · SuperSport media schedule",
    "home": "South Africa",
    "away": "England 2nd Test Day 4"
   },
@@ -1572,6 +1642,18 @@
    "via": "SuperSport media schedule · Sport 24 guide",
    "home": "Hobart Hurricanes",
    "away": "Melbourne Stars"
+  },
+  {
+   "start": "2026-12-29T12:30:00.000Z",
+   "end": "2026-12-29T14:00:00.000Z",
+   "sport": "cycling",
+   "comp": "Cyclo-Cross WC W Elite Besançon",
+   "detail": "Cyclo-Cross WC 26/27 W Elite Besançon",
+   "channels": [
+    "ss-action"
+   ],
+   "status": "L",
+   "via": "SuperSport guide"
   },
   {
    "start": "2026-12-29T12:30:00.000Z",
@@ -1603,30 +1685,30 @@
    "start": "2026-12-29T15:40:00.000Z",
    "end": "2026-12-29T20:00:00.000Z",
    "sport": "cricket",
-   "comp": "SA Women's Cricket - T20 International · 2nd T20",
+   "comp": "International Cricket · 2nd T20",
    "detail": "South Africa v India",
    "channels": [
-    "ss-cricket",
-    "ss-grandstand"
+    "ss-grandstand",
+    "ss-cricket"
    ],
    "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
+   "via": "SuperSport guide · SuperSport media schedule",
    "home": "South Africa",
    "away": "India"
   },
   {
-   "start": "2026-12-29T17:50:00.000Z",
-   "end": "2026-12-29T20:05:00.000Z",
+   "start": "2026-12-29T17:52:00.000Z",
+   "end": "2026-12-29T19:55:00.000Z",
    "sport": "football",
-   "comp": "English League - Championship",
-   "detail": "Wrexham v Blackburn Rovers",
+   "comp": "EFL",
+   "detail": "Wrexham vs Blackburn Rovers",
    "channels": [
+    "espn",
     "bein-5",
     "bein-english-2"
    ],
    "status": "L",
-   "via": "beIN SPORTS guide",
+   "via": "SuperSport guide · beIN SPORTS guide",
    "home": "Wrexham",
    "away": "Blackburn Rovers"
   },
@@ -2164,34 +2246,68 @@
    "note": "At sea"
   },
   {
-   "start": "2027-01-01T05:00:00.000Z",
-   "duration": 195,
+   "start": "2027-01-01T04:55:00.000Z",
+   "end": "2027-01-01T08:10:00.000Z",
    "sport": "cricket",
-   "comp": "Big Bash League",
+   "comp": "Aus Cricket - Big Bash Twenty20",
    "detail": "Melbourne Renegades v Sydney Sixers",
    "channels": [
+    "ss-cricket",
+    "ss-grandstand",
     "s24"
    ],
    "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
+   "src": "guide:supersport",
+   "via": "SuperSport media schedule · Sport 24 guide",
    "home": "Melbourne Renegades",
    "away": "Sydney Sixers"
   },
   {
-   "start": "2027-01-01T08:15:00.000Z",
-   "duration": 195,
+   "start": "2027-01-01T08:10:00.000Z",
+   "end": "2027-01-01T12:00:00.000Z",
    "sport": "cricket",
-   "comp": "Big Bash League",
+   "comp": "Aus Cricket - Big Bash Twenty20",
    "detail": "Brisbane Heat v Hobart Hurricanes",
    "channels": [
+    "ss-cricket",
+    "ss-grandstand",
     "s24"
    ],
    "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
+   "src": "guide:supersport",
+   "via": "SuperSport media schedule · Sport 24 guide",
    "home": "Brisbane Heat",
    "away": "Hobart Hurricanes"
+  },
+  {
+   "start": "2027-01-01T12:30:00.000Z",
+   "end": "2027-01-01T16:30:00.000Z",
+   "sport": "other",
+   "comp": "World Darts Championship",
+   "detail": "Quarter-final 1",
+   "channels": [
+    "ss-extra-1",
+    "ss-grandstand"
+   ],
+   "status": "L",
+   "src": "guide:supersport",
+   "via": "SuperSport media schedule"
+  },
+  {
+   "start": "2027-01-01T14:55:00.000Z",
+   "end": "2027-01-01T17:00:00.000Z",
+   "sport": "football",
+   "comp": "SkyBet English Football League Championship",
+   "detail": "Wrexham v Bolton Wanderers",
+   "channels": [
+    "ss-kickoff",
+    "ss-maximo-1"
+   ],
+   "status": "L",
+   "src": "guide:supersport",
+   "via": "SuperSport media schedule",
+   "home": "Wrexham",
+   "away": "Bolton Wanderers"
   },
   {
    "start": "2027-01-01T16:30:00.000Z",
@@ -2207,6 +2323,36 @@
    "note": "In flight · At sea",
    "home": "Al Nassr",
    "away": "Al Hilal"
+  },
+  {
+   "start": "2027-01-01T17:25:00.000Z",
+   "end": "2027-01-01T19:30:00.000Z",
+   "sport": "football",
+   "comp": "SkyBet English Football League Championship",
+   "detail": "Burnley v Sheffield United",
+   "channels": [
+    "ss-kickoff",
+    "ss-grandstand",
+    "ss-maximo-1"
+   ],
+   "status": "L",
+   "src": "guide:supersport",
+   "via": "SuperSport media schedule",
+   "home": "Burnley",
+   "away": "Sheffield United"
+  },
+  {
+   "start": "2027-01-01T19:00:00.000Z",
+   "end": "2027-01-01T23:00:00.000Z",
+   "sport": "other",
+   "comp": "World Darts Championship",
+   "detail": "Quarter-final 2",
+   "channels": [
+    "ss-extra-1"
+   ],
+   "status": "L",
+   "src": "guide:supersport",
+   "via": "SuperSport media schedule"
   },
   {
    "start": "2027-01-01T19:00:00.000Z",
@@ -2225,18 +2371,38 @@
   },
   {
    "start": "2027-01-01T19:30:00.000Z",
-   "duration": 180,
+   "end": "2027-01-01T19:50:00.000Z",
    "sport": "football",
-   "comp": "Premier League",
-   "detail": "Leeds v Everton",
+   "comp": "Premier League Build Up",
+   "detail": "Leeds United v Everton",
    "channels": [
+    "ss-premier-league",
+    "ss-grandstand",
+    "ss-maximo-1",
+    "ss-maximo-2",
+    "ss-swahili",
     "s24"
    ],
    "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "Leeds",
+   "src": "guide:supersport",
+   "via": "SuperSport media schedule · Sport 24 guide",
+   "home": "Leeds United",
    "away": "Everton"
+  },
+  {
+   "start": "2027-01-01T19:40:00.000Z",
+   "end": "2027-01-01T21:45:00.000Z",
+   "sport": "rugby",
+   "comp": "Gallagher Premiership Rugby",
+   "detail": "Gloucester Rugby v Bristol Bears",
+   "channels": [
+    "ss-rugby"
+   ],
+   "status": "L",
+   "src": "guide:supersport",
+   "via": "SuperSport media schedule",
+   "home": "Gloucester Rugby",
+   "away": "Bristol Bears"
   },
   {
    "start": "2027-01-01T23:00:00.000Z",
@@ -2517,6 +2683,77 @@
    "note": "In flight",
    "home": "Denver Nuggets",
    "away": "Detroit Pistons"
+  },
+  {
+   "start": "2027-01-04T00:30:00.000Z",
+   "duration": 900,
+   "sport": "tennis",
+   "comp": "United Cup",
+   "detail": "Day 4",
+   "channels": [
+    "s24-extra"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "At sea"
+  },
+  {
+   "start": "2027-01-04T01:20:00.000Z",
+   "duration": 220,
+   "sport": "nfl",
+   "comp": "NFL",
+   "detail": "Broncos @ Patriots",
+   "channels": [
+    "s24"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "In flight",
+   "home": "Patriots",
+   "away": "Broncos"
+  },
+  {
+   "start": "2027-01-04T07:05:00.000Z",
+   "duration": 195,
+   "sport": "cricket",
+   "comp": "Big Bash League",
+   "detail": "Melbourne Stars v Melbourne Renegades",
+   "channels": [
+    "s24"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea",
+   "home": "Melbourne Stars",
+   "away": "Melbourne Renegades"
+  },
+  {
+   "start": "2027-01-04T10:15:00.000Z",
+   "duration": 195,
+   "sport": "cricket",
+   "comp": "Big Bash League",
+   "detail": "Perth Scorchers v Brisbane Heat",
+   "channels": [
+    "s24"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "In flight · At sea",
+   "home": "Perth Scorchers",
+   "away": "Brisbane Heat"
+  },
+  {
+   "start": "2027-01-04T23:00:00.000Z",
+   "duration": 810,
+   "sport": "tennis",
+   "comp": "United Cup",
+   "detail": "Day 5",
+   "channels": [
+    "s24"
+   ],
+   "status": "L",
+   "via": "Sport 24 guide",
+   "note": "At sea"
   }
  ],
  "overrides": [],
@@ -5972,7 +6209,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-25T18:47:39.367Z",
+   "checked": "2026-12-26T01:15:42.379Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -6000,7 +6237,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-25T18:47:39.993Z",
+   "checked": "2026-12-26T01:15:42.786Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -6021,7 +6258,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-25T18:47:40.619Z",
+   "checked": "2026-12-26T01:15:43.171Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
