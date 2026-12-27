@@ -2165,7 +2165,7 @@
   "rugby:union-bordeaux-b-gles": 1796833342514,
   "comp:junior-women-s-incoming-friendly": 1796833342910,
   "comp:uefa-el": 1796833345378,
-  "comp:world-darts-championship": 1797724375538,
+  "comp:world-darts-championship": 1798350401979,
   "comp:xaba-boxing-promotions-build-up": 1796833348185,
   "football:al-qadisiyah": 1797530195980,
   "football:pamba-jiji": 1797042835485,
@@ -2234,7 +2234,12 @@
   "nfl:virigina-tech": 1798279198011,
   "comp:cyclo-cross-wc-w-elite-besancon": 1798279198217,
   "nfl:cicinnati-bengals": 1798306861230,
-  "comp:cyclo-cross-wc-m-elite-gavere": 1798321841435
+  "comp:cyclo-cross-wc-m-elite-gavere": 1798321841435,
+  "volleyball:simiyu": 1798350400819,
+  "volleyball:mara-w": 1798350401005,
+  "football:bweri-fc": 1798350401149,
+  "football:mombasa-utd": 1798350401351,
+  "football:al-wasal": 1798350401567
  },
  "block": [
   "cricket:melbourne",
