@@ -1855,6 +1855,51 @@
    "file": "auto/cricket-central-stags.png",
    "source": "https://en.wikipedia.org/wiki/Central_Districts_cricket_team",
    "image": "Central_Stags_logo_transparent.png"
+  },
+  {
+   "key": "nfl:east-carolina",
+   "id": "auto-nfl-east-carolina",
+   "name": "East Carolina",
+   "sport": "nfl",
+   "aliases": [
+    "east-carolina"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-east-carolina.png",
+   "source": "https://en.wikipedia.org/wiki/2026_East_Carolina_Pirates_football_team",
+   "image": "East_Carolina_Pirates_wordmark.svg"
+  },
+  {
+   "key": "cricket:otago-sparks",
+   "id": "auto-cricket-otago-sparks",
+   "name": "Otago Sparks",
+   "sport": "cricket",
+   "aliases": [
+    "otago-sparks"
+   ],
+   "comps": [
+    "NZ Cricket - Women's Super Smash"
+   ],
+   "file": "auto/cricket-otago-sparks.png",
+   "source": "https://en.wikipedia.org/wiki/Otago_Sparks",
+   "image": "Otago_Sparks_logo.png"
+  },
+  {
+   "key": "cricket:wellington-firebirds",
+   "id": "auto-cricket-wellington-firebirds",
+   "name": "Wellington Firebirds",
+   "sport": "cricket",
+   "aliases": [
+    "wellington-firebirds"
+   ],
+   "comps": [
+    "NZ Cricket - Super Smash"
+   ],
+   "file": "auto/cricket-wellington-firebirds.png",
+   "source": "https://en.wikipedia.org/wiki/Wellington_cricket_team",
+   "image": "Wellington_Firebirds_logo.png"
   }
  ],
  "comps": [
@@ -2239,7 +2284,9 @@
   "volleyball:mara-w": 1798350401005,
   "football:bweri-fc": 1798350401149,
   "football:mombasa-utd": 1798350401351,
-  "football:al-wasal": 1798350401567
+  "football:al-wasal": 1798350401567,
+  "cricket:wellington-blaze": 1798377511508,
+  "cricket:otago-volts": 1798377513243
  },
  "block": [
   "cricket:melbourne",

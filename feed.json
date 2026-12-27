@@ -6,76 +6,76 @@
   "notes": "This notice can now be closed"
  },
  "name": "African Sports Broadcast Hub – live feed",
- "updated": "2026-12-27T05:50:12.504Z",
+ "updated": "2026-12-27T13:21:56.004Z",
  "notes": "Built automatically from the broadcasters' live TV guides several times a day (only live sport, next 10 days). Hand-entered announcements live in manual.json. Calendar files: calendar.ics (all) and calendars/<sport>.ics.",
  "sources": {
   "supersport": {
    "ok": true,
-   "count": 75,
-   "at": "2026-12-27T05:46:43.943Z"
+   "count": 70,
+   "at": "2026-12-27T13:18:36.215Z"
   },
   "bein": {
    "ok": true,
    "count": 63,
-   "at": "2026-12-27T05:46:46.479Z"
+   "at": "2026-12-27T13:18:38.726Z"
   },
   "nws": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-27T05:46:49.026Z"
+   "at": "2026-12-27T13:18:41.690Z"
   },
   "azam": {
    "ok": true,
-   "count": 11,
-   "at": "2026-12-27T05:47:02.280Z"
+   "count": 10,
+   "at": "2026-12-27T13:18:52.702Z"
   },
   "startimes": {
    "ok": true,
-   "count": 178,
-   "at": "2026-12-27T05:48:27.504Z"
+   "count": 165,
+   "at": "2026-12-27T13:20:20.422Z"
   },
   "canalplus": {
    "ok": false,
    "error": "CANAL+ blocks automated visits from cloud servers (\"Unexpected Request\") - CANAL+ channels come from broadcaster announcements (manual.json) and the rights list",
    "kept": 0,
-   "at": "2026-12-27T05:48:41.241Z"
+   "at": "2026-12-27T13:20:34.125Z"
   },
   "zap": {
    "ok": false,
    "error": "guide server only answers inside Angola (fetch failed)",
    "kept": 0,
-   "at": "2026-12-27T05:48:41.335Z"
+   "at": "2026-12-27T13:20:34.231Z"
   },
   "azamtv": {
    "ok": false,
    "error": "azamtv.com lists 18 channels but no Azam Sports channel (sports there = ESPN / ESPN 2 only) – the Azam TV Max guide covers Azam Sports",
    "kept": 0,
-   "at": "2026-12-27T05:48:47.577Z"
+   "at": "2026-12-27T13:20:41.373Z"
   },
   "mlbApple": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-27T05:48:47.792Z"
+   "at": "2026-12-27T13:20:41.614Z"
   },
   "sport24": {
    "ok": true,
-   "count": 72,
-   "at": "2026-12-27T05:49:23.764Z"
+   "count": 70,
+   "at": "2026-12-27T13:21:07.413Z"
   },
   "nbaIntl": {
    "ok": true,
    "count": 14,
-   "at": "2026-12-27T05:49:25.696Z"
+   "at": "2026-12-27T13:21:08.816Z"
   },
   "livesoccertv": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-27T05:49:26.066Z"
+   "at": "2026-12-27T13:21:09.144Z"
   },
   "ssMedia": {
    "ok": true,
    "count": 139,
-   "at": "2026-12-27T05:50:10.328Z"
+   "at": "2026-12-27T13:21:53.353Z"
   }
  },
  "assignments": [
@@ -148,108 +148,6 @@
   }
  ],
  "events": [
-  {
-   "start": "2026-12-27T03:00:00.000Z",
-   "duration": 180,
-   "sport": "hockey",
-   "comp": "NHL",
-   "detail": "Vegas Golden Knights @ San Jose Sharks",
-   "channels": [
-    "s24"
-   ],
-   "status": "L",
-   "via": "Sport 24 guide",
-   "note": "In flight · At sea",
-   "home": "San Jose Sharks",
-   "away": "Vegas Golden Knights"
-  },
-  {
-   "start": "2026-12-27T03:10:00.000Z",
-   "end": "2026-12-27T07:15:00.000Z",
-   "sport": "cricket",
-   "comp": "Super Smash",
-   "detail": "AA v NB",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "AA",
-   "away": "NB"
-  },
-  {
-   "start": "2026-12-27T03:10:00.000Z",
-   "end": "2026-12-27T07:15:00.000Z",
-   "sport": "cricket",
-   "comp": "NZ Cricket - Super Smash",
-   "detail": "Auckland Aces v Northern Brave Men",
-   "channels": [
-    "ss-extra-1"
-   ],
-   "status": "L",
-   "src": "guide:supersport",
-   "via": "SuperSport media schedule",
-   "home": "Auckland Aces",
-   "away": "Northern Brave Men"
-  },
-  {
-   "start": "2026-12-27T05:24:00.000Z",
-   "end": "2026-12-27T07:31:00.000Z",
-   "sport": "rugby",
-   "comp": "Japan Rugby League One",
-   "detail": "Sagamihara Dynaboars vs Brave Lup",
-   "channels": [
-    "espn"
-   ],
-   "status": "L",
-   "via": "SuperSport guide",
-   "home": "Sagamihara Dynaboars",
-   "away": "Brave Lup"
-  },
-  {
-   "start": "2026-12-27T07:50:00.000Z",
-   "end": "2026-12-27T16:00:00.000Z",
-   "sport": "cricket",
-   "comp": "International Cricket · 2nd Test Day 2",
-   "detail": "South Africa v England 2nd Test Day 2",
-   "channels": [
-    "ss-grandstand",
-    "ss-cricket"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule",
-   "home": "South Africa",
-   "away": "England 2nd Test Day 2"
-  },
-  {
-   "start": "2026-12-27T08:10:00.000Z",
-   "end": "2026-12-27T12:20:00.000Z",
-   "sport": "cricket",
-   "comp": "Big Bash League",
-   "detail": "Sydney Thunder v Melbourne Renegades",
-   "channels": [
-    "ss-extra-1",
-    "s24"
-   ],
-   "status": "L",
-   "via": "SuperSport guide · SuperSport media schedule · Sport 24 guide",
-   "home": "Sydney Thunder",
-   "away": "Melbourne Renegades"
-  },
-  {
-   "start": "2026-12-27T09:00:00.000Z",
-   "end": "2026-12-27T11:00:00.000Z",
-   "sport": "football",
-   "comp": "Football",
-   "detail": "Zamalek SC v Young Africans",
-   "channels": [
-    "azam-1"
-   ],
-   "status": "L",
-   "via": "Azam TV Max guide",
-   "home": "Zamalek SC",
-   "away": "Young Africans"
-  },
   {
    "start": "2026-12-27T10:00:00.000Z",
    "end": "2026-12-27T12:00:00.000Z",
@@ -662,8 +560,8 @@
    "comp": "NFL- National Football League",
    "detail": "Cleveland Browns at Baltimore Ravens",
    "channels": [
-    "bein-english-2",
-    "bein-8"
+    "bein-8",
+    "bein-english-2"
    ],
    "status": "L",
    "via": "beIN SPORTS guide"
@@ -767,8 +665,8 @@
    "comp": "NFL- National Football League",
    "detail": "San Francisco 49ers at Kansas City Chiefs",
    "channels": [
-    "bein-8",
-    "bein-english-2"
+    "bein-english-2",
+    "bein-8"
    ],
    "status": "L",
    "via": "beIN SPORTS guide"
@@ -794,8 +692,8 @@
    "comp": "NBA",
    "detail": "Charlotte Hornets v Miami Heat",
    "channels": [
-    "bein-1",
     "bein-english-1",
+    "bein-1",
     "s24-extra",
     "s24",
     "cp-tbc"
@@ -1171,8 +1069,8 @@
    "detail": "Wrexham vs Blackburn Rovers",
    "channels": [
     "espn",
-    "bein-5",
-    "bein-english-2"
+    "bein-english-2",
+    "bein-5"
    ],
    "status": "L",
    "via": "SuperSport guide · beIN SPORTS guide",
@@ -1251,9 +1149,9 @@
    "channels": [
     "ss-football-plus",
     "ss-maximo-1",
-    "bein-1",
-    "bein-english-1",
     "bein-4k",
+    "bein-english-1",
+    "bein-1",
     "s24"
    ],
    "status": "L",
@@ -1269,8 +1167,8 @@
    "detail": "Southampton vs West Ham United",
    "channels": [
     "espn",
-    "bein-english-2",
-    "bein-5"
+    "bein-5",
+    "bein-english-2"
    ],
    "status": "L",
    "via": "SuperSport guide · beIN SPORTS guide",
@@ -1327,8 +1225,8 @@
    "channels": [
     "ss-action",
     "ss-maximo-1",
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24",
     "cp-tbc"
    ],
@@ -1688,8 +1586,8 @@
    "comp": "NBA",
    "detail": "Philadelphia 76ers v Phoenix Suns",
    "channels": [
-    "bein-1",
     "bein-english-1",
+    "bein-1",
     "s24-extra"
    ],
    "status": "L",
@@ -1882,8 +1780,8 @@
    "comp": "English League - League Two",
    "detail": "Accrington Stanley v Shrewsbury Town",
    "channels": [
-    "bein-2",
-    "bein-english-2"
+    "bein-english-2",
+    "bein-2"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
@@ -1899,8 +1797,8 @@
    "channels": [
     "ss-kickoff",
     "ss-maximo-1",
-    "bein-english-1",
-    "bein-1"
+    "bein-1",
+    "bein-english-1"
    ],
    "status": "L",
    "src": "guide:supersport",
@@ -1933,8 +1831,8 @@
     "ss-kickoff",
     "ss-grandstand",
     "ss-maximo-1",
-    "bein-english-2",
-    "bein-2"
+    "bein-2",
+    "bein-english-2"
    ],
    "status": "L",
    "src": "guide:supersport",
@@ -1982,8 +1880,8 @@
     "ss-maximo-1",
     "ss-maximo-2",
     "ss-swahili",
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -2164,9 +2062,9 @@
     "ss-maximo-1",
     "ss-maximo-2",
     "ss-swahili",
-    "bein-english-1",
-    "bein-1",
     "bein-4k",
+    "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -2423,8 +2321,8 @@
     "ss-maximo-1",
     "ss-maximo-2",
     "ss-swahili",
-    "bein-english-1",
     "bein-1",
+    "bein-english-1",
     "s24"
    ],
    "status": "L",
@@ -2606,6 +2504,20 @@
    "start": "2027-01-02T19:50:00.000Z",
    "end": "2027-01-02T20:59:59.000Z",
    "sport": "football",
+   "comp": "Ligue 1",
+   "detail": "Lorient v Auxerre",
+   "channels": [
+    "bein-2"
+   ],
+   "status": "L",
+   "via": "beIN SPORTS guide",
+   "home": "Lorient",
+   "away": "Auxerre"
+  },
+  {
+   "start": "2027-01-02T19:50:00.000Z",
+   "end": "2027-01-02T20:59:59.000Z",
+   "sport": "football",
    "comp": "LaLiga 2",
    "detail": "Granada v Almeria",
    "channels": [
@@ -2615,20 +2527,6 @@
    "via": "beIN SPORTS guide",
    "home": "Granada",
    "away": "Almeria"
-  },
-  {
-   "start": "2027-01-02T19:50:00.000Z",
-   "end": "2027-01-02T20:59:59.000Z",
-   "sport": "football",
-   "comp": "Ligue 1",
-   "detail": "Toulouse v Angers",
-   "channels": [
-    "bein-5"
-   ],
-   "status": "L",
-   "via": "beIN SPORTS guide",
-   "home": "Toulouse",
-   "away": "Angers"
   },
   {
    "start": "2027-01-02T19:50:00.000Z",
@@ -2649,14 +2547,14 @@
    "end": "2027-01-02T20:59:59.000Z",
    "sport": "football",
    "comp": "Ligue 1",
-   "detail": "Lorient v Auxerre",
+   "detail": "Toulouse v Angers",
    "channels": [
-    "bein-2"
+    "bein-5"
    ],
    "status": "L",
    "via": "beIN SPORTS guide",
-   "home": "Lorient",
-   "away": "Auxerre"
+   "home": "Toulouse",
+   "away": "Angers"
   },
   {
    "start": "2027-01-02T19:55:00.000Z",
@@ -6460,6 +6358,54 @@
    "source": "https://en.wikipedia.org/wiki/Central_Districts_cricket_team",
    "image": "Central_Stags_logo_transparent.png",
    "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-central-stags.png"
+  },
+  {
+   "key": "nfl:east-carolina",
+   "id": "auto-nfl-east-carolina",
+   "name": "East Carolina",
+   "sport": "nfl",
+   "aliases": [
+    "east-carolina"
+   ],
+   "comps": [
+    "College Football"
+   ],
+   "file": "auto/nfl-east-carolina.png",
+   "source": "https://en.wikipedia.org/wiki/2026_East_Carolina_Pirates_football_team",
+   "image": "East_Carolina_Pirates_wordmark.svg",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/nfl-east-carolina.png"
+  },
+  {
+   "key": "cricket:otago-sparks",
+   "id": "auto-cricket-otago-sparks",
+   "name": "Otago Sparks",
+   "sport": "cricket",
+   "aliases": [
+    "otago-sparks"
+   ],
+   "comps": [
+    "NZ Cricket - Women's Super Smash"
+   ],
+   "file": "auto/cricket-otago-sparks.png",
+   "source": "https://en.wikipedia.org/wiki/Otago_Sparks",
+   "image": "Otago_Sparks_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-otago-sparks.png"
+  },
+  {
+   "key": "cricket:wellington-firebirds",
+   "id": "auto-cricket-wellington-firebirds",
+   "name": "Wellington Firebirds",
+   "sport": "cricket",
+   "aliases": [
+    "wellington-firebirds"
+   ],
+   "comps": [
+    "NZ Cricket - Super Smash"
+   ],
+   "file": "auto/cricket-wellington-firebirds.png",
+   "source": "https://en.wikipedia.org/wiki/Wellington_cricket_team",
+   "image": "Wellington_Firebirds_logo.png",
+   "logo": "https://raw.githubusercontent.com/Kigakhemet98/asbh-feed/main/logos/auto/cricket-wellington-firebirds.png"
   }
  ],
  "rules": {
@@ -6506,7 +6452,7 @@
  "rightsWatch": {
   "mlb": {
    "ok": true,
-   "checked": "2026-12-27T05:50:11.444Z",
+   "checked": "2026-12-27T13:21:54.927Z",
    "url": "https://www.mlb.com/postseason/international-broadcasters",
    "rows": [
     {
@@ -6534,7 +6480,7 @@
   },
   "afc": {
    "ok": true,
-   "checked": "2026-12-27T05:50:12.073Z",
+   "checked": "2026-12-27T13:21:55.651Z",
    "url": "https://www.the-afc.com/en/more/content/2903007.html",
    "rows": [
     {
@@ -6555,7 +6501,7 @@
   },
   "afc-asian-cup": {
    "ok": true,
-   "checked": "2026-12-27T05:50:12.504Z",
+   "checked": "2026-12-27T13:21:56.004Z",
    "url": "https://www.the-afc.com/en/national/afc_asian_cup/afc_asian_cup_-_where_to_watch.html",
    "rows": []
   }
