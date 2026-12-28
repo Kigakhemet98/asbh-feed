@@ -1945,6 +1945,36 @@
    "file": "auto/basketball-east-carolina.png",
    "source": "https://en.wikipedia.org/wiki/East_Carolina_Pirates_men's_basketball",
    "image": "East_Carolina_Pirates_wordmark.svg"
+  },
+  {
+   "key": "football:havre-ac",
+   "id": "auto-football-havre-ac",
+   "name": "Havre AC",
+   "sport": "football",
+   "aliases": [
+    "havre-ac"
+   ],
+   "comps": [
+    "Ligue 1"
+   ],
+   "file": "auto/football-havre-ac.png",
+   "source": "https://en.wikipedia.org/wiki/Le_Havre_AC",
+   "image": "Le_Havre_AC_logo.svg"
+  },
+  {
+   "key": "football:oviedo",
+   "id": "auto-football-oviedo",
+   "name": "Oviedo",
+   "sport": "football",
+   "aliases": [
+    "oviedo"
+   ],
+   "comps": [
+    "LaLiga 2"
+   ],
+   "file": "auto/football-oviedo.png",
+   "source": "https://en.wikipedia.org/wiki/Real_Oviedo",
+   "image": "Real_Oviedo_logo.svg"
   }
  ],
  "comps": [
@@ -2342,7 +2372,8 @@
   "cricket:otago-volts": 1798377513243,
   "cricket:england-3rd-test-day-1": 1798457469876,
   "comp:senegalese-wrestling": 1798457470689,
-  "comp:ski-jumping": 1798457470952
+  "comp:ski-jumping": 1798457470952,
+  "football:deprotivo-la-coruna": 1798496964390
  },
  "block": [
   "cricket:melbourne",
