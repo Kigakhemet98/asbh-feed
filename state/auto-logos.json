@@ -1900,6 +1900,51 @@
    "file": "auto/cricket-wellington-firebirds.png",
    "source": "https://en.wikipedia.org/wiki/Wellington_cricket_team",
    "image": "Wellington_Firebirds_logo.png"
+  },
+  {
+   "key": "football:cosmopolitan-fc",
+   "id": "auto-football-cosmopolitan-fc",
+   "name": "Cosmopolitan FC",
+   "sport": "football",
+   "aliases": [
+    "cosmopolitan-fc"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-cosmopolitan-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Cosmopolitan_Soccer_League",
+   "image": "Cosmopolitan_Soccer_League_Logo.png"
+  },
+  {
+   "key": "basketball:georgia-tech",
+   "id": "auto-basketball-georgia-tech",
+   "name": "Georgia Tech",
+   "sport": "basketball",
+   "aliases": [
+    "georgia-tech"
+   ],
+   "comps": [
+    "NCAA Basketball"
+   ],
+   "file": "auto/basketball-georgia-tech.png",
+   "source": "https://en.wikipedia.org/wiki/Georgia_Tech_Yellow_Jackets_men's_basketball",
+   "image": "Tech2026logo.png"
+  },
+  {
+   "key": "basketball:east-carolina",
+   "id": "auto-basketball-east-carolina",
+   "name": "East Carolina",
+   "sport": "basketball",
+   "aliases": [
+    "east-carolina"
+   ],
+   "comps": [
+    "NCAA Basketball"
+   ],
+   "file": "auto/basketball-east-carolina.png",
+   "source": "https://en.wikipedia.org/wiki/East_Carolina_Pirates_men's_basketball",
+   "image": "East_Carolina_Pirates_wordmark.svg"
   }
  ],
  "comps": [
@@ -2166,6 +2211,14 @@
    "file": "auto/comp-skybet-english-football-league-championship.png",
    "source": "https://en.wikipedia.org/wiki/EFL_Championship",
    "image": "EFL_Championship_Logo.svg"
+  },
+  {
+   "key": "comp:ind-cricket-odi-series",
+   "comp": "^IND Cricket - ODI Series$",
+   "name": "IND Cricket - ODI Series",
+   "file": "auto/comp-ind-cricket-odi-series.png",
+   "source": "https://en.wikipedia.org/wiki/International_cricket",
+   "image": "ICC_logo_(2026).svg"
   }
  ],
  "misses": {
@@ -2233,11 +2286,11 @@
   "football:riviera-fc": 1797348386255,
   "football:reipertswiller": 1797348386449,
   "football:deportivo-la-corogne": 1797348386697,
-  "football:al-fahya": 1797449278104,
+  "football:al-fahya": 1798457467039,
   "volleyball:tourcoing": 1797449278430,
   "football:aps-bomet-fc": 1797530193122,
   "football:ud-leira": 1797530193306,
-  "football:nairobi-utd": 1797623176600,
+  "football:nairobi-utd": 1798457468045,
   "football:cr-belouidad": 1797671684931,
   "football:asko-kara": 1797724373226,
   "cricket:england-1st-test-day-4": 1797724374494,
@@ -2286,7 +2339,10 @@
   "football:mombasa-utd": 1798350401351,
   "football:al-wasal": 1798350401567,
   "cricket:wellington-blaze": 1798377511508,
-  "cricket:otago-volts": 1798377513243
+  "cricket:otago-volts": 1798377513243,
+  "cricket:england-3rd-test-day-1": 1798457469876,
+  "comp:senegalese-wrestling": 1798457470689,
+  "comp:ski-jumping": 1798457470952
  },
  "block": [
   "cricket:melbourne",
