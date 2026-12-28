@@ -8,45 +8,11 @@ X-WR-TIMEZONE:Africa/Nairobi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:9974a80d89f21ab88c38@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261227T160000Z
-DTEND:20261227T180000Z
-SUMMARY:Al Nassr v Al Wasal · Football
-DESCRIPTION:Football\nLIVE on: Azam Sports 2 HD (Azam TV 112)\nSource: Aza
- 
- m TV Max guide
-LOCATION:Azam Sports 2 HD (Azam TV 112)
-CATEGORIES:football
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Al Nassr v Al Wasal starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b0a3bb780a0ada24f989@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261227T160000Z
-DTEND:20261227T180000Z
-SUMMARY:Morocco v Egypt · Football
-DESCRIPTION:Football\nLIVE on: Azam Sports 5 HD (Azam TV 115)\nSource: Aza
- 
- m TV Max guide
-LOCATION:Azam Sports 5 HD (Azam TV 115)
-CATEGORIES:football
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morocco v Egypt starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fda72c1643e3b65f91c4@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261227T160000Z
-DTEND:20261227T180000Z
-SUMMARY:Azam FC v Buhare FC · Football
+UID:ccbcb33646bbb23773e6@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261228T090000Z
+DTEND:20261228T110000Z
+SUMMARY:Young Africans v Bweri FC · Football
 DESCRIPTION:Football\nLIVE on: Azam Sports 1 HD (Azam TV 111)\nSource: Aza
  
  m TV Max guide
@@ -54,93 +20,132 @@ LOCATION:Azam Sports 1 HD (Azam TV 111)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Azam FC v Buhare FC starts in 10 minutes
+DESCRIPTION:Young Africans v Bweri FC starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7e614329066428e8cd2c@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261227T160000Z
-DTEND:20261227T180000Z
-SUMMARY:Al Nassr v Al Wasl · AFC Champions League
-DESCRIPTION:AFC Champions League\nLIVE on: Sport 24 Extra (In flight · At
+UID:d6f7bcad677af395939d@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261228T100000Z
+DTEND:20261228T120000Z
+SUMMARY:Bayern Munich v Werder Bremen · Football
+DESCRIPTION:Football\nLIVE on: Azam Sports 2 HD (Azam TV 112)\nSource: Aza
  
-  sea)\nSource: Sport 24 guide
-LOCATION:Sport 24 Extra (In flight · At sea)
+ m TV Max guide
+LOCATION:Azam Sports 2 HD (Azam TV 112)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Al Nassr v Al Wasl starts in 10 minutes
+DESCRIPTION:Bayern Munich v Werder Bremen starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ca43b663bca3385a14cd@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261227T162000Z
-DTEND:20261227T183000Z
-SUMMARY:Manchester United v Nottingham Forest · Premier League
-DESCRIPTION:Premier League\nLIVE on: SuperSport Swahili (DStv 216)\, Super
+UID:3a23131bf5acbf78effc@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261228T120000Z
+DTEND:20261228T140000Z
+SUMMARY:Al Fahya v Al Nassr · Football
+DESCRIPTION:Football\nLIVE on: Azam Sports 2 HD (Azam TV 112)\nSource: Aza
  
- Sport Premier League (DStv 223 · 203)\, SuperSport KickOff (DStv 227 
- · 
- 207)\, SuperSport Máximo 1 (DStv 241 · Angola/Moz 601)\, SuperSpo
- rt Má
- ximo 2 (DStv 242 · Angola/Moz 602)\, Sport 24 (In flight · At 
- sea)\nSou
- rce: SuperSport guide · SuperSport media schedule · Sport 2
- 4 guide
-LOCATION:SuperSport Swahili (DStv 216) · SuperSport Premier League (DStv 
- 
- 223 · 203) · SuperSport KickOff (DStv 227 · 207) · SuperSport Máx
- imo
-  1 (DStv 241 · Angola/Moz 601) · SuperSport Máximo 2 (DStv 242 
- · Ango
- la/Moz 602) · Sport 24 (In flight · At sea)
+ m TV Max guide
+LOCATION:Azam Sports 2 HD (Azam TV 112)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Manchester United v Nottingham Forest starts in 10 minutes
+DESCRIPTION:Al Fahya v Al Nassr starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c143176ace821c3c1536@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261227T185000Z
-DTEND:20261227T210000Z
-SUMMARY:Crystal Palace v Arsenal · Premier League
-DESCRIPTION:Premier League\nLIVE on: SuperSport Swahili (DStv 216)\, Super
+UID:9ba728aa9a38ff0364c5@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261228T130000Z
+DTEND:20261228T150000Z
+SUMMARY:Simba SC v Cosmopolitan FC · Football
+DESCRIPTION:Football\nLIVE on: Azam Sports 1 HD (Azam TV 111)\nSource: Aza
  
- Sport Premier League (DStv 223 · 203)\, SuperSport Máximo 1 (DStv 24
- 1 
- · Angola/Moz 601)\, SuperSport Máximo 2 (DStv 242 · Angola/Moz 60
- 2)\, 
- beIN SPORTS 1 (beIN 1)\, beIN 4K (beIN 14)\, beIN SPORTS English 
- 1 (beIN 
- 21)\, Sport 24 (In flight · At sea)\nSource: SuperSport guide
-  · SuperSp
- ort media schedule · beIN SPORTS guide · Sport 24 guide
-LOCATION:SuperSport Swahili (DStv 216) · SuperSport Premier League (DStv 
- 
- 223 · 203) · SuperSport Máximo 1 (DStv 241 · Angola/Moz 601) · Su
- per
- Sport Máximo 2 (DStv 242 · Angola/Moz 602) · beIN SPORTS 1 (beIN
-  1) ·
-  beIN 4K (beIN 14) · beIN SPORTS English 1 (beIN 21) · Sport 2
- 4 (In fli
- ght · At sea)
+ m TV Max guide
+LOCATION:Azam Sports 1 HD (Azam TV 111)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Crystal Palace v Arsenal starts in 10 minutes
+DESCRIPTION:Simba SC v Cosmopolitan FC starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2e3ca4c6576499ea27af@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261228T140000Z
+DTEND:20261228T160000Z
+SUMMARY:Leverkusen v Frankfurt · Football
+DESCRIPTION:Football\nLIVE on: Azam Sports 2 HD (Azam TV 112)\nSource: Aza
+ 
+ m TV Max guide
+LOCATION:Azam Sports 2 HD (Azam TV 112)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leverkusen v Frankfurt starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:86f876e5796494c78958@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261228T150000Z
+DTEND:20261228T170000Z
+SUMMARY:Gormahia FC v AFC Leopards · Football
+DESCRIPTION:Football\nLIVE on: Azam Sports 3 HD (Azam TV 113)\nSource: Aza
+ 
+ m TV Max guide
+LOCATION:Azam Sports 3 HD (Azam TV 113)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gormahia FC v AFC Leopards starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cb9bd365b7a4aca0c5b1@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261228T170000Z
+DTEND:20261228T190000Z
+SUMMARY:Al Ahli v Al Nassr · Football
+DESCRIPTION:Football\nLIVE on: Azam Sports 2 HD (Azam TV 112)\nSource: Aza
+ 
+ m TV Max guide
+LOCATION:Azam Sports 2 HD (Azam TV 112)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Al Ahli v Al Nassr starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f9793c4617787337398c@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261228T170000Z
+DTEND:20261228T190000Z
+SUMMARY:Nairobi Utd v Ulinzi Stars · Football
+DESCRIPTION:Football\nLIVE on: Azam Sports 3 HD (Azam TV 113)\nSource: Aza
+ 
+ m TV Max guide
+LOCATION:Azam Sports 3 HD (Azam TV 113)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nairobi Utd v Ulinzi Stars starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0cf1983bba6d87698131@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261228T180000Z
 DTEND:20261228T190000Z
 SUMMARY:Monday Night Football · Monday Night Football
@@ -157,7 +162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1e914ca0246166270eb7@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261228T180000Z
 DTEND:20261228T190000Z
 SUMMARY:Ep 821 · Monday Night Football Nigeria
@@ -178,7 +183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e23135f280041ce583cd@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261229T175200Z
 DTEND:20261229T195500Z
 SUMMARY:Wrexham vs Blackburn Rovers · EFL
@@ -199,7 +204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1ca658c7413c2bee439@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261229T192000Z
 DTEND:20261229T213000Z
 SUMMARY:Tottenham Hotspur v Brighton & Hove Albion · Premier League
@@ -231,7 +236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7dd52d34b36571b87c12@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261229T192000Z
 DTEND:20261229T214000Z
 SUMMARY:Hull City v Leeds United · Premier League
@@ -256,7 +261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5bd731341b0e4b898aa4@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261229T200500Z
 DTEND:20261229T221500Z
 SUMMARY:Everton v Manchester City · Premier League
@@ -264,7 +269,7 @@ DESCRIPTION:Premier League\nLIVE on: SuperSport Football Plus (DStv 222 ·
  
   206)\, SuperSport Máximo 1 (DStv 241 · Angola/Moz 601)\, beIN SPORT
  S E
- nglish 1 (beIN 21)\, beIN SPORTS 1 (beIN 1)\, beIN 4K (beIN 14)\, S
+ nglish 1 (beIN 21)\, beIN 4K (beIN 14)\, beIN SPORTS 1 (beIN 1)\, S
  port 2
  4 (In flight · At sea)\nSource: SuperSport guide · SuperSport 
  media sch
@@ -273,7 +278,7 @@ LOCATION:SuperSport Football Plus (DStv 222 · 206) · SuperSport Máximo
  
  1 (DStv 241 · Angola/Moz 601) · beIN SPORTS English 1 (beIN 21) · b
  eIN
-  SPORTS 1 (beIN 1) · beIN 4K (beIN 14) · Sport 24 (In flight · A
+  4K (beIN 14) · beIN SPORTS 1 (beIN 1) · Sport 24 (In flight · A
  t sea)
 CATEGORIES:football
 BEGIN:VALARM
@@ -284,7 +289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c1349eeeb21c3b62715@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261229T200700Z
 DTEND:20261229T221000Z
 SUMMARY:Southampton vs West Ham United · EFL
@@ -305,7 +310,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2254fc3862b760564f4e@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261229T213000Z
 DTEND:20261229T221500Z
 SUMMARY:Live 29 December · Premier League
@@ -321,23 +326,43 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:718f03d90be4ee9c61cd@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261230T192000Z
+DTEND:20261230T214000Z
+SUMMARY:Crystal Palace v AFC Bournemouth · Premier League
+DESCRIPTION:Premier League\nLIVE on: SuperSport Events (DStv 199)\, beIN S
+ 
+ PORTS 6 (beIN 6)\nSource: SuperSport guide · SuperSport media schedul
+ e 
+ · beIN SPORTS guide
+LOCATION:SuperSport Events (DStv 199) · beIN SPORTS 6 (beIN 6)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Crystal Palace v AFC Bournemouth starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:36ce587db2f5dcd062f5@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261230T183000Z
-DTEND:20261230T192000Z
-SUMMARY:Manchester United v Sunderland · Premier League Build Up
-DESCRIPTION:Premier League Build Up\nLIVE on: SuperSport Premier League (D
+DTSTAMP:20261228T010638Z
+DTSTART:20261230T192000Z
+DTEND:20261230T213000Z
+SUMMARY:Manchester United v Sunderland · Premier League
+DESCRIPTION:Premier League\nLIVE on: SuperSport Swahili (DStv 216)\, Super
  
- Stv 223 · 203)\, SuperSport Máximo 2 (DStv 242 · Angola/Moz 602)\, 
- Sup
- erSport Swahili (DStv 216)\, SuperSport Grandstand (DStv 221 · 201
- )\, be
- IN SPORTS 4 (beIN 4)\, Sport 24 Extra (In flight · At sea)\nSou
- rce: Supe
- rSport media schedule · beIN SPORTS guide · Sport 24 guide
-LOCATION:SuperSport Premier League (DStv 223 · 203) · SuperSport Máximo
+ Sport Premier League (DStv 223 · 203)\, SuperSport Máximo 2 (DStv 24
+ 2 
+ · Angola/Moz 602)\, SuperSport Grandstand (DStv 221 · 201)\, beIN 
+ SPORT
+ S 4 (beIN 4)\, Sport 24 Extra (In flight · At sea)\nSource: Supe
+ rSport g
+ uide · SuperSport media schedule · beIN SPORTS guide · Spor
+ t 24 guide
+LOCATION:SuperSport Swahili (DStv 216) · SuperSport Premier League (DStv 
  
-  2 (DStv 242 · Angola/Moz 602) · SuperSport Swahili (DStv 216) · Su
+ 223 · 203) · SuperSport Máximo 2 (DStv 242 · Angola/Moz 602) · Su
  per
  Sport Grandstand (DStv 221 · 201) · beIN SPORTS 4 (beIN 4) · Spo
  rt 24 
@@ -350,61 +375,27 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8a0fb6a22146a3d9e4c3@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261230T192000Z
-DTEND:20261230T214000Z
-SUMMARY:Coventry City v Brentford · Premier League
-DESCRIPTION:Premier League\nLIVE on: SuperSport Action (DStv 229 · 209)\,
- 
-  beIN SPORTS 7 (beIN 7)\nSource: SuperSport media schedule · beIN SPO
- RTS
-  guide
-LOCATION:SuperSport Action (DStv 229 · 209) · beIN SPORTS 7 (beIN 7)
-CATEGORIES:football
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Coventry City v Brentford starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:718f03d90be4ee9c61cd@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261230T192000Z
-DTEND:20261230T214000Z
-SUMMARY:Crystal Palace v AFC Bournemouth · Premier League
-DESCRIPTION:Premier League\nLIVE on: SuperSport Events (DStv 199)\, beIN S
- 
- PORTS 6 (beIN 6)\nSource: SuperSport media schedule · beIN SPORTS gui
- de
-LOCATION:SuperSport Events (DStv 199) · beIN SPORTS 6 (beIN 6)
-CATEGORIES:football
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Crystal Palace v AFC Bournemouth starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:c8c490a32428e3ebc171@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261230T192000Z
 DTEND:20261230T214000Z
 SUMMARY:Fulham v Arsenal · Premier League
-DESCRIPTION:Premier League\nLIVE on: SuperSport Football (DStv 225 · 205)
+DESCRIPTION:Premier League\nLIVE on: SuperSport LaLiga (DStv 224 · 204)\,
  
- \, SuperSport Máximo 1 (DStv 241 · Angola/Moz 601)\, beIN SPORTS 1 (
- beI
- N 1)\, beIN SPORTS English 1 (beIN 21)\, Sport 24 (In flight · At 
- sea)\n
- Source: SuperSport media schedule · beIN SPORTS guide · Sport 
- 24 guide
-LOCATION:SuperSport Football (DStv 225 · 205) · SuperSport Máximo 1 (DS
+  SuperSport Máximo 1 (DStv 241 · Angola/Moz 601)\, SuperSport Footba
+ ll 
+ (DStv 225 · 205)\, beIN SPORTS English 1 (beIN 21)\, beIN SPORTS 1
+  (beIN
+  1)\, Sport 24 (In flight · At sea)\nSource: SuperSport guide 
+ · SuperSp
+ ort media schedule · beIN SPORTS guide · Sport 24 guide
+LOCATION:SuperSport LaLiga (DStv 224 · 204) · SuperSport Máximo 1 (DStv
  
- tv 241 · Angola/Moz 601) · beIN SPORTS 1 (beIN 1) · beIN SPORTS Eng
- lis
- h 1 (beIN 21) · Sport 24 (In flight · At sea)
+  241 · Angola/Moz 601) · SuperSport Football (DStv 225 · 205) · be
+ IN 
+ SPORTS English 1 (beIN 21) · beIN SPORTS 1 (beIN 1) · Sport 24 (I
+ n flig
+ ht · At sea)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -414,18 +405,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:05035024715f87b64e70@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261230T192000Z
 DTEND:20261230T214000Z
 SUMMARY:Newcastle United v Nottingham Forest · Premier League
-DESCRIPTION:Premier League\nLIVE on: SuperSport LaLiga (DStv 224 · 204)\,
+DESCRIPTION:Premier League\nLIVE on: SuperSport Football (DStv 225 · 205)
  
-  SuperSport KickOff (DStv 227 · 207)\, beIN SPORTS 5 (beIN 5)\nSource
- : S
- uperSport media schedule · beIN SPORTS guide
-LOCATION:SuperSport LaLiga (DStv 224 · 204) · SuperSport KickOff (DStv 2
+ \, SuperSport LaLiga (DStv 224 · 204)\, SuperSport KickOff (DStv 227 
+ · 
+ 207)\, beIN SPORTS 5 (beIN 5)\nSource: SuperSport guide · SuperSpo
+ rt med
+ ia schedule · beIN SPORTS guide
+LOCATION:SuperSport Football (DStv 225 · 205) · SuperSport LaLiga (DStv 
  
- 27 · 207) · beIN SPORTS 5 (beIN 5)
+ 224 · 204) · SuperSport KickOff (DStv 227 · 207) · beIN SPORTS 5 (
+ beI
+ N 5)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -434,37 +429,46 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:37fcd0e9630588819b2a@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261230T200500Z
-DTEND:20261230T222500Z
-SUMMARY:Ipswich Town v Chelsea · Premier League
-DESCRIPTION:Premier League\nLIVE on: SuperSport Football (DStv 225 · 205)
+UID:8a0fb6a22146a3d9e4c3@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261230T192000Z
+DTEND:20261230T214000Z
+SUMMARY:Coventry City v Brentford · Premier League
+DESCRIPTION:Premier League\nLIVE on: SuperSport Action (DStv 229 · 209)\,
  
- \, SuperSport KickOff (DStv 227 · 207)\, SuperSport Máximo 1 (DStv 2
- 41 
- · Angola/Moz 601)\, beIN SPORTS English 2 (beIN 22)\, beIN SPORTS 
- 3 (beI
- N 3)\, Sport 24 Extra (In flight · At sea)\nSource: SuperSport 
- media sch
- edule · beIN SPORTS guide · Sport 24 guide
-LOCATION:SuperSport Football (DStv 225 · 205) · SuperSport KickOff (DStv
- 
-  227 · 207) · SuperSport Máximo 1 (DStv 241 · Angola/Moz 601) · b
- eIN
-  SPORTS English 2 (beIN 22) · beIN SPORTS 3 (beIN 3) · Sport 24 E
- xtra (
- In flight · At sea)
+  beIN SPORTS 7 (beIN 7)\nSource: SuperSport guide · SuperSport media 
+ sch
+ edule · beIN SPORTS guide
+LOCATION:SuperSport Action (DStv 229 · 209) · beIN SPORTS 7 (beIN 7)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ipswich Town v Chelsea starts in 10 minutes
+DESCRIPTION:Coventry City v Brentford starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:777c15d8d1bfd70ba286@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261230T194000Z
+DTEND:20261230T214500Z
+SUMMARY:Dundee United vs Celtic · SPFL
+DESCRIPTION:SPFL\nLIVE on: ESPN (DStv 218 · Azam 120 · StarTimes 248 · 
+ 
+ Zuku 712 · ZAP 31)\nSource: SuperSport guide
+LOCATION:ESPN (DStv 218 · Azam 120 · StarTimes 248 · Zuku 712 · ZAP 31
+ 
+ )
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dundee United vs Celtic starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d008f3c846108ca3ef68@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261230T200500Z
 DTEND:20261230T221500Z
 SUMMARY:Aston Villa v Liverpool · Premier League
@@ -474,9 +478,9 @@ DESCRIPTION:Premier League\nLIVE on: SuperSport Football Plus (DStv 222 ·
  eIN
   14)\, beIN SPORTS 2 (beIN 2)\, beIN SPORTS English 1 (beIN 21)\, S
  port 2
- 4 (In flight · At sea)\nSource: SuperSport media schedule · be
- IN SPORTS
-  guide · Sport 24 guide
+ 4 (In flight · At sea)\nSource: SuperSport guide · SuperSport 
+ media sch
+ edule · beIN SPORTS guide · Sport 24 guide
 LOCATION:SuperSport Football Plus (DStv 222 · 206) · SuperSport Máximo 
  
  1 (DStv 241 · Angola/Moz 601) · beIN 4K (beIN 14) · beIN SPORTS 2 (
@@ -491,14 +495,44 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:37fcd0e9630588819b2a@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20261230T200500Z
+DTEND:20261230T222500Z
+SUMMARY:Ipswich Town v Chelsea · Premier League
+DESCRIPTION:Premier League\nLIVE on: SuperSport KickOff (DStv 227 · 207)\
+ 
+ , SuperSport Football (DStv 225 · 205)\, SuperSport Máximo 1 (DStv 2
+ 41 
+ · Angola/Moz 601)\, beIN SPORTS 3 (beIN 3)\, beIN SPORTS English 2
+  (beIN
+  22)\, Sport 24 Extra (In flight · At sea)\nSource: SuperSport 
+ guide · 
+ SuperSport media schedule · beIN SPORTS guide · Sport 24 gu
+ ide
+LOCATION:SuperSport KickOff (DStv 227 · 207) · SuperSport Football (DStv
+ 
+  225 · 205) · SuperSport Máximo 1 (DStv 241 · Angola/Moz 601) · b
+ eIN
+  SPORTS 3 (beIN 3) · beIN SPORTS English 2 (beIN 22) · Sport 24 E
+ xtra (
+ In flight · At sea)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ipswich Town v Chelsea starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:d667c477868be204f45a@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20261230T213000Z
 DTEND:20261230T221500Z
 SUMMARY:Live 30 December · Premier League
 DESCRIPTION:Premier League\nLIVE on: SuperSport Premier League (DStv 223 
  
- · 203)\nSource: SuperSport media schedule
+ · 203)\nSource: SuperSport guide · SuperSport media schedule
 LOCATION:SuperSport Premier League (DStv 223 · 203)
 CATEGORIES:football
 BEGIN:VALARM
@@ -509,28 +543,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb1bf6aba264346deed5@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20261231T170000Z
-DTEND:20261231T190000Z
-SUMMARY:Al Ittihad v Al Taawoun · Saudi Pro League
-DESCRIPTION:Saudi Pro League\nLIVE on: Sport 24 (In flight · At sea)\, St
+DTSTAMP:20261228T010638Z
+DTSTART:20261231T164500Z
+DTEND:20261231T192500Z
+SUMMARY:Al Ittihad vs Al-Taawoun · Saudi Pro League
+DESCRIPTION:Saudi Pro League\nLIVE on: ESPN (DStv 218 · Azam 120 · StarT
  
- arTimes Sports Life (DTH 243 · DTT 253)\nSource: Sport 24 guide · St
- arT
- imes guide
-LOCATION:Sport 24 (In flight · At sea) · StarTimes Sports Life (DTH 243 
+ imes 248 · Zuku 712 · ZAP 31)\, Sport 24 (In flight · At sea)\, Sta
+ rTi
+ mes Sports Life (DTH 243 · DTT 253)\nSource: SuperSport guide · S
+ port 2
+ 4 guide · StarTimes guide
+LOCATION:ESPN (DStv 218 · Azam 120 · StarTimes 248 · Zuku 712 · ZAP 31
  
- · DTT 253)
+ ) · Sport 24 (In flight · At sea) · StarTimes Sports Life (DTH 243 
+ · 
+ DTT 253)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Al Ittihad v Al Taawoun starts in 10 minutes
+DESCRIPTION:Al Ittihad vs Al-Taawoun starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1ba1304d4718c7200a8b@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270101T122000Z
 DTEND:20270101T143000Z
 SUMMARY:Millwall v Wolverhampton Wanderers · English League - Championshi
@@ -549,7 +587,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daa3976c9164471b426d@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270101T145000Z
 DTEND:20270101T172000Z
 SUMMARY:Accrington Stanley v Shrewsbury Town · English League - League Tw
@@ -568,7 +606,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc47b1d0df02de5ada07@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270101T145500Z
 DTEND:20270101T170000Z
 SUMMARY:Wrexham v Bolton Wanderers · SkyBet English Football League Champ
@@ -578,14 +616,14 @@ DESCRIPTION:SkyBet English Football League Championship\nLIVE on: SuperSpo
  
  rt KickOff (DStv 227 · 207)\, SuperSport Máximo 1 (DStv 241 · Angol
  a/M
- oz 601)\, beIN SPORTS English 1 (beIN 21)\, beIN SPORTS 1 (beIN 1)\
+ oz 601)\, beIN SPORTS 1 (beIN 1)\, beIN SPORTS English 1 (beIN 21)\
  nSourc
  e: SuperSport media schedule · beIN SPORTS guide
 LOCATION:SuperSport KickOff (DStv 227 · 207) · SuperSport Máximo 1 (DSt
  
- v 241 · Angola/Moz 601) · beIN SPORTS English 1 (beIN 21) · beIN SP
- ORT
- S 1 (beIN 1)
+ v 241 · Angola/Moz 601) · beIN SPORTS 1 (beIN 1) · beIN SPORTS Engl
+ ish
+  1 (beIN 21)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -595,14 +633,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bbdd36c71624e51b51fa@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270101T163000Z
 DTEND:20270101T183000Z
 SUMMARY:Al Nassr v Al Hilal · Saudi Pro League
-DESCRIPTION:Saudi Pro League\nLIVE on: Sport 24 (In flight · At sea)\nSou
+DESCRIPTION:Saudi Pro League\nLIVE on: Sport 24 (In flight · At sea)\, St
  
- rce: Sport 24 guide
-LOCATION:Sport 24 (In flight · At sea)
+ arTimes World Football (DTH 245 · DTT 260)\nSource: Sport 24 guide ·
+  St
+ arTimes guide
+LOCATION:Sport 24 (In flight · At sea) · StarTimes World Football (DTH 2
+ 
+ 45 · DTT 260)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -612,7 +654,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f30993afe849f5db4591@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270101T172500Z
 DTEND:20270101T193000Z
 SUMMARY:Burnley v Sheffield United · SkyBet English Football League Champ
@@ -641,7 +683,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb9656553c8dc2a47391@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270101T193000Z
 DTEND:20270101T195000Z
 SUMMARY:Leeds United v Everton · Premier League Build Up
@@ -651,9 +693,9 @@ DESCRIPTION:Premier League Build Up\nLIVE on: SuperSport Premier League (D
   M
  áximo 1 (DStv 241 · Angola/Moz 601)\, SuperSport Máximo 2 (DStv 2
  42 ·
-  Angola/Moz 602)\, SuperSport Swahili (DStv 216)\, beIN SPORTS 1 
- (beIN 1)
- \, beIN SPORTS English 1 (beIN 21)\, Sport 24 (In flight · At
+  Angola/Moz 602)\, SuperSport Swahili (DStv 216)\, beIN SPORTS En
+ glish 1 
+ (beIN 21)\, beIN SPORTS 1 (beIN 1)\, Sport 24 (In flight · At
   sea)\nSour
  ce: SuperSport media schedule · beIN SPORTS guide · Sport
   24 guide
@@ -663,8 +705,8 @@ LOCATION:SuperSport Premier League (DStv 223 · 203) · SuperSport Grandst
  601
  ) · SuperSport Máximo 2 (DStv 242 · Angola/Moz 602) · SuperSpor
  t Swah
- ili (DStv 216) · beIN SPORTS 1 (beIN 1) · beIN SPORTS English 
- 1 (beIN 2
+ ili (DStv 216) · beIN SPORTS English 1 (beIN 21) · beIN SPORTS
+  1 (beIN 
  1) · Sport 24 (In flight · At sea)
 CATEGORIES:football
 BEGIN:VALARM
@@ -675,7 +717,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c748fe21af4498f46dd8@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T112500Z
 DTEND:20270102T133000Z
 SUMMARY:Cagliari v Genoa · Serie A:
@@ -696,7 +738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b0bc8d85ec96c4b64868@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T113000Z
 DTEND:20270102T122000Z
 SUMMARY:Brighton & Hove Albion v Manchester United · Premier League Build
@@ -735,7 +777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e7e39d2282b418e310b@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T125500Z
 DTEND:20270102T150000Z
 SUMMARY:Rayo Vallecano v Atletico Madrid · LaLiga
@@ -756,7 +798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fecf25dc8945b3f4d271@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T135500Z
 DTEND:20270102T160000Z
 SUMMARY:Fiorentina v Lazio · Serie A:
@@ -777,7 +819,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a00e0596c0cd95c207c8@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T135500Z
 DTEND:20270102T160000Z
 SUMMARY:Torino v Venezia · Serie A:
@@ -798,7 +840,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d97b645a85b9b5dda22f@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T144000Z
 DTEND:20270102T145000Z
 SUMMARY:Liverpool v Coventry City · Premier League Build Up
@@ -827,7 +869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7b852340f3bdbc234bfd@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T145000Z
 DTEND:20270102T170000Z
 SUMMARY:Arsenal v Ipswich Town · Premier League
@@ -856,7 +898,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4a904795f50bf0cf5f8d@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T145000Z
 DTEND:20270102T170000Z
 SUMMARY:Nottingham Forest v Fulham · Premier League
@@ -877,7 +919,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2d16c4119deb893df74@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T145000Z
 DTEND:20270102T171000Z
 SUMMARY:Sunderland v Hull City · Premier League
@@ -896,7 +938,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:00cb9e5b8cafc0c0bb86@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T145000Z
 DTEND:20270102T165500Z
 SUMMARY:Brentford v Crystal Palace · Premier League
@@ -917,7 +959,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b4022f7d24ec629f09d@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T151000Z
 DTEND:20270102T171500Z
 SUMMARY:Levante v Valencia · LaLiga
@@ -938,7 +980,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2a7dc6b851e32684edc5@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T155500Z
 DTEND:20270102T180000Z
 SUMMARY:Brest v Olympique Marseille · Ligue 1
@@ -959,7 +1001,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:07765cd51570467729b7@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T165500Z
 DTEND:20270102T190000Z
 SUMMARY:Roma v Frosinone · Serie A:
@@ -980,7 +1022,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2acff0bfbb3d6fc72331@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T171000Z
 DTEND:20270102T172000Z
 SUMMARY:AFC Bournemouth v Aston Villa · Premier League Build Up
@@ -990,7 +1032,7 @@ DESCRIPTION:Premier League Build Up\nLIVE on: SuperSport Premier League (D
  Sup
  erSport Máximo 2 (DStv 242 · Angola/Moz 602)\, SuperSport Swahili
   (DStv
-  216)\, beIN SPORTS 1 (beIN 1)\, beIN SPORTS English 1 (beIN 21)
+  216)\, beIN SPORTS English 1 (beIN 21)\, beIN SPORTS 1 (beIN 1)
  \, Sport 
  24 (In flight · At sea)\nSource: SuperSport media schedule 
  · beIN SPORT
@@ -999,9 +1041,9 @@ LOCATION:SuperSport Premier League (DStv 223 · 203) · SuperSport Máximo
  
   1 (DStv 241 · Angola/Moz 601) · SuperSport Máximo 2 (DStv 242 · A
  ngo
- la/Moz 602) · SuperSport Swahili (DStv 216) · beIN SPORTS 1 (beIN
-  1) ·
-  beIN SPORTS English 1 (beIN 21) · Sport 24 (In flight · At se
+ la/Moz 602) · SuperSport Swahili (DStv 216) · beIN SPORTS English
+  1 (be
+ IN 21) · beIN SPORTS 1 (beIN 1) · Sport 24 (In flight · At se
  a)
 CATEGORIES:football
 BEGIN:VALARM
@@ -1012,7 +1054,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d35909d3ab68e68a7468@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T172000Z
 DTEND:20270102T195000Z
 SUMMARY:Valladolid v Burgos · LaLiga 2
@@ -1029,7 +1071,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e40adeadd66dc66ce21d@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T172500Z
 DTEND:20270102T193000Z
 SUMMARY:Real Sociedad v Osasuna · LaLiga
@@ -1050,7 +1092,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f85c80947da6802ba3a5@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T194000Z
 DTEND:20270102T214500Z
 SUMMARY:Monza v AC Milan · Serie A:
@@ -1070,25 +1112,8 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4a3bcd5d0b1b69da7396@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20270102T195000Z
-DTEND:20270102T205959Z
-SUMMARY:Lorient v Auxerre · Ligue 1
-DESCRIPTION:Ligue 1\nLIVE on: beIN SPORTS 2 (beIN 2)\nSource: beIN SPORTS 
- 
- guide
-LOCATION:beIN SPORTS 2 (beIN 2)
-CATEGORIES:football
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lorient v Auxerre starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:724aaea6c46c1ba44ac7@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T195000Z
 DTEND:20270102T205959Z
 SUMMARY:Troyes v Rennes · Ligue 1
@@ -1104,25 +1129,8 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:db96efeb8d4b2121c6e7@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20270102T195000Z
-DTEND:20270102T205959Z
-SUMMARY:Toulouse v Angers · Ligue 1
-DESCRIPTION:Ligue 1\nLIVE on: beIN SPORTS 5 (beIN 5)\nSource: beIN SPORTS 
- 
- guide
-LOCATION:beIN SPORTS 5 (beIN 5)
-CATEGORIES:football
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Toulouse v Angers starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:2d1fd79cd8e69eabbbfc@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T195000Z
 DTEND:20270102T205959Z
 SUMMARY:Granada v Almeria · LaLiga 2
@@ -1138,8 +1146,42 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:db96efeb8d4b2121c6e7@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270102T195000Z
+DTEND:20270102T205959Z
+SUMMARY:Toulouse v Angers · Ligue 1
+DESCRIPTION:Ligue 1\nLIVE on: beIN SPORTS 5 (beIN 5)\nSource: beIN SPORTS 
+ 
+ guide
+LOCATION:beIN SPORTS 5 (beIN 5)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Toulouse v Angers starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4a3bcd5d0b1b69da7396@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270102T195000Z
+DTEND:20270102T205959Z
+SUMMARY:Lorient v Auxerre · Ligue 1
+DESCRIPTION:Ligue 1\nLIVE on: beIN SPORTS 2 (beIN 2)\nSource: beIN SPORTS 
+ 
+ guide
+LOCATION:beIN SPORTS 2 (beIN 2)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lorient v Auxerre starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:062eaf0432957e319fdf@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T195500Z
 DTEND:20270102T220000Z
 SUMMARY:Monaco v Nice · Ligue 1
@@ -1164,7 +1206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c5031328534447662c95@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270102T195500Z
 DTEND:20270102T220000Z
 SUMMARY:Espanyol v Barcelona · LaLiga
@@ -1188,32 +1230,165 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:968375f7b0b738ee79a5@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20270103T130000Z
-DTEND:20270103T163000Z
-SUMMARY:Chelsea v Newcastle · Premier League
-DESCRIPTION:Premier League\nLIVE on: Sport 24 (In flight · At sea)\nSourc
+UID:fce569c31b7650da33b8@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T112500Z
+DTEND:20270103T133000Z
+SUMMARY:Inter v Sassuolo · Serie A:
+DESCRIPTION:Serie A:\nLIVE on: SuperSport Football (DStv 225 · 205)\, Sup
  
- e: Sport 24 guide
-LOCATION:Sport 24 (In flight · At sea)
+ erSport KickOff (DStv 227 · 207)\, SuperSport Máximo 1 (DStv 241 · 
+ Ang
+ ola/Moz 601)\, SuperSport Swahili (DStv 216)\nSource: SuperSport me
+ dia sc
+ hedule
+LOCATION:SuperSport Football (DStv 225 · 205) · SuperSport KickOff (DStv
+ 
+  227 · 207) · SuperSport Máximo 1 (DStv 241 · Angola/Moz 601) · S
+ upe
+ rSport Swahili (DStv 216)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Chelsea v Newcastle starts in 10 minutes
+DESCRIPTION:Inter v Sassuolo starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:053a588b11ca0f3b567f@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T125500Z
+DTEND:20270103T150000Z
+SUMMARY:Villarreal v Sevilla · LaLiga
+DESCRIPTION:LaLiga\nLIVE on: SuperSport LaLiga (DStv 224 · 204)\, SuperSp
+ 
+ ort Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSport media s
+ che
+ dule
+LOCATION:SuperSport LaLiga (DStv 224 · 204) · SuperSport Máximo 1 (DStv
+ 
+  241 · Angola/Moz 601)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Villarreal v Sevilla starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34a3752d1a74d9edb829@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T130000Z
+DTEND:20270103T135000Z
+SUMMARY:Chelsea v Newcastle United · Premier League Build Up
+DESCRIPTION:Premier League Build Up\nLIVE on: SuperSport Premier League (D
+ 
+ Stv 223 · 203)\, SuperSport Máximo 2 (DStv 242 · Angola/Moz 602)\, 
+ Sup
+ erSport Swahili (DStv 216)\, Sport 24 (In flight · At sea)\nSource
+ : Supe
+ rSport media schedule · Sport 24 guide
+LOCATION:SuperSport Premier League (DStv 223 · 203) · SuperSport Máximo
+ 
+  2 (DStv 242 · Angola/Moz 602) · SuperSport Swahili (DStv 216) · Sp
+ ort
+  24 (In flight · At sea)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chelsea v Newcastle United starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cd515ce3cab22577677d@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T135500Z
+DTEND:20270103T160000Z
+SUMMARY:Como v Lecce · Serie A:
+DESCRIPTION:Serie A:\nLIVE on: SuperSport Football (DStv 225 · 205)\, Sup
+ 
+ erSport Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSport med
+ ia 
+ schedule
+LOCATION:SuperSport Football (DStv 225 · 205) · SuperSport Máximo 1 (DS
+ 
+ tv 241 · Angola/Moz 601)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Como v Lecce starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d26ef1693c211e4bf0bc@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T135500Z
+DTEND:20270103T160000Z
+SUMMARY:Udinese v Atalanta · Serie A:
+DESCRIPTION:Serie A:\nLIVE on: SuperSport Football Plus (DStv 222 · 206)\
+ 
+ , SuperSport KickOff (DStv 227 · 207)\, SuperSport Máximo 1 (DStv 24
+ 1 
+ · Angola/Moz 601)\nSource: SuperSport media schedule
+LOCATION:SuperSport Football Plus (DStv 222 · 206) · SuperSport KickOff 
+ 
+ (DStv 227 · 207) · SuperSport Máximo 1 (DStv 241 · Angola/Moz 601)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Udinese v Atalanta starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:93f80d709689d640dd32@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T151000Z
+DTEND:20270103T171500Z
+SUMMARY:Real Madrid v Getafe · LaLiga
+DESCRIPTION:LaLiga\nLIVE on: SuperSport LaLiga (DStv 224 · 204)\, SuperSp
+ 
+ ort Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSport media s
+ che
+ dule
+LOCATION:SuperSport LaLiga (DStv 224 · 204) · SuperSport Máximo 1 (DStv
+ 
+  241 · Angola/Moz 601)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Real Madrid v Getafe starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c2219f43afe5c529732@asbh
-DTSTAMP:20261227T194756Z
-DTSTART:20270103T163000Z
-DTEND:20270103T183000Z
-SUMMARY:Manchester City v Tottenham Hotspur · Premier League
-DESCRIPTION:Premier League\nLIVE on: Sport 24 (In flight · At sea)\nSourc
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T161000Z
+DTEND:20270103T162000Z
+SUMMARY:Manchester City v Tottenham Hotspur · Premier League Build Up
+DESCRIPTION:Premier League Build Up\nLIVE on: SuperSport Premier League (D
  
- e: Sport 24 guide
-LOCATION:Sport 24 (In flight · At sea)
+ Stv 223 · 203)\, SuperSport KickOff (DStv 227 · 207)\, SuperSport M
+ áxi
+ mo 2 (DStv 242 · Angola/Moz 602)\, SuperSport Máximo 1 (DStv 241
+  · Ang
+ ola/Moz 601)\, SuperSport Swahili (DStv 216)\, SuperSport Grand
+ stand (DSt
+ v 221 · 201)\, Sport 24 (In flight · At sea)\nSource: Supe
+ rSport media 
+ schedule · Sport 24 guide
+LOCATION:SuperSport Premier League (DStv 223 · 203) · SuperSport KickOff
+ 
+  (DStv 227 · 207) · SuperSport Máximo 2 (DStv 242 · Angola/Moz 602
+ ) 
+ · SuperSport Máximo 1 (DStv 241 · Angola/Moz 601) · SuperSport S
+ wahil
+ i (DStv 216) · SuperSport Grandstand (DStv 221 · 201) · Sport 
+ 24 (In f
+ light · At sea)
 CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1222,8 +1397,134 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bd0fad142428c4c93656@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T165500Z
+DTEND:20270103T190000Z
+SUMMARY:Parma v Napoli · Serie A:
+DESCRIPTION:Serie A:\nLIVE on: SuperSport Football (DStv 225 · 205)\, Sup
+ 
+ erSport Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSport med
+ ia 
+ schedule
+LOCATION:SuperSport Football (DStv 225 · 205) · SuperSport Máximo 1 (DS
+ 
+ tv 241 · Angola/Moz 601)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parma v Napoli starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e37ec927d17ef85b3460@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T172500Z
+DTEND:20270103T193000Z
+SUMMARY:Malaga v Elche · LaLiga
+DESCRIPTION:LaLiga\nLIVE on: SuperSport Football Plus (DStv 222 · 206)\, 
+ 
+ SuperSport Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSport 
+ med
+ ia schedule
+LOCATION:SuperSport Football Plus (DStv 222 · 206) · SuperSport Máximo 
+ 
+ 1 (DStv 241 · Angola/Moz 601)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Malaga v Elche starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1dcc11638dc3b740c24d@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T172500Z
+DTEND:20270103T193000Z
+SUMMARY:Racing Santander v Athletic Bilbao · LaLiga
+DESCRIPTION:LaLiga\nLIVE on: SuperSport LaLiga (DStv 224 · 204)\nSource: 
+ 
+ SuperSport media schedule
+LOCATION:SuperSport LaLiga (DStv 224 · 204)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Racing Santander v Athletic Bilbao starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c4e4a71c817c231b7dcb@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T194000Z
+DTEND:20270103T214500Z
+SUMMARY:Bologna v Juventus · Serie A:
+DESCRIPTION:Serie A:\nLIVE on: SuperSport Football (DStv 225 · 205)\, Sup
+ 
+ erSport Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSport med
+ ia 
+ schedule
+LOCATION:SuperSport Football (DStv 225 · 205) · SuperSport Máximo 1 (DS
+ 
+ tv 241 · Angola/Moz 601)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bologna v Juventus starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bfbf1c6c86e34c575590@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T194000Z
+DTEND:20270103T214500Z
+SUMMARY:Lens v Paris Saint-Germain · Ligue 1
+DESCRIPTION:Ligue 1\nLIVE on: SuperSport Football Plus (DStv 222 · 206)\,
+ 
+  SuperSport KickOff (DStv 227 · 207)\, SuperSport Máximo 1 (DStv 241
+  ·
+  Angola/Moz 601)\, SuperSport Swahili (DStv 216)\nSource: SuperSpor
+ t medi
+ a schedule
+LOCATION:SuperSport Football Plus (DStv 222 · 206) · SuperSport KickOff 
+ 
+ (DStv 227 · 207) · SuperSport Máximo 1 (DStv 241 · Angola/Moz 601)
+  ·
+  SuperSport Swahili (DStv 216)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lens v Paris Saint-Germain starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbd5784957872887aeba@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270103T195500Z
+DTEND:20270103T220000Z
+SUMMARY:Celta Vigo v Deportivo La Coruna · LaLiga
+DESCRIPTION:LaLiga\nLIVE on: SuperSport LaLiga (DStv 224 · 204)\, SuperSp
+ 
+ ort Máximo 1 (DStv 241 · Angola/Moz 601)\nSource: SuperSport media s
+ che
+ dule
+LOCATION:SuperSport LaLiga (DStv 224 · 204) · SuperSport Máximo 1 (DStv
+ 
+  241 · Angola/Moz 601)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Celta Vigo v Deportivo La Coruna starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:6fc261dab900f72fade1@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270105T183000Z
 DTEND:20270105T213000Z
 SUMMARY:Arsenal v Brentford · Premier League
@@ -1240,7 +1541,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:efa7dec2271d024af295@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270105T193000Z
 DTEND:20270105T213000Z
 SUMMARY:Brighton v Bournemouth · Premier League
@@ -1257,7 +1558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7c193911849bb9d04ceb@asbh
-DTSTAMP:20261227T194756Z
+DTSTAMP:20261228T010638Z
 DTSTART:20270105T213000Z
 DTEND:20270105T230000Z
 SUMMARY:Sunderland v Liverpool · Premier League · 2nd Half Only
@@ -1269,6 +1570,57 @@ CATEGORIES:football
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Sunderland v Liverpool starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:693658eff77d8f060fd6@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270106T183000Z
+DTEND:20270106T213000Z
+SUMMARY:Crystal Palace v Chelsea · Premier League
+DESCRIPTION:Premier League\nLIVE on: Sport 24 (In flight · At sea)\nSourc
+ 
+ e: Sport 24 guide
+LOCATION:Sport 24 (In flight · At sea)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Crystal Palace v Chelsea starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:869478a9c57e78fdf88b@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270106T193000Z
+DTEND:20270106T213000Z
+SUMMARY:Fulham v Tottenham Hotspur · Premier League
+DESCRIPTION:Premier League\nLIVE on: Sport 24 Extra (In flight · At sea)\
+ 
+ nSource: Sport 24 guide
+LOCATION:Sport 24 Extra (In flight · At sea)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fulham v Tottenham Hotspur starts in 10 minutes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f51aad5adb47a6b6f773@asbh
+DTSTAMP:20261228T010638Z
+DTSTART:20270106T213000Z
+DTEND:20270106T230000Z
+SUMMARY:Leeds v Manchester City · Premier League · 2nd Half Only
+DESCRIPTION:Premier League · 2nd Half Only\nLIVE on: Sport 24 (In flight 
+ 
+ · At sea)\nSource: Sport 24 guide
+LOCATION:Sport 24 (In flight · At sea)
+CATEGORIES:football
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leeds v Manchester City starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
