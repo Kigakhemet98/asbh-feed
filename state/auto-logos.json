@@ -1975,6 +1975,36 @@
    "file": "auto/football-oviedo.png",
    "source": "https://en.wikipedia.org/wiki/Real_Oviedo",
    "image": "Real_Oviedo_logo.svg"
+  },
+  {
+   "key": "cricket:new-zealand-4th-test-day-1",
+   "id": "auto-cricket-new-zealand-4th-test-day-1",
+   "name": "New Zealand 4th Test Day 1",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-4th-test-day-1"
+   ],
+   "comps": [
+    "Aus Cricket - Test Series"
+   ],
+   "file": "auto/cricket-new-zealand-4th-test-day-1.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "cricket:canterbury-magicians",
+   "id": "auto-cricket-canterbury-magicians",
+   "name": "Canterbury Magicians",
+   "sport": "cricket",
+   "aliases": [
+    "canterbury-magicians"
+   ],
+   "comps": [
+    "NZ Cricket - Women's Super Smash"
+   ],
+   "file": "auto/cricket-canterbury-magicians.png",
+   "source": "https://en.wikipedia.org/wiki/Canterbury_Magicians",
+   "image": "Canterbury_Magicians_logo.png"
   }
  ],
  "comps": [
@@ -2296,8 +2326,8 @@
   "comp:world-darts-championship": 1798350401979,
   "comp:xaba-boxing-promotions-build-up": 1796833348185,
   "football:al-qadisiyah": 1797530195980,
-  "football:pamba-jiji": 1797042835485,
-  "football:kagera-sugar": 1797042835765,
+  "football:pamba-jiji": 1798528331054,
+  "football:kagera-sugar": 1798528330746,
   "basketball:rapters": 1797042836618,
   "football:mathare-united": 1797099292226,
   "football:nairobi-united": 1797099292495,
@@ -2329,7 +2359,7 @@
   "football:rb-berkane": 1797742915748,
   "football:nairobi-united-fc": 1797794450514,
   "football:kakamega-homeboys-fc": 1797794450750,
-  "football:atletico-petroleous": 1797812686065,
+  "football:atletico-petroleous": 1798528330428,
   "volleyball:morogoro": 1797849373811,
   "volleyball:songwe": 1797849374001,
   "football:gormahia-fc": 1797934507353,
@@ -2373,7 +2403,9 @@
   "cricket:england-3rd-test-day-1": 1798457469876,
   "comp:senegalese-wrestling": 1798457470689,
   "comp:ski-jumping": 1798457470952,
-  "football:deprotivo-la-coruna": 1798496964390
+  "football:deprotivo-la-coruna": 1798496964390,
+  "cricket:canterbury-kings": 1798528333108,
+  "cricket:england-3rd-test-day-2": 1798528333413
  },
  "block": [
   "cricket:melbourne",
