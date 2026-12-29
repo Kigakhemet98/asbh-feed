@@ -2279,6 +2279,14 @@
    "file": "auto/comp-ind-cricket-odi-series.png",
    "source": "https://en.wikipedia.org/wiki/International_cricket",
    "image": "ICC_logo_(2026).svg"
+  },
+  {
+   "key": "comp:the-golf-league",
+   "comp": "^The Golf League$",
+   "name": "The Golf League",
+   "file": "auto/comp-the-golf-league.png",
+   "source": "https://en.wikipedia.org/wiki/TGL_(golf_league)",
+   "image": "TGL_logo.png"
   }
  ],
  "misses": {
@@ -2406,7 +2414,8 @@
   "football:deprotivo-la-coruna": 1798496964390,
   "cricket:canterbury-kings": 1798528333108,
   "cricket:england-3rd-test-day-2": 1798528333413,
-  "basketball:maccbi-tel-aviv": 1798564602127
+  "basketball:maccbi-tel-aviv": 1798564602127,
+  "comp:cyclo-cross-wc-m-elite-besancon": 1798587626852
  },
  "block": [
   "cricket:melbourne",
