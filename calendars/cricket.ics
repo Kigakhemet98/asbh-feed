@@ -8,54 +8,8 @@ X-WR-TIMEZONE:Africa/Nairobi
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:d73d8468ab9b07aa164a@asbh
-DTSTAMP:20261229T071213Z
-DTSTART:20261229T075000Z
-DTEND:20261229T154000Z
-SUMMARY:South Africa v England 2nd Test Day 4 · International Cricket · 
- 
- 2nd Test Day 4
-DESCRIPTION:International Cricket · 2nd Test Day 4\nLIVE on: SuperSport G
- 
- randstand (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSo
- urc
- e: SuperSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
-CATEGORIES:cricket
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:South Africa v England 2nd Test Day 4 starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6ef649f98ea3c91c4a42@asbh
-DTSTAMP:20261229T071213Z
-DTSTART:20261229T081000Z
-DTEND:20261229T122000Z
-SUMMARY:Hobart Hurricanes v Melbourne Stars · Aus Cricket - Big Bash Twen
- 
- ty20
-DESCRIPTION:Aus Cricket - Big Bash Twenty20\nLIVE on: SuperSport Extra (DS
- 
- tv 230 · 210)\, Sport 24 (In flight · At sea)\nSource: SuperSport me
- dia
-  schedule · Sport 24 guide
-LOCATION:SuperSport Extra (DStv 230 · 210) · Sport 24 (In flight · At s
- 
- ea)
-CATEGORIES:cricket
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hobart Hurricanes v Melbourne Stars starts in 10 minutes
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:e15385f289044594699b@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20261229T154000Z
 DTEND:20261229T200000Z
 SUMMARY:South Africa v India · International Cricket · 2nd T20
@@ -76,7 +30,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8d161fe486075ac41574@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20261229T232000Z
 DTEND:20261230T073000Z
 SUMMARY:Australia v New Zealand 3rd Test Day 5 · International Cricket ·
@@ -99,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:407bfe894abfa084936f@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20261230T005500Z
 DTEND:20261230T044000Z
 SUMMARY:Northern Brave Women v Central Hinds · NZ Cricket - Women's Super
@@ -118,7 +72,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e54e0fcd51cb3c32eff@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20261230T044000Z
 DTEND:20261230T083000Z
 SUMMARY:Northern Brave Men v Central Stags · NZ Cricket - Super Smash
@@ -134,42 +88,37 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0b287ac31d1cb14ec760@asbh
-DTSTAMP:20261229T071213Z
+UID:ef8c2bef26548e09e435@asbh
+DTSTAMP:20261229T171642Z
 DTSTART:20261230T075000Z
 DTEND:20261230T154000Z
-SUMMARY:South Africa v England 2nd Test Day 5 · International Cricket · 
- 
- 2nd Test Day 5
+SUMMARY:South Africa v England · International Cricket · 2nd Test Day 5
 DESCRIPTION:International Cricket · 2nd Test Day 5\nLIVE on: SuperSport G
  
- randstand (DStv 221 · 201)\, SuperSport Cricket (DStv 232 · 212)\nSo
- urc
- e: SuperSport guide · SuperSport media schedule
-LOCATION:SuperSport Grandstand (DStv 221 · 201) · SuperSport Cricket (DS
- 
- tv 232 · 212)
+ randstand (DStv 221 · 201)\nSource: SuperSport guide
+LOCATION:SuperSport Grandstand (DStv 221 · 201)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:South Africa v England 2nd Test Day 5 starts in 10 minutes
+DESCRIPTION:South Africa v England starts in 10 minutes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5c119e355d6f0c15e65@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20261230T081000Z
 DTEND:20261230T122000Z
 SUMMARY:Perth Scorchers v Sydney Thunder · Big Bash League
 DESCRIPTION:Big Bash League\nLIVE on: SuperSport Extra (DStv 230 · 210)\,
  
-  Sport 24 (In flight · At sea)\nSource: SuperSport guide · SuperSpor
- t m
- edia schedule · Sport 24 guide
-LOCATION:SuperSport Extra (DStv 230 · 210) · Sport 24 (In flight · At s
- 
+  SuperSport Grandstand (DStv 221 · 201)\, Sport 24 (In flight · At s
  ea)
+ \nSource: SuperSport guide · SuperSport media schedule · Sport 24
+  guide
+LOCATION:SuperSport Extra (DStv 230 · 210) · SuperSport Grandstand (DStv
+ 
+  221 · 201) · Sport 24 (In flight · At sea)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -179,7 +128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4fe324cc6fa174601965@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20261230T154000Z
 DTEND:20261230T200000Z
 SUMMARY:South Africa v India · International Cricket · 3rd T20
@@ -200,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9dabefc4e3fa5c821b83@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20261231T081000Z
 DTEND:20261231T122000Z
 SUMMARY:Adelaide Strikers v Melbourne Stars · Big Bash League
@@ -223,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4aa527c36da0ffac457f@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270101T045500Z
 DTEND:20270101T081000Z
 SUMMARY:Melbourne Renegades v Sydney Sixers · Big Bash League
@@ -246,7 +195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:983ff8ed0dc8d5ad13d6@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270101T081000Z
 DTEND:20270101T120000Z
 SUMMARY:Brisbane Heat v Hobart Hurricanes · Big Bash League
@@ -269,7 +218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:232c78ce61e0476644aa@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270101T232000Z
 DTEND:20270102T031000Z
 SUMMARY:Wellington Blaze v Otago Sparks · NZ Cricket - Women's Super Smas
@@ -277,12 +226,8 @@ SUMMARY:Wellington Blaze v Otago Sparks · NZ Cricket - Women's Super Smas
  h
 DESCRIPTION:NZ Cricket - Women's Super Smash\nLIVE on: SuperSport Cricket 
  
- (DStv 232 · 212)\, SuperSport Grandstand (DStv 221 · 201)\nSource: S
- upe
- rSport media schedule
-LOCATION:SuperSport Cricket (DStv 232 · 212) · SuperSport Grandstand (DS
- 
- tv 221 · 201)
+ (DStv 232 · 212)\nSource: SuperSport media schedule
+LOCATION:SuperSport Cricket (DStv 232 · 212)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -292,18 +237,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d4a103000746ca41f9fe@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270102T031000Z
 DTEND:20270102T071000Z
 SUMMARY:Wellington Firebirds v Otago Volts · NZ Cricket - Super Smash
 DESCRIPTION:NZ Cricket - Super Smash\nLIVE on: SuperSport Cricket (DStv 23
  
- 2 · 212)\, SuperSport Grandstand (DStv 221 · 201)\nSource: SuperSpor
- t m
- edia schedule
-LOCATION:SuperSport Cricket (DStv 232 · 212) · SuperSport Grandstand (DS
- 
- tv 221 · 201)
+ 2 · 212)\nSource: SuperSport media schedule
+LOCATION:SuperSport Cricket (DStv 232 · 212)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -313,7 +254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a9510ad340ca9b51352f@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270102T081000Z
 DTEND:20270102T122000Z
 SUMMARY:Sydney Thunder v Perth Scorchers · Aus Cricket - Big Bash Twenty2
@@ -321,13 +262,12 @@ SUMMARY:Sydney Thunder v Perth Scorchers · Aus Cricket - Big Bash Twenty2
  0
 DESCRIPTION:Aus Cricket - Big Bash Twenty20\nLIVE on: SuperSport Cricket (
  
- DStv 232 · 212)\, SuperSport Grandstand (DStv 221 · 201)\, Sport 24 
- (In
-  flight · At sea)\nSource: SuperSport media schedule · Sport 24 g
- uide
-LOCATION:SuperSport Cricket (DStv 232 · 212) · SuperSport Grandstand (DS
+ DStv 232 · 212)\, Sport 24 (In flight · At sea)\nSource: SuperSport 
+ med
+ ia schedule · Sport 24 guide
+LOCATION:SuperSport Cricket (DStv 232 · 212) · Sport 24 (In flight · At
  
- tv 221 · 201) · Sport 24 (In flight · At sea)
+  sea)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -337,7 +277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b664876a75e66297c56@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270103T073000Z
 DTEND:20270103T082000Z
 SUMMARY:South Africa v England 3rd Test Day 1 · SA Cricket - Test Series 
@@ -360,7 +300,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b0b833091530f6e86c95@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270103T081000Z
 DTEND:20270103T122000Z
 SUMMARY:Sydney Sixers v Adelaide Strikers · Aus Cricket - Big Bash Twenty
@@ -383,7 +323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb5aae6d48246b463d9c@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270103T082000Z
 DTEND:20270103T164000Z
 SUMMARY:India v Zimbabwe · IND Cricket - ODI Series · 1st ODI
@@ -400,7 +340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be00032ba32e3e8901a2@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270103T232000Z
 DTEND:20270104T073000Z
 SUMMARY:Australia v New Zealand 4th Test Day 1 · Aus Cricket - Test Serie
@@ -423,7 +363,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0456653b7e9e9577d5f6@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270104T005500Z
 DTEND:20270104T044000Z
 SUMMARY:Canterbury Magicians v Otago Sparks · NZ Cricket - Women's Super 
@@ -442,9 +382,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:878a9ccb08563a6aee23@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270104T044000Z
-DTEND:20270104T083000Z
+DTEND:20270104T083500Z
 SUMMARY:Canterbury Kings v Otago Volts · NZ Cricket - Super Smash
 DESCRIPTION:NZ Cricket - Super Smash\nLIVE on: SuperSport Action (DStv 229
  
@@ -459,20 +399,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1414c086fb9251976b54@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270104T070000Z
-DTEND:20270104T101000Z
+DTEND:20270104T110000Z
 SUMMARY:Melbourne Stars v Melbourne Renegades · Aus Cricket - Big Bash Tw
  
  enty20
-DESCRIPTION:Aus Cricket - Big Bash Twenty20\nLIVE on: SuperSport Extra (DS
+DESCRIPTION:Aus Cricket - Big Bash Twenty20\nLIVE on: SuperSport Events (D
  
- tv 230 · 210)\, Sport 24 (In flight · At sea)\nSource: SuperSport me
- dia
-  schedule · Sport 24 guide
-LOCATION:SuperSport Extra (DStv 230 · 210) · Sport 24 (In flight · At s
- 
- ea)
+ Stv 199)\, Sport 24 (In flight · At sea)\nSource: SuperSport media sc
+ hed
+ ule · Sport 24 guide
+LOCATION:SuperSport Events (DStv 199) · Sport 24 (In flight · At sea)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -482,7 +420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2e6526849a23b8f2b702@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270104T080000Z
 DTEND:20270104T082000Z
 SUMMARY:South Africa v England 3rd Test Day 2 · SA Cricket - Test Series 
@@ -505,18 +443,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc73b8e70de56f39fc31@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270104T101000Z
 DTEND:20270104T140000Z
 SUMMARY:Perth Scorchers v Brisbane Heat · Aus Cricket - Big Bash Twenty20
-DESCRIPTION:Aus Cricket - Big Bash Twenty20\nLIVE on: SuperSport Extra (DS
+DESCRIPTION:Aus Cricket - Big Bash Twenty20\nLIVE on: SuperSport Action (D
  
- tv 230 · 210)\, Sport 24 (In flight · At sea)\nSource: SuperSport me
- dia
-  schedule · Sport 24 guide
-LOCATION:SuperSport Extra (DStv 230 · 210) · Sport 24 (In flight · At s
+ Stv 229 · 209)\, Sport 24 (In flight · At sea)\nSource: SuperSport m
+ edi
+ a schedule · Sport 24 guide
+LOCATION:SuperSport Action (DStv 229 · 209) · Sport 24 (In flight · At 
  
- ea)
+ sea)
 CATEGORIES:cricket
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -526,7 +464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cf7863295caa4cca29a1@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270105T080000Z
 DTEND:20270105T113000Z
 SUMMARY:Hobart Hurricanes v Sydney Thunder · Big Bash League
@@ -545,7 +483,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f60f84cd563a1c01c0df@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270106T080000Z
 DTEND:20270106T113000Z
 SUMMARY:Adelaide Strikers v Melbourne Renegades · Big Bash League
@@ -562,7 +500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1b82f2b9a84ab2e13ecc@asbh
-DTSTAMP:20261229T071213Z
+DTSTAMP:20261229T171642Z
 DTSTART:20270107T080000Z
 DTEND:20270107T113000Z
 SUMMARY:Melbourne Stars v Sydney Sixers · Big Bash League
