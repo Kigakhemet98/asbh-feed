@@ -2020,6 +2020,36 @@
    "file": "auto/cricket-new-zealand-4th-test-day-2.png",
    "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
    "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "football:mlandege",
+   "id": "auto-football-mlandege",
+   "name": "Mlandege",
+   "sport": "football",
+   "aliases": [
+    "mlandege"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-mlandege.png",
+   "source": "https://en.wikipedia.org/wiki/Mlandege_FC",
+   "image": "Mlandege_FC_Logo.png"
+  },
+  {
+   "key": "cricket:england-3rd-test-day-4",
+   "id": "auto-cricket-england-3rd-test-day-4",
+   "name": "England 3rd Test Day 4",
+   "sport": "cricket",
+   "aliases": [
+    "england-3rd-test-day-4"
+   ],
+   "comps": [
+    "SA Cricket - Test Series Build Up"
+   ],
+   "file": "auto/cricket-england-3rd-test-day-4.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
   }
  ],
  "comps": [
@@ -2314,31 +2344,31 @@
  ],
  "misses": {
   "football:pfc-nasaf": 1796824956289,
-  "football:mashujaa-fc": 1798075762168,
+  "football:mashujaa-fc": 1798698189532,
   "football:come": 1796824958470,
   "football:olympiakos-piraeus": 1796824960058,
   "football:jaga": 1796824960992,
   "football:h-beer-sheva": 1796824961261,
   "football:fribourg": 1796824961619,
-  "volleyball:nice": 1798075762550,
+  "volleyball:nice": 1798698191890,
   "football:scu-torrense": 1796824963372,
   "nfl:minnesota-vikins": 1796824964331,
   "rugby:paloise": 1796824965045,
-  "football:cr-belouizdad": 1798075762343,
+  "football:cr-belouizdad": 1798698191613,
   "football:range": 1796824970235,
   "football:y-africans": 1796824978530,
   "football:al-qadisah": 1797449278254,
-  "football:kcca": 1798075762801,
-  "football:lugazi": 1798075763015,
-  "football:kataka": 1798075763174,
-  "football:blacks-power": 1798075763397,
-  "football:kigezi-homeboyz": 1798075763549,
-  "football:ntugasaze": 1798075763705,
-  "football:wellington-olympic": 1798075763898,
+  "football:kcca": 1798698192190,
+  "football:lugazi": 1798698192411,
+  "football:kataka": 1798698192604,
+  "football:blacks-power": 1798698192863,
+  "football:kigezi-homeboyz": 1798698193058,
+  "football:ntugasaze": 1798698193283,
+  "football:wellington-olympic": 1798698193494,
   "comp:nkosi-cup-hockey": 1796825914240,
   "comp:motsepe-champs": 1796825915780,
   "comp:sorteio-da-copa-feminina-da-fifa": 1796825916748,
-  "comp:pdc-world-darts-championship": 1798075764385,
+  "comp:pdc-world-darts-championship": 1798698193887,
   "comp:japan-rugby-league-one": 1798107897426,
   "comp:fic": 1797449280886,
   "comp:cyclo-cross-wc-w-elite-glasgow": 1796825919063,
@@ -2442,7 +2472,10 @@
   "football:simba-queens": 1798612152475,
   "football:fountain-gate": 1798612152754,
   "football:geita-gold": 1798612153011,
-  "cricket:england-3rd-test-day-3": 1798612154567
+  "cricket:england-3rd-test-day-3": 1798612154567,
+  "football:polisi-tanzania": 1798698188989,
+  "football:jkt-tanzania": 1798698189289,
+  "cricket:new-zealand-4th-test-day-3": 1798698190515
  },
  "block": [
   "cricket:melbourne",
