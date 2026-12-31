@@ -2050,6 +2050,21 @@
    "file": "auto/cricket-england-3rd-test-day-4.png",
    "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
    "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "rugby:toulousain",
+   "id": "auto-rugby-toulousain",
+   "name": "Toulousain",
+   "sport": "rugby",
+   "aliases": [
+    "toulousain"
+   ],
+   "comps": [
+    "Champions Cup"
+   ],
+   "file": "auto/rugby-toulousain.png",
+   "source": "https://en.wikipedia.org/wiki/Stade_Toulousain",
+   "image": "StadeToulousainLogo.svg"
   }
  ],
  "comps": [
@@ -2340,6 +2355,14 @@
    "file": "auto/comp-premier-soccer-league-build-up.png",
    "source": "https://en.wikipedia.org/wiki/Premier_League",
    "image": "Premier_League_Logo.svg"
+  },
+  {
+   "key": "comp:tgl",
+   "comp": "^TGL$",
+   "name": "TGL",
+   "file": "auto/comp-tgl.png",
+   "source": "https://en.wikipedia.org/wiki/TGL_(golf_league)",
+   "image": "TGL_logo.png"
   }
  ],
  "misses": {
@@ -2386,7 +2409,7 @@
   "comp:uefa-el": 1796833345378,
   "comp:world-darts-championship": 1798350401979,
   "comp:xaba-boxing-promotions-build-up": 1796833348185,
-  "football:al-qadisiyah": 1797530195980,
+  "football:al-qadisiyah": 1798737210501,
   "football:pamba-jiji": 1798528331054,
   "football:kagera-sugar": 1798528330746,
   "basketball:rapters": 1797042836618,
@@ -2475,7 +2498,10 @@
   "cricket:england-3rd-test-day-3": 1798612154567,
   "football:polisi-tanzania": 1798698188989,
   "football:jkt-tanzania": 1798698189289,
-  "cricket:new-zealand-4th-test-day-3": 1798698190515
+  "cricket:new-zealand-4th-test-day-3": 1798698190515,
+  "football:al-al-shbab": 1798737210614,
+  "comp:cbb": 1798737211323,
+  "comp:cyclo-cross-wc-w-elite-zonhoven": 1798737211549
  },
  "block": [
   "cricket:melbourne",
