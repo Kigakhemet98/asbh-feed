@@ -2558,8 +2558,8 @@
   "cricket:england-2nd-test-day-4": 1798194895953,
   "cricket:new-zealand-3rd-test-day-5": 1798194896407,
   "cricket:england-2nd-test-day-5": 1798194898431,
-  "comp:aus-cricket-test-series": 1798194900218,
-  "comp:sa-cricket-test-series-build-up": 1798194900657,
+  "comp:aus-cricket-test-series": 1798824376549,
+  "comp:sa-cricket-test-series-build-up": 1798824377052,
   "football:buhare-fc": 1798279197505,
   "volleyball:genesis-m": 1798279197698,
   "volleyball:nyika-vc-m": 1798279197855,
@@ -2596,7 +2596,9 @@
   "football:zimamoto": 1798786574930,
   "football:jamus-fc": 1798786575195,
   "cricket:england-3rd-test-day-5": 1798786578860,
-  "comp:club-friendly": 1798786579189
+  "comp:club-friendly": 1798786579189,
+  "volleyball:sete": 1798824376095,
+  "volleyball:cannes": 1798824376311
  },
  "block": [
   "cricket:melbourne",
