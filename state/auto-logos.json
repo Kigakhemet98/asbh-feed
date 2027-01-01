@@ -2065,6 +2065,96 @@
    "file": "auto/rugby-toulousain.png",
    "source": "https://en.wikipedia.org/wiki/Stade_Toulousain",
    "image": "StadeToulousainLogo.svg"
+  },
+  {
+   "key": "football:coastal-union",
+   "id": "auto-football-coastal-union",
+   "name": "Coastal Union",
+   "sport": "football",
+   "aliases": [
+    "coastal-union"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-coastal-union.png",
+   "source": "https://en.wikipedia.org/wiki/Coastal_Union_F.C.",
+   "image": "Coastal_Union_FC_(logo).png"
+  },
+  {
+   "key": "basketball:texas",
+   "id": "auto-basketball-texas",
+   "name": "Texas",
+   "sport": "basketball",
+   "aliases": [
+    "texas"
+   ],
+   "comps": [
+    "NCAA Basketball"
+   ],
+   "file": "auto/basketball-texas.png",
+   "source": "https://en.wikipedia.org/wiki/Texas_Longhorns_men's_basketball",
+   "image": "Texas_Longhorns_logo.svg"
+  },
+  {
+   "key": "basketball:tennessee",
+   "id": "auto-basketball-tennessee",
+   "name": "Tennessee",
+   "sport": "basketball",
+   "aliases": [
+    "tennessee"
+   ],
+   "comps": [
+    "NCAA Basketball"
+   ],
+   "file": "auto/basketball-tennessee.png",
+   "source": "https://en.wikipedia.org/wiki/Tennessee_Lady_Volunteers_basketball",
+   "image": "Tennessee_Lady_Volunteers_logo.svg"
+  },
+  {
+   "key": "basketball:vanderbilt",
+   "id": "auto-basketball-vanderbilt",
+   "name": "Vanderbilt",
+   "sport": "basketball",
+   "aliases": [
+    "vanderbilt"
+   ],
+   "comps": [
+    "NCAA Basketball"
+   ],
+   "file": "auto/basketball-vanderbilt.png",
+   "source": "https://en.wikipedia.org/wiki/Vanderbilt_Commodores_men's_basketball",
+   "image": "Vanderbilt_Athletics_logo.svg"
+  },
+  {
+   "key": "football:rayo-majadahonda",
+   "id": "auto-football-rayo-majadahonda",
+   "name": "Rayo Majadahonda",
+   "sport": "football",
+   "aliases": [
+    "rayo-majadahonda"
+   ],
+   "comps": [
+    "Copa del Rey"
+   ],
+   "file": "auto/football-rayo-majadahonda.png",
+   "source": "https://en.wikipedia.org/wiki/CF_Rayo_Majadahonda",
+   "image": "CF_Rayo_Majadahonda_logo.svg"
+  },
+  {
+   "key": "cricket:new-zealand-4th-test-day-4",
+   "id": "auto-cricket-new-zealand-4th-test-day-4",
+   "name": "New Zealand 4th Test Day 4",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-4th-test-day-4"
+   ],
+   "comps": [
+    "Aus Cricket - Test Series"
+   ],
+   "file": "auto/cricket-new-zealand-4th-test-day-4.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
   }
  ],
  "comps": [
@@ -2501,7 +2591,12 @@
   "cricket:new-zealand-4th-test-day-3": 1798698190515,
   "football:al-al-shbab": 1798737210614,
   "comp:cbb": 1798737211323,
-  "comp:cyclo-cross-wc-w-elite-zonhoven": 1798737211549
+  "comp:cyclo-cross-wc-w-elite-zonhoven": 1798737211549,
+  "football:mbeya-city": 1798786574632,
+  "football:zimamoto": 1798786574930,
+  "football:jamus-fc": 1798786575195,
+  "cricket:england-3rd-test-day-5": 1798786578860,
+  "comp:club-friendly": 1798786579189
  },
  "block": [
   "cricket:melbourne",
