@@ -2155,6 +2155,66 @@
    "file": "auto/cricket-new-zealand-4th-test-day-4.png",
    "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
    "image": "World_Test_Championship_Logo.svg"
+  },
+  {
+   "key": "football:namungo-fc",
+   "id": "auto-football-namungo-fc",
+   "name": "Namungo FC",
+   "sport": "football",
+   "aliases": [
+    "namungo-fc"
+   ],
+   "comps": [
+    "Football"
+   ],
+   "file": "auto/football-namungo-fc.png",
+   "source": "https://en.wikipedia.org/wiki/Namungo_FC",
+   "image": "Namungo_fc_(logo).png"
+  },
+  {
+   "key": "football:antequera-cf",
+   "id": "auto-football-antequera-cf",
+   "name": "Antequera CF",
+   "sport": "football",
+   "aliases": [
+    "antequera-cf"
+   ],
+   "comps": [
+    "Copa del Rey"
+   ],
+   "file": "auto/football-antequera-cf.png",
+   "source": "https://en.wikipedia.org/wiki/Antequera_CF",
+   "image": "Antequera_CF_logo.svg"
+  },
+  {
+   "key": "football:ce-europa",
+   "id": "auto-football-ce-europa",
+   "name": "Ce Europa",
+   "sport": "football",
+   "aliases": [
+    "ce-europa"
+   ],
+   "comps": [
+    "Copa del Rey"
+   ],
+   "file": "auto/football-ce-europa.png",
+   "source": "https://en.wikipedia.org/wiki/CE_Europa",
+   "image": "Club_Esportiu_Europa.svg"
+  },
+  {
+   "key": "cricket:new-zealand-4th-test-day-5",
+   "id": "auto-cricket-new-zealand-4th-test-day-5",
+   "name": "New Zealand 4th Test Day 5",
+   "sport": "cricket",
+   "aliases": [
+    "new-zealand-4th-test-day-5"
+   ],
+   "comps": [
+    "Aus Cricket - Test Series"
+   ],
+   "file": "auto/cricket-new-zealand-4th-test-day-5.png",
+   "source": "https://en.wikipedia.org/wiki/World_Test_Championship",
+   "image": "World_Test_Championship_Logo.svg"
   }
  ],
  "comps": [
@@ -2598,7 +2658,10 @@
   "cricket:england-3rd-test-day-5": 1798786578860,
   "comp:club-friendly": 1798786579189,
   "volleyball:sete": 1798824376095,
-  "volleyball:cannes": 1798824376311
+  "volleyball:cannes": 1798824376311,
+  "football:chipukizi-fc": 1798870694185,
+  "football:kvz-sc": 1798870694421,
+  "football:tra-utd": 1798870694693
  },
  "block": [
   "cricket:melbourne",
